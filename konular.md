@@ -13,5 +13,11 @@ Her video buraya eklenir; aynı konu tekrar seçilmez.
 
 ### Yedek: yedek/farelere-dava.mp4
 - YouTube başlığı: Fareler mahkemeye çağrıldı… ama gelmediler 🐀⚖️ #shorts
-- YouTube açıklaması: #shorts #tarih #ilginçbilgiler 1500'lerin başında Fransa'nın Autun kasabası, arpayı yiyen farelere dava açtı. Avukatları Barthélemy de Chasseneuz'ün savunması tarihe geçti. Kaynak notu: dava belgelenmiş bir anlatıdır; tarihi kaynağa göre 1508–1522 arasında verilir, kedi savunması anlatılara dayanır. #tarihhikayeleri #tarihterskose
-- Instagram açıklaması: Fareler mahkemeye çağrıldı ama gelmediler. Avukatlarının bahanesi efsane 🐀⚖️ #tarih #tarihibilgiler #ilginçbilgiler #tarihterskose #fareler
+- YouTube açıklaması:
+Kasaba farelere dava açtı, avukatın bahanesi efsane: "Sokaklar kedi dolu!" 🐀⚖️ (Anlatı: Autun, 1500'lerin başı.)
+
+#shorts #tarih #komik #ilginçbilgiler #animasyon #tarihterskose #fareler
+
+Tags: tarih, komik tarih, ilginç bilgiler, tarihi olaylar, garip olaylar, animasyon, çizgi film, fareler, mahkeme, ters köşe
+- Instagram açıklaması: Kasaba farelere dava açtı… avukatın bahanesi efsane 🐀⚖️ #tarih #komik #ilginçbilgiler #tarihterskose #fareler
+- Instagram kapak karesi (thumbnailOffset): 3600 ms (fare sanık kürsüsünde, yıldızlar)
