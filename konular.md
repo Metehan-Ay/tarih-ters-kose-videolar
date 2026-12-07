@@ -12,7 +12,7 @@ Her video buraya eklenir; aynı konu tekrar seçilmez.
 - Yeni yedek, kullanıcının 16:00'da seçtiği fikirlerden üretilir (seçilmeden ElevenLabs kullanılmaz).
 
 ### Yedek: yedek/farelere-dava.mp4
-- İlk kare = kapak (kapaklar/farelere-dava.png: "FARELERE / DAVA AÇILDI!")
+- İlk kare = kapak: sanık fare yakın planda + "FARELERE / DAVA AÇILDI!"
 - YouTube başlığı: Fareler mahkemeye çağrıldı… ama gelmediler 🐀⚖️ #shorts
 - YouTube açıklaması:
 Kasaba farelere dava açtı, avukatın bahanesi efsane: "Sokaklar kedi dolu!" 🐀⚖️ (Anlatı: Autun, 1500'lerin başı.)
