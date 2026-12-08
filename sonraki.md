@@ -1,6 +1,7 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ONAYLANDI
+Durum: ÜRETİLDİ
+Üretim: 2026-12-08 — videolar/2026-12-08-buyuk-emu-savasi.mp4, kapak kapaklar/2026-12-08-buyuk-emu-savasi.png (-16.2 LUFS, tepe -2.0 dBTP)
 Tarih: 2026-12-08
 Onay: Kullanıcı 2026-12-07 23:48'de 3. fikri seçti ("3 bence güzel duruyor").
 

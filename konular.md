@@ -5,6 +5,7 @@ Her video buraya eklenir; aynı konu tekrar seçilmez.
 | Tarih | Konu | Dosya |
 |---|---|---|
 | 2026-12-07 | Autun fareleri ve avukatları Chassenée (fareler mahkemeye çağrıldı, kediler yüzünden gelmediler) | yedek/farelere-dava.mp4 (YEDEK — henüz paylaşılmadı) |
+| 2026-12-08 | Büyük Emu Savaşı (Avustralya 1932, ordu makineli tüfekle emulara savaş açtı ve kaybetti) | videolar/2026-12-08-buyuk-emu-savasi.mp4 (üretildi, paylaşım onayı bekliyor) |
 
 ## Yedek video kuralı
 - `yedek/` klasöründe her zaman kontrol edilmiş, paylaşılmamış 1 video bulunur.
