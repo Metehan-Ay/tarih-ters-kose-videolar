@@ -12,6 +12,8 @@ Her video buraya eklenir; aynı konu tekrar seçilmez.
 - Yeni yedek, kullanıcının 16:00'da seçtiği fikirlerden üretilir (seçilmeden ElevenLabs kullanılmaz).
 
 ### Yedek: yedek/farelere-dava.mp4
+- Buffer taslakları (hazır, TASLAK): YouTube 6b17191102be411e0778aa8a, Instagram 6b17191102be411e0778aaba
+- Ses: -16 LUFS, tepe -1.4 dBFS (efektler/müzik kısık)
 - İlk kare = kapak: sanık fare yakın planda + "FARELERE / DAVA AÇILDI!"
 - YouTube başlığı: Fareler mahkemeye çağrıldı… ama gelmediler 🐀⚖️ #shorts
 - YouTube açıklaması:
