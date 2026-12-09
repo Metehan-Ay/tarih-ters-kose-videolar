@@ -7,8 +7,8 @@
 | 2026-12-08 | Soğan Sanılan Lale (Hollanda, 1637, rivayet) | seçilmedi |
 | 2026-12-08 | Gökten Et Yağdı (Kentaki, 1876) | SEÇİLDİ (2026-12-09 videosu) |
 | 2026-12-08 | Onbaşı Ayı Voytek (1942) | seçilmedi |
-| 2026-12-09 | Makasçı Babun Jack (Güney Afrika, 1880'ler) | sunuldu |
-| 2026-12-09 | Saçma Tavsiyelerle Zengin Olan Timothy Dexter (ABD, 1790'lar) | sunuldu |
-| 2026-12-09 | Kuyruklu Yıldız Hapı (Halley paniği, 1910) | sunuldu |
-| 2026-12-09 | General Penguen Nils Olav (Norveç/İskoçya, 1972–2023) | sunuldu |
-| 2026-12-09 | Beyaz Saray'daki Dev Peynir (ABD, 1837) | sunuldu |
+| 2026-12-09 | Makasçı Babun Jack (Güney Afrika, 1880'ler) | SEÇİLDİ (2026-12-10 videosu) |
+| 2026-12-09 | Saçma Tavsiyelerle Zengin Olan Timothy Dexter (ABD, 1790'lar) | seçilmedi |
+| 2026-12-09 | Kuyruklu Yıldız Hapı (Halley paniği, 1910) | seçilmedi |
+| 2026-12-09 | General Penguen Nils Olav (Norveç/İskoçya, 1972–2023) | seçilmedi |
+| 2026-12-09 | Beyaz Saray'daki Dev Peynir (ABD, 1837) | seçilmedi |

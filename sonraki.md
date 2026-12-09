@@ -1,46 +1,42 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ÜRETİLDİ (2026-12-09, videolar/2026-12-09-kentaki-et-yagmuru.mp4)
-Tarih: 2026-12-09
-Onay: Kullanıcı 2026-12-08 ~16:30'da 4. fikri seçti ("4. senaryoyu seçiyorum").
+Durum: ONAYLANDI
+Tarih: 2026-12-10
+Onay: Kullanıcı 2026-12-09 ~16:05'te 1. fikri seçti ("1. yi hazırla yarına").
 
 ## Konu
-Kentaki Et Yağmuru (Bath County, Kentucky, 3 Mart 1876): açık havada gökten et parçaları yağdı, iki adam tadına baktı. En güçlü açıklama: uçan akbabaların kusmuğu.
+Makasçı Babun Jack (Uitenhage, Güney Afrika, 1880'ler): iki bacağını kaybeden makasçı James "Jumper" Wide, babun Jack'i eğitti; şikâyet üzerine yapılan inceleme sonunda Jack demiryoluna resmen işe alındı.
 
 ## Senaryo (seslendirilecek TAM metin, değiştirme)
-Gökyüzünden et yağdı. Ve kasabalılar tadına baktı.
-Bin sekiz yüz yetmiş altı, Kentaki. Bayan Krauç bahçede sabun yapıyor. Gökyüzü tertemiz.
-Birden etrafına et parçaları yağmaya başlıyor.
-Kimi kar tanesi kadar küçük, kimi avuç içi kadar büyük.
-İki cesur adam bir parçayı tadıyor. Karar: ya koyun eti, ya geyik.
-Bilim insanları kafa yoruyor. Yosun mu? Gökten mi düştü?
-Sonunda en sağlam açıklama geliyor:
-Uçan akbabalar.
-Yani o iki adam, büyük ihtimalle akbaba kusmuğu tatmıştı.
+Bir demiryolunun makaslarını dokuz yıl boyunca bir babun yönetti. Anlatılana göre hiç hata yapmadan.
+Bin sekiz yüz seksenler, Güney Afrika. Makasçı Ceyms Vayd, trenden düşüp iki bacağını kaybediyor.
+Çözümü ilginç: Cek adında bir babun alıyor.
+Cek önce tekerlekli sandalyesini itiyor. Sonra makas kollarını çekmeyi öğreniyor.
+Bir gün biri, makasları bir maymunun değiştirdiğini görüp şikâyet ediyor.
+Şirket müfettiş gönderiyor. Cek sınavı kusursuz geçiyor.
+Ve işe alınıyor. Maaşı: günde yirmi sent, haftada yarım şişe bira.
+Yani şikâyet eden adam, bir maymunu memur yapmış oldu.
 
 ## Kapak başlığı
-GÖKTEN / ET YAĞDI!  (vurgu: 1. satır sarı)
-Kapak karakteri: Bayan Krauç yakın planda, şaşkın, başının üstünde düşen et parçaları; yıldız/ünlem efekti; day ışığı.
+MAKASÇI / BİR BABUN!  (vurgu: 1. satır sarı)
+Kapak karakteri: babun Jack yakın planda, makas kolunu tutarken, gözleri net (kafa küresinin yüzeyinde), arkada sinyal direği ve ray; yıldız/ünlem efekti; day ışığı.
 
 ## Görsel plan (öneri)
-- Kanca: mavi açık gökyüzü, bulutsuz; pembe-kırmızımsı "et" parçaları (yassı küre/kutu, kan yok, karikatür pembe) yağıyor; kasabalı ağzı açık.
-- Çiftlik evi bahçesi (S.building + çit), Bayan Krauç (elbise, önlük, bun saç) büyük kazanda sabun karıştırıyor; tabela "KENTAKİ 1876".
-- Yağmur: farklı boyutlarda parçalar (küçük kar tanesi gibi → avuç içi kadar), kazana düşüyor, "boing"/"pop" efekti.
-- İki adam (şapkalı, bıyıklı) bir parçayı inceleyip tadıyor; düşünce balonu: koyun ↔ geyik ikonu/tabela "KOYUN? GEYİK?".
-- Bilim insanları masası: büyüteç, mikroskop (kutu/silindir), soru işaretleri; tabela "YOSUN?" ve "GÖKTEN?" (meteor çizgisi).
-- Açıklama: gökyüzünde daire çizen akbaba sürüsü (makeEmu benzeri basit kuş: koyu gövde, çıplak pembe/kırmızı kafa, kanat çırpan düzlemler), biri "öğk" yapıyor (kusma = yeşil/pembe parçacık puf, kan yok).
-- Ters köşe: iki adam yakın plan, yüzleri yeşilleşiyor (tint), terleme + "sweat"; müzik kesilir, sting, kamera itme.
+- Babun modeli (3B, emu/akbaba gibi basit şekillerden): gri-kahve gövde, pembe-gri uzun burun, gözler kafa yüzeyinde, uzun kollar (makas kolunu çekebilmeli), kuyruk; frame() içinde kol açısı.
+- Mekân: kurak Karoo manzarası (sarımsı toprak, seyrek çalı, uzakta tepeler), raylar (uzun kutular + traversler), sinyal kulübesi, makas kolları (sıra halinde kırmızı-beyaz kollar), semafor sinyal direği; tabela "UITENHAGE 1880'LER".
+- Kanca: Jack kolları çekiyor, tren geçiyor (basit lokomotif: silindir kazan + kabin + baca dumanı puff).
+- Kaza: Vayd vagonlar arasında atlıyor → toz "puff", kan yok; sonra tekerlekli sandalyede (sandalye + iki büyük tekerlek), bacaksız gösterimi ima ile (battaniye örtülü).
+- Jack sandalyeyi itiyor (sevimli), kolları çekmeyi öğreniyor (Vayd işaret ediyor, Jack taklit).
+- Şikâyet: trendeki şapkalı yolcu penceresinden bakıp "anger"/"exclaim", mektup prop'u.
+- Müfettiş: bowler şapkalı, gözlüklü, not defteri; sınav: sinyal kartları, Jack doğru kolu çekiyor, "check" efektleri.
+- Maaş: masa üstünde madeni paralar + yarım bira şişesi (kahverengi şişe), Jack mutlu.
+- Ters köşe: şikâyetçi adam gazete "BABUN MEMUR OLDU!" okuyup facepalm; Jack memur şapkasıyla (cap) selam veriyor. Müzik kesilir, sting.
 
 ## Doğrulama notları
-- Tarih/yer: 3 Mart 1876, Olympia Springs yakını, Bath County, Kentucky (Scientific American; Mental Floss).
-- Bayan Crouch (çiftçi Allen Crouch'un eşi) dışarıda sabun yapıyordu, gökyüzü açıktı (Scientific American).
-- Parçalar: en büyüğü "elim kadar uzun" (Mental Floss); bazıları "kar tanesi kadar hafif" (Mental Floss); çoğu ~5x5 cm (Scientific American).
-- İki adam tadına baktı: "koyun ya da geyik eti" dediler (Mental Floss; Scientific American).
-- Teoriler: Nostoc (bir tür yosun/siyanobakteri, Leopold Brandeis), akciğer/kas dokusu analizleri; NYT'nin şaka teorileri (Scientific American; Mental Floss).
-- En kabul gören açıklama: akbabaların kusması, L.D. Kastenbine (1876, Louisville Medical News), J.L. Smith (Scientific American; Mental Floss).
-- Not: "büyük ihtimalle" ifadesi korunuyor; akbaba açıklaması kesin değil, en güçlü teori.
-- Telaffuz: Kentaki (Kentucky), Krauç (Crouch).
+- Jack (baboon), Wikipedia: James "Jumper" Wide, vagonlar arasında atlarken düşüp iki bacağını dizin altından kaybetti; 1881'de Jack'i aldı; Jack tekerlekli sandalyesini itti ve gözetim altında sinyalleri kullandı; Uitenhage'de birinin şikâyeti üzerine resmi inceleme yapıldı, yeterliliği doğrulanınca işe alındı; ücret "günde yirmi sent ve haftada yarım şişe bira"; dokuz yılda hiç hata yapmadığı "yaygın olarak anlatılıyor" (rivayet olarak sunuluyor); 1890'da tüberkülozdan öldü.
+- Not: kaynak şikâyetçiyi "biri" diye anlatıyor; senaryo "biri" diyor, görselde yolcu olarak gösterilebilir.
+- Telaffuz: Ceyms Vayd (James Wide), Cek (Jack).
 
 ## Paylaşım metinleri (taslak)
-- YouTube başlığı: Gökten et yağdı… ve adamlar tadına baktı 🥩 #shorts
-- YouTube/Instagram açıklamaları: görev hashtag kuralına göre üretir (konuya özel: #etyağmuru #kentucky).
+- YouTube başlığı: Demiryolunu 9 yıl bir babun yönetti 🐒 #shorts
+- Konuya özel etiketler: #babun #demiryolu
