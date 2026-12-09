@@ -6,6 +6,7 @@ Her video buraya eklenir; aynı konu tekrar seçilmez.
 |---|---|---|
 | 2026-12-07 | Autun fareleri ve avukatları Chassenée (fareler mahkemeye çağrıldı, kediler yüzünden gelmediler) | yedek/farelere-dava.mp4 (YEDEK — henüz paylaşılmadı) |
 | 2026-12-08 | Büyük Emu Savaşı (Avustralya 1932, ordu makineli tüfekle emulara savaş açtı ve kaybetti) | videolar/2026-12-08-buyuk-emu-savasi.mp4 (PAYLAŞILDI 2026-12-08 16:30 — Buffer YouTube 6b18062f399772a3f0a01c68, Instagram 6b1806304ae38077d695a4b6) |
+| 2026-12-09 | Kentaki Et Yağmuru (1876, gökten et yağdı, iki adam tadına baktı; en güçlü açıklama akbaba kusmuğu) | videolar/2026-12-09-kentaki-et-yagmuru.mp4 (ÜRETİLDİ — paylaşım onayı bekliyor) |
 
 ## Yedek video kuralı
 - `yedek/` klasöründe her zaman kontrol edilmiş, paylaşılmamış 1 video bulunur.

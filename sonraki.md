@@ -1,6 +1,6 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ONAYLANDI
+Durum: ÜRETİLDİ (2026-12-09, videolar/2026-12-09-kentaki-et-yagmuru.mp4)
 Tarih: 2026-12-09
 Onay: Kullanıcı 2026-12-08 ~16:30'da 4. fikri seçti ("4. senaryoyu seçiyorum").
 
