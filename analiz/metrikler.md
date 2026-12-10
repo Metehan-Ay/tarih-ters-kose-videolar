@@ -17,3 +17,6 @@ Kaynaklar: Windsor.ai (ana), Metricool ve Buffer (çapraz kontrol). YouTube Anal
 | 2026-12-10 13:20 | Kentaki Et Yağmuru | Instagram (Windsor + Metricool + Buffer, üçü aynı; reel/DguvmFJhv3J) | ~20,3 sa | 291 (erişim 205) | 2 | 0 | 0,98 (Buffer) | kaydetme 0, paylaşım 0, ort. izlenme 16,05 sn / 34,8 sn (~%46); Metricool IGRE28/30: 77,0 / 23,0 |
 | 2026-12-10 13:20 | Büyük Emu Savaşı | YouTube (Windsor, video_view_count) | ~47,8 sa | 2364 | 5 | 0 | 0,21 | analitik alanları boş |
 | 2026-12-10 13:20 | Büyük Emu Savaşı | Instagram (Windsor + Metricool + Buffer) | ~47,8 sa | 299 (erişim 232) | 5 | 0 | 2,16 (Buffer) | değişmedi; ort. izlenme 13,42 sn / 33,4 sn (~%40); Metricool IGRE28/30: 61,5 / 38,5 |
+| 2026-12-10 16:01 | Kentaki Et Yağmuru | YouTube (Windsor, video_view_count) | ~23 sa | 5202 | 19 | 0 | 0,37 | engaged views/ort. izlenme/tutma/abone hâlâ boş |
+| 2026-12-10 16:01 | Kentaki Et Yağmuru | Instagram (Metricool; Windsor önbelleği ~2,7 sa eski) | ~23 sa | 291 (erişim 205) | 2 | 0 | — | 13:20'den beri değişmedi; 3 sn oranı 77, atlama 23 |
+| 2026-12-10 16:01 | Büyük Emu Savaşı | YouTube (Windsor) | ~50,5 sa | 2408 | 5 | 0 | 0,21 | — |
