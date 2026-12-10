@@ -25,3 +25,7 @@ Plan (PLAN.md) aşamasında ve Tur 1 + Tur 2'de her çekim için sor:
 6. FİZİK: Yürüyenin ayağı yürüyor, tekerlek dönüş yönü gidişle aynı, ağır nesne havada durmuyor, tren rayda.
 7. BAKIŞ: Karakter tepki verdiği şeye doğru mu bakıyor?
 8. KONTROL YÖNTEMİ: Hareketli çekimlerde tek kare yetmez; art arda 8–10 kareye (3–4 kare arayla) bakıp her hareketli nesnenin nedenini yaz.
+
+## Ölçüm zamanı (KULLANICI KURALI, 2026-12-10)
+Her videonun YouTube + Instagram verisi paylaşımından 2 gün sonra alınır ve raporlanır (11 Aralık: Et Yağmuru, 12 Aralık: Makasçı Babun, 13 Aralık: İzmirli Develer). Karşılaştırmalar 2. gün ölçümleri arasında yapılır.
+Not: Emu'nun YouTube Analytics alanları ~50. saatte Windsor'da hâlâ boştu; 2. günde boşsa ertesi gün eksikleri yeniden dene.
