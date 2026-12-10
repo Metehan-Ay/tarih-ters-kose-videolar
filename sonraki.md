@@ -1,6 +1,6 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ONAYLANDI
+Durum: ÜRETİLDİ
 Tarih: 2026-12-10
 Onay: Kullanıcı 2026-12-09 ~16:05'te 1. fikri seçti ("1. yi hazırla yarına").
 

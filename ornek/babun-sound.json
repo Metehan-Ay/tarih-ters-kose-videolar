@@ -1,0 +1,5 @@
+{"voice":"work/voice.mp3","music":{"style":"march","bpm":104,"start":0,"stop":38.5,"sting":true,"level_db":-18},
+"sfx":[{"t":0.1,"kind":"whoosh","gain_db":-9},{"t":0.9,"kind":"click","gain_db":-8},{"t":2.87,"kind":"pop","gain_db":-8},{"t":5.45,"kind":"ding","gain_db":-10},{"t":7.07,"kind":"whoosh","gain_db":-9},{"t":8.2,"kind":"bell","gain_db":-11},
+{"t":11.7,"kind":"swish","gain_db":-8},{"t":12.27,"kind":"thud","gain_db":-11},{"t":14.8,"kind":"magic","gain_db":-11},{"t":15.7,"kind":"boing","gain_db":-11},{"t":17.65,"kind":"swish","gain_db":-9},{"t":21.85,"kind":"click","gain_db":-8},{"t":22.15,"kind":"ding","gain_db":-11},
+{"t":24.07,"kind":"pop","gain_db":-8},{"t":26.2,"kind":"paper","gain_db":-8},{"t":27.6,"kind":"footsteps","gain_db":-9},{"t":30.1,"kind":"ding","gain_db":-11},{"t":30.7,"kind":"ding","gain_db":-11},{"t":31.1,"kind":"ding","gain_db":-11},{"t":32.2,"kind":"stamp","gain_db":-11},
+{"t":33.9,"kind":"coin","gain_db":-10},{"t":34.3,"kind":"coin","gain_db":-11},{"t":35.4,"kind":"glass","gain_db":-11},{"t":36.7,"kind":"paper","gain_db":-8},{"t":37.55,"kind":"pop","gain_db":-8},{"t":39.2,"kind":"success","gain_db":-13}]}
