@@ -1,42 +1,44 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ÜRETİLDİ
-Tarih: 2026-12-10
-Onay: Kullanıcı 2026-12-09 ~16:05'te 1. fikri seçti ("1. yi hazırla yarına").
+Durum: ONAYLANDI
+Tarih: 2026-12-11
+Onay: Kullanıcı 2026-12-10 ~16:50'de 5. fikri seçti ("5. olsun yarının videosu").
+
+## KULLANICI KURALI (2026-12-10, bütün videolar için geçerli)
+Kullanıcı: "babunda tek eliyle oynatmasına rağmen 2 makas değişiyor... böyle ve türevleri mantık hataları olmasın, sonraki videolarda dikkat et."
+Ayrıntılı liste: analiz/ogrenimler.md → "Mantık kontrolü". Plan yazılırken VE iki görsel turda her çekim için uygulanır. Kareler tek tek değil, ardışık (hareket boyunca) incelenir.
 
 ## Konu
-Makasçı Babun Jack (Uitenhage, Güney Afrika, 1880'ler): iki bacağını kaybeden makasçı James "Jumper" Wide, babun Jack'i eğitti; şikâyet üzerine yapılan inceleme sonunda Jack demiryoluna resmen işe alındı.
+Amerikan Ordusunun İzmirli Develeri (ABD, 1856): ordu çöl taşımacılığı için deve aldı; at ve katırlar develerden ürktü; develer 1864'te açık artırmayla satıldı; İzmirli Hacı Ali'nin Quartzsite'taki mezarında tepesinde bakır deve olan piramit var.
 
 ## Senaryo (seslendirilecek TAM metin, değiştirme)
-Bir demiryolunun makaslarını dokuz yıl boyunca bir babun yönetti. Anlatılana göre hiç hata yapmadan.
-Bin sekiz yüz seksenler, Güney Afrika. Makasçı Ceyms Vayd, trenden düşüp iki bacağını kaybediyor.
-Çözümü ilginç: Cek adında bir babun alıyor.
-Cek önce tekerlekli sandalyesini itiyor. Sonra makas kollarını çekmeyi öğreniyor.
-Bir gün biri, makasları bir maymunun değiştirdiğini görüp şikâyet ediyor.
-Şirket müfettiş gönderiyor. Cek sınavı kusursuz geçiyor.
-Ve işe alınıyor. Maaşı: günde yirmi sent, haftada yarım şişe bira.
-Yani şikâyet eden adam, bir maymunu memur yapmış oldu.
+Amerikan ordusu İzmir'den deve aldı. Planı düşman değil, katırlar bozdu.
+Bin sekiz yüz elli altı. Ordu çölü geçmek için otuz üç deve topluyor. Yirmi biri İzmirli.
+Yanlarında İzmirli deveci Hacı Ali de var. Amerikalılar ona "Hay Coli" diyor.
+Develer çölü geçip geri dönüyor. Ama ordunun atları ve katırları, deveyi görünce çığlık çığlığa kaçıyor.
+Derken ülke karışıyor, para kesiliyor. Develer açık artırmayla satılıyor.
+Bugün Arizona'da taştan bir piramit var. Altında Hacı Ali yatıyor.
+Tepesinde de ordunun istemediği o deve.
 
 ## Kapak başlığı
-MAKASÇI / BİR BABUN!  (vurgu: 1. satır sarı)
-Kapak karakteri: babun Jack yakın planda, makas kolunu tutarken, gözleri net (kafa küresinin yüzeyinde), arkada sinyal direği ve ray; yıldız/ünlem efekti; day ışığı.
+ORDUYA DEVE / ALINDI!  (vurgu: 1. satır sarı)
+Kapak karakteri: DEVE (hikâyenin kahramanı) yakın planda, asker şapkalı, gözleri net (kafa yüzeyinde), arkada çöl; yıldız/ünlem; day ışığı.
 
 ## Görsel plan (öneri)
-- Babun modeli (3B, emu/akbaba gibi basit şekillerden): gri-kahve gövde, pembe-gri uzun burun, gözler kafa yüzeyinde, uzun kollar (makas kolunu çekebilmeli), kuyruk; frame() içinde kol açısı.
-- Mekân: kurak Karoo manzarası (sarımsı toprak, seyrek çalı, uzakta tepeler), raylar (uzun kutular + traversler), sinyal kulübesi, makas kolları (sıra halinde kırmızı-beyaz kollar), semafor sinyal direği; tabela "UITENHAGE 1880'LER".
-- Kanca: Jack kolları çekiyor, tren geçiyor (basit lokomotif: silindir kazan + kabin + baca dumanı puff).
-- Kaza: Vayd vagonlar arasında atlıyor → toz "puff", kan yok; sonra tekerlekli sandalyede (sandalye + iki büyük tekerlek), bacaksız gösterimi ima ile (battaniye örtülü).
-- Jack sandalyeyi itiyor (sevimli), kolları çekmeyi öğreniyor (Vayd işaret ediyor, Jack taklit).
-- Şikâyet: trendeki şapkalı yolcu penceresinden bakıp "anger"/"exclaim", mektup prop'u.
-- Müfettiş: bowler şapkalı, gözlüklü, not defteri; sınav: sinyal kartları, Jack doğru kolu çekiyor, "check" efektleri.
-- Maaş: masa üstünde madeni paralar + yarım bira şişesi (kahverengi şişe), Jack mutlu.
-- Ters köşe: şikâyetçi adam gazete "BABUN MEMUR OLDU!" okuyup facepalm; Jack memur şapkasıyla (cap) selam veriyor. Müzik kesilir, sting.
+- Deve modeli (3B, basit şekiller): uzun kıvrık boyun, hörgüç, uzun kirpikli/şaşkın yüz. Tutarlı seç: HEP AYNI hörgüç sayısı (önerilen: tek hörgüç). Bacaklar yürürken gerçekten hareket etsin, gövdeyle birlikte ilerlesin.
+- Bugünkü (Makasçı Babun) videosunun çölünü kopyalama: farklı renk/mekân. İzmir limanı (deniz + yelkenli/buharlı gemi), Teksas/Kaliforniya çölü (saguaro kaktüs, kızıl kayalar), ordu kampı (çadır, çit), açık artırma kürsüsü, anıt.
+- Kanca: develer önde, arkada at/katır paniğe kapılıp kaçıyor. Katır ve at birbirinden ayırt edilsin (katır: uzun kulak).
+- "Otuz üç / yirmi biri": sayaç veya tabela "33 DEVE", "21'i İZMİR"; ekranda tek tek sayılamayacak sayıda deve gösterme ya da gösterilen sayı tabelayla çelişmesin.
+- Hacı Ali: fesli (hat:"fez") temsilî karakter, isim etiketi "HACI ALİ / Hi Jolly"; asker sevimli biçimde yanlış telaffuz ediyor (alay yok).
+- Çöl: deve kervanı sağa gidiyor, dönüşte SOLA dönüyor (gidiş-dönüş yönü tutarlı).
+- Panik: at ve katırlar deveden UZAĞA kaçıyor.
+- Açık artırma: tokmak bir kez iner → "SATILDI" tabelası o anda çıkar.
+- Final: Quartzsite, taş piramit; tepesinde bakır renkli deve; altında mezar tabelası. Siyaset yok: "ülke karışıyor" sahnesini tarafsız göster (kapanan para kasası vb.), kan/savaş yok.
 
 ## Doğrulama notları
-- Jack (baboon), Wikipedia: James "Jumper" Wide, vagonlar arasında atlarken düşüp iki bacağını dizin altından kaybetti; 1881'de Jack'i aldı; Jack tekerlekli sandalyesini itti ve gözetim altında sinyalleri kullandı; Uitenhage'de birinin şikâyeti üzerine resmi inceleme yapıldı, yeterliliği doğrulanınca işe alındı; ücret "günde yirmi sent ve haftada yarım şişe bira"; dokuz yılda hiç hata yapmadığı "yaygın olarak anlatılıyor" (rivayet olarak sunuluyor); 1890'da tüberkülozdan öldü.
-- Not: kaynak şikâyetçiyi "biri" diye anlatıyor; senaryo "biri" diyor, görselde yolcu olarak gösterilebilir.
-- Telaffuz: Ceyms Vayd (James Wide), Cek (Jack).
+- https://en.wikipedia.org/wiki/Hi_Jolly: "33 camels (three in Tunis, nine in Egypt, and 21 in Smyrna)"; 1856; Teksas–Kaliforniya gidiş-dönüşü başarılı; ordunun eşek/at/katırları ürküp panikledi; iç savaş gerilimleri nedeniyle Kongre ödenek vermedi; 1864 açık artırma (Benicia ve Camp Verde); 1902'de Quartzsite'ta öldü; 1935 taş piramit anıt, tepesinde bakır deve.
+- "Hay Coli" lakabının nasıl çıktığı kaynakta açıklanmıyor; metin yalnızca "diyor" diyor, bundan fazlasını ekleme.
 
 ## Paylaşım metinleri (taslak)
-- YouTube başlığı: Demiryolunu 9 yıl bir babun yönetti 🐒 #shorts
-- Konuya özel etiketler: #babun #demiryolu
+- YouTube başlığı: Amerikan ordusu İzmir'den deve aldı 🐫 #shorts
+- Konuya özel etiketler: #deve #izmir

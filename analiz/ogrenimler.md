@@ -12,3 +12,16 @@ Kural: tek yorum veya tek video formülü değiştirmez. ~500 görüntülenmenin
 ## Denenecekler
 - YouTube Analytics (tutma eğrisi, engaged views) Windsor'a düşünce en çok düşülen saniyeye bak; Emu ve Et Yağmuru'nu karşılaştır.
 - Instagram'da paylaşım/kaydetme 0: sonda "etiketle" gibi bir çağrı denenebilir (henüz kanıt yok).
+
+## Mantık kontrolü (KULLANICI KURALI, 2026-12-10 — HER VİDEODA ZORUNLU)
+Kullanıcı geri bildirimi: Makasçı Babun'da babun tek eliyle bir kolu tutarken iki makas kolu birden hareket etti. Bunun ve türevlerinin bir daha olmaması isteniyor.
+Teknik neden: "nomistake" çekiminde 2. ve 3. kol ayrı ayrı sallandı ama el yalnızca birine bağlıydı; "exam" çekiminde el bir koldan ötekine bir karede sıçradı.
+Plan (PLAN.md) aşamasında ve Tur 1 + Tur 2'de her çekim için sor:
+1. NEDEN–SONUÇ: Hareket eden her nesneyi hareket ettiren görünür bir şey var mı? Bir el = aynı anda bir nesne. Dokunulmayan nesne sabit kalır.
+2. TEMAS: El nesneyi gerçekten tutuyor mu; nesne elle aynı hızda ve yönde mi gidiyor? El/nesne bir kareden ötekine sıçrıyor mu (ışınlanma yok; uzanma ~6–8 karede)?
+3. SIRA: Sonuç nedenden önce gelmesin (kol çekilir → sonra sinyal/tren; tokmak iner → sonra "SATILDI").
+4. SAYI: Ekrandaki sayı metinle ve önceki çekimle aynı mı (kol, kişi, hayvan, para)?
+5. SÜREKLİLİK: Kıyafet, şapka, eldeki eşya, yön (sağ/sol), gün ışığı çekimler arasında tutarlı mı? Karakter bir şeyi almadan önce ona sahip görünmesin (ör. memur şapkası işe alınmadan önce yalnızca kapakta olabilir).
+6. FİZİK: Yürüyenin ayağı yürüyor, tekerlek dönüş yönü gidişle aynı, ağır nesne havada durmuyor, tren rayda.
+7. BAKIŞ: Karakter tepki verdiği şeye doğru mu bakıyor?
+8. KONTROL YÖNTEMİ: Hareketli çekimlerde tek kare yetmez; art arda 8–10 kareye (3–4 kare arayla) bakıp her hareketli nesnenin nedenini yaz.

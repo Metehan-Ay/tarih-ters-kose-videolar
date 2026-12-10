@@ -12,8 +12,8 @@
 | 2026-12-09 | Kuyruklu Yıldız Hapı (Halley paniği, 1910) | seçilmedi |
 | 2026-12-09 | General Penguen Nils Olav (Norveç/İskoçya, 1972–2023) | seçilmedi |
 | 2026-12-09 | Beyaz Saray'daki Dev Peynir (ABD, 1837) | seçilmedi |
-| 2026-12-10 | Yakılmadan Duramayan Keçi (Gävle keçisi, İsveç, 1966–) | seçim bekleniyor |
-| 2026-12-10 | Çorba Savaşı (Kettle War, 1784) | seçim bekleniyor |
-| 2026-12-10 | Dört Hafta Tatil Yapan Güvercin (Neubronner, Almanya, 1900'ler) | seçim bekleniyor |
-| 2026-12-10 | Dünyanın En Şaşkın Aslanı (Gripsholm, İsveç, 1700'ler, rivayet) | seçim bekleniyor |
-| 2026-12-10 | Amerikan Ordusunun İzmirli Develeri (Hacı Ali, 1856) | seçim bekleniyor |
+| 2026-12-10 | Yakılmadan Duramayan Keçi (Gävle keçisi, İsveç, 1966–) | seçilmedi |
+| 2026-12-10 | Çorba Savaşı (Kettle War, 1784) | seçilmedi |
+| 2026-12-10 | Dört Hafta Tatil Yapan Güvercin (Neubronner, Almanya, 1900'ler) | seçilmedi |
+| 2026-12-10 | Dünyanın En Şaşkın Aslanı (Gripsholm, İsveç, 1700'ler, rivayet) | seçilmedi |
+| 2026-12-10 | Amerikan Ordusunun İzmirli Develeri (Hacı Ali, 1856) | SEÇİLDİ (2026-12-11 videosu) |
