@@ -17,8 +17,8 @@
 | 2026-12-10 | Dört Hafta Tatil Yapan Güvercin (Neubronner, Almanya, 1900'ler) | seçilmedi |
 | 2026-12-10 | Dünyanın En Şaşkın Aslanı (Gripsholm, İsveç, 1700'ler, rivayet) | seçilmedi |
 | 2026-12-10 | Amerikan Ordusunun İzmirli Develeri (Hacı Ali, 1856) | SEÇİLDİ (2026-12-11 videosu) |
-| 2026-12-11 | Postacı Kediler (Liyej, Belçika, 1876) | sunuldu |
-| 2026-12-11 | Paris'e Yürüyen Zürafa (Zarafa, 1826–27) | sunuldu |
-| 2026-12-11 | Bir Gecede Şerit Değiştiren Ülke (Dagen H, İsveç, 1967) | sunuldu |
-| 2026-12-11 | Kimsenin Fark Etmediği İşgal (İsviçre–Lihtenştayn, 2007) | sunuldu |
-| 2026-12-11 | Patates Kralı ve Nöbetçiler (Prusya, 1700'ler, rivayet) | sunuldu |
+| 2026-12-11 | Postacı Kediler (Liyej, Belçika, 1876) | SEÇİLDİ (2026-12-12 videosu) |
+| 2026-12-11 | Paris'e Yürüyen Zürafa (Zarafa, 1826–27) | seçilmedi |
+| 2026-12-11 | Bir Gecede Şerit Değiştiren Ülke (Dagen H, İsveç, 1967) | seçilmedi |
+| 2026-12-11 | Kimsenin Fark Etmediği İşgal (İsviçre–Lihtenştayn, 2007) | seçilmedi |
+| 2026-12-11 | Patates Kralı ve Nöbetçiler (Prusya, 1700'ler, rivayet) | seçilmedi |

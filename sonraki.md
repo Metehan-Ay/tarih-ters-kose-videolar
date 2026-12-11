@@ -1,44 +1,35 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ÜRETİLDİ (2026-12-11 ~13:00; videolar/2026-12-11-izmirli-develer.mp4)
-Tarih: 2026-12-11
-Onay: Kullanıcı 2026-12-10 ~16:50'de 5. fikri seçti ("5. olsun yarının videosu").
+Durum: ONAYLANDI
+Tarih: 2026-12-12
+Onay: Kullanıcı 2026-12-11 ~16:45'te 1. fikri seçti ("yarın 1. yi yap").
 
 ## KULLANICI KURALI (2026-12-10, bütün videolar için geçerli)
-Kullanıcı: "babunda tek eliyle oynatmasına rağmen 2 makas değişiyor... böyle ve türevleri mantık hataları olmasın, sonraki videolarda dikkat et."
-Ayrıntılı liste: analiz/ogrenimler.md → "Mantık kontrolü". Plan yazılırken VE iki görsel turda her çekim için uygulanır. Kareler tek tek değil, ardışık (hareket boyunca) incelenir.
+Mantık hataları olmasın (bkz. analiz/ogrenimler.md → "Mantık kontrolü"). Plan yazılırken VE iki görsel turda her çekim için uygulanır; hareketli çekimlerde art arda kareler incelenir.
 
 ## Konu
-Amerikan Ordusunun İzmirli Develeri (ABD, 1856): ordu çöl taşımacılığı için deve aldı; at ve katırlar develerden ürktü; develer 1864'te açık artırmayla satıldı; İzmirli Hacı Ali'nin Quartzsite'taki mezarında tepesinde bakır deve olan piramit var.
+Postacı Kediler (Liyej, Belçika, 1876): Belçika'da kedileri sevdirmeyi amaçlayan bir dernek, 37 kediyi şehir dışına götürüp saat 14:00'te saldı; ilk kedi 18:48'de evine döndü, diğerleri bir gün içinde geldi. Dernek sonucu gazeteye bildirdi; plan hayata geçmedi.
 
 ## Senaryo (seslendirilecek TAM metin, değiştirme)
-Amerikan ordusu İzmir'den deve aldı. Planı düşman değil, katırlar bozdu.
-Bin sekiz yüz elli altı. Ordu çölü geçmek için otuz üç deve topluyor. Yirmi biri İzmirli.
-Yanlarında İzmirli deveci Hacı Ali de var. Amerikalılar ona "Hay Coli" diyor.
-Develer çölü geçip geri dönüyor. Ama ordunun atları ve katırları, deveyi görünce çığlık çığlığa kaçıyor.
-Derken ülke karışıyor, para kesiliyor. Develer açık artırmayla satılıyor.
-Bugün Arizona'da taştan bir piramit var. Altında Hacı Ali yatıyor.
-Tepesinde de ordunun istemediği o deve.
+Belçika'da bir dernek, postacılık için kedileri işe almaya kalktı. Bin sekiz yüz yetmiş altı, Liyej. Otuz yedi kedi şehir dışına götürülüyor. Plan şu: kedi salınsın, evini bulsun, boynundaki mektup da yerine ulaşsın. Saat ikide kapaklar açılıyor. İlk kedi akşam yediye doğru evde. Dernek o kadar seviniyor ki gazeteye haber veriyor. Peki diğerleri? Kimi saatler sonra, kimi ertesi gün geliyor. Proje sessizce unutuluyor. Çünkü kedi mektubu getirdi. Ama ne zaman isterse.
 
 ## Kapak başlığı
-ORDUYA DEVE / ALINDI!  (vurgu: 1. satır sarı)
-Kapak karakteri: DEVE (hikâyenin kahramanı) yakın planda, asker şapkalı, gözleri net (kafa yüzeyinde), arkada çöl; yıldız/ünlem; day ışığı.
+POSTACI / KEDİLER!  (vurgu: 1. satır sarı)
+Kapak karakteri: KEDİ (hikâyenin kahramanı) yakın planda, postacı şapkası + boynunda küçük su geçirmez mektup çantası, gözleri net (kafa yüzeyinde), arkada Liyej sokağı; yıldız/ünlem; day ışığı.
 
 ## Görsel plan (öneri)
-- Deve modeli (3B, basit şekiller): uzun kıvrık boyun, hörgüç, uzun kirpikli/şaşkın yüz. Tutarlı seç: HEP AYNI hörgüç sayısı (önerilen: tek hörgüç). Bacaklar yürürken gerçekten hareket etsin, gövdeyle birlikte ilerlesin.
-- Bugünkü (Makasçı Babun) videosunun çölünü kopyalama: farklı renk/mekân. İzmir limanı (deniz + yelkenli/buharlı gemi), Teksas/Kaliforniya çölü (saguaro kaktüs, kızıl kayalar), ordu kampı (çadır, çit), açık artırma kürsüsü, anıt.
-- Kanca: develer önde, arkada at/katır paniğe kapılıp kaçıyor. Katır ve at birbirinden ayırt edilsin (katır: uzun kulak).
-- "Otuz üç / yirmi biri": sayaç veya tabela "33 DEVE", "21'i İZMİR"; ekranda tek tek sayılamayacak sayıda deve gösterme ya da gösterilen sayı tabelayla çelişmesin.
-- Hacı Ali: fesli (hat:"fez") temsilî karakter, isim etiketi "HACI ALİ / Hi Jolly"; asker sevimli biçimde yanlış telaffuz ediyor (alay yok).
-- Çöl: deve kervanı sağa gidiyor, dönüşte SOLA dönüyor (gidiş-dönüş yönü tutarlı).
-- Panik: at ve katırlar deveden UZAĞA kaçıyor.
-- Açık artırma: tokmak bir kez iner → "SATILDI" tabelası o anda çıkar.
-- Final: Quartzsite, taş piramit; tepesinde bakır renkli deve; altında mezar tabelası. Siyaset yok: "ülke karışıyor" sahnesini tarafsız göster (kapanan para kasası vb.), kan/savaş yok.
+- Kedi modeli (3B, basit şekiller): yuvarlak kafa, üçgen kulaklar, bıyık, kuyruk; HEP AYNI renk/desen; 37 kedi gösterilecekse sayılamayacak kadar çok değil, sepetler/kafesler + "37 KEDİ" tabelası.
+- Mekânlar (önceki videolardan farklı: yeşil/yağmurlu Avrupa): Liyej meydanı (tuğla evler, nehir), dernek odası, kır yolu, kafes kapakları açılıyor (14:00 saati gösteren cep saati), ev kapısında kedi + duvar saati 6:48, gazete "KEDİ POSTASI BAŞARILI!", ertesi sabah tembel kediler, raftaki tozlu "KEDİ POSTASI" dosyası.
+- Kanca: postacı kılığında kedi mektup çantasıyla; postacı adam şaşkın.
+- Mantık: kapaklar ancak görevli açınca açılır; kediler salındığı yerden EVE doğru (tek yön) gider; saat ilerlemesi tutarlı (14:00 → 18:48 → ertesi gün sabah ışığı).
+- 5.–7. saniyede ikinci görsel sürpriz (Emu tutma eğrisi çıkarımı, kanıt zayıf): ör. "37 KEDİ" sayacı/kafes yığını pat diye belirir.
+- Siyaset yok, kan yok, hayvana eziyet yok (kafesler rahat sepetler).
 
 ## Doğrulama notları
-- https://en.wikipedia.org/wiki/Hi_Jolly: "33 camels (three in Tunis, nine in Egypt, and 21 in Smyrna)"; 1856; Teksas–Kaliforniya gidiş-dönüşü başarılı; ordunun eşek/at/katırları ürküp panikledi; iç savaş gerilimleri nedeniyle Kongre ödenek vermedi; 1864 açık artırma (Benicia ve Camp Verde); 1902'de Quartzsite'ta öldü; 1935 taş piramit anıt, tepesinde bakır deve.
-- "Hay Coli" lakabının nasıl çıktığı kaynakta açıklanmıyor; metin yalnızca "diyor" diyor, bundan fazlasını ekleme.
+- Futility Closet (2024-07-28) NYT 1876 haberini aktarıyor: "In 1876 the Belgian Society for the Elevation of the Domestic Cat transported 37 cats from Liège"; "Released at 2 p.m."; ilk kedi "had found its way home by 6:48"; "the rest followed within a day"; "Somehow the plan wasn't carried through". NYT PDF dosya adı 18760304.
+- Mental Floss: 37 kedi, Liyej, mektuplar boyunlarına su geçirmez çantalarla bağlanacaktı; ilk kedi 5 saatten kısa sürede döndü.
+- Ayrıntılar tek gazete haberine dayanıyor; metin bundan fazlasını iddia etmiyor.
 
 ## Paylaşım metinleri (taslak)
-- YouTube başlığı: Amerikan ordusu İzmir'den deve aldı 🐫 #shorts
-- Konuya özel etiketler: #deve #izmir
+- YouTube başlığı: Belçika postayı kedilere emanet etti… 🐈 #shorts
+- Konuya özel etiketler: #kedi #belçika
