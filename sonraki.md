@@ -1,6 +1,6 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ONAYLANDI
+Durum: ÜRETİLDİ (2026-12-11 ~13:00; videolar/2026-12-11-izmirli-develer.mp4)
 Tarih: 2026-12-11
 Onay: Kullanıcı 2026-12-10 ~16:50'de 5. fikri seçti ("5. olsun yarının videosu").
 

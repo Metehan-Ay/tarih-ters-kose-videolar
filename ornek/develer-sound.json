@@ -1,0 +1,8 @@
+{"voice":"work/voice.mp3","music":{"style":"happy","bpm":116,"start":0,"stop":33.9,"sting":true,"level_db":-18},
+"sfx":[{"t":0.1,"kind":"whoosh","gain_db":-9},{"t":1.2,"kind":"pop","gain_db":-8},{"t":4.47,"kind":"swish","gain_db":-9},{"t":4.73,"kind":"thud","gain_db":-11},{"t":5.2,"kind":"thud","gain_db":-12},
+{"t":5.53,"kind":"whoosh","gain_db":-9},{"t":5.6,"kind":"pop","gain_db":-8},{"t":8.2,"kind":"tick","gain_db":-9},{"t":8.47,"kind":"tick","gain_db":-9},{"t":8.73,"kind":"tick","gain_db":-9},{"t":9.0,"kind":"tick","gain_db":-9},{"t":9.27,"kind":"tick","gain_db":-9},{"t":9.47,"kind":"ding","gain_db":-10},
+{"t":11.13,"kind":"pop","gain_db":-8},{"t":11.27,"kind":"magic","gain_db":-11},{"t":12.0,"kind":"footsteps","gain_db":-9},{"t":13.67,"kind":"pop","gain_db":-9},{"t":16.0,"kind":"pop","gain_db":-8},
+{"t":17.43,"kind":"whoosh","gain_db":-9},{"t":18.53,"kind":"swish","gain_db":-9},{"t":20.4,"kind":"pop","gain_db":-9},{"t":20.97,"kind":"pop","gain_db":-9},{"t":21.6,"kind":"footsteps","gain_db":-9},
+{"t":22.33,"kind":"boing","gain_db":-10},{"t":22.63,"kind":"impact","gain_db":-11},{"t":23.23,"kind":"footsteps","gain_db":-8},{"t":24.27,"kind":"whoosh","gain_db":-9},{"t":24.9,"kind":"paper","gain_db":-8},
+{"t":26.33,"kind":"thud","gain_db":-11},{"t":26.4,"kind":"stamp","gain_db":-11},{"t":27.03,"kind":"whoosh","gain_db":-9},{"t":27.87,"kind":"pop","gain_db":-9},{"t":28.2,"kind":"pop","gain_db":-9},{"t":28.57,"kind":"stamp","gain_db":-11},{"t":28.65,"kind":"cash","gain_db":-10},
+{"t":29.43,"kind":"whoosh","gain_db":-9},{"t":32.2,"kind":"magic","gain_db":-11},{"t":36.13,"kind":"success","gain_db":-13}]}
