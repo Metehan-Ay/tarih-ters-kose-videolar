@@ -20,3 +20,7 @@ Kaynaklar: Windsor.ai (ana), Metricool ve Buffer (çapraz kontrol). YouTube Anal
 | 2026-12-10 16:01 | Kentaki Et Yağmuru | YouTube (Windsor, video_view_count) | ~23 sa | 5202 | 19 | 0 | 0,37 | engaged views/ort. izlenme/tutma/abone hâlâ boş |
 | 2026-12-10 16:01 | Kentaki Et Yağmuru | Instagram (Metricool; Windsor önbelleği ~2,7 sa eski) | ~23 sa | 291 (erişim 205) | 2 | 0 | — | 13:20'den beri değişmedi; 3 sn oranı 77, atlama 23 |
 | 2026-12-10 16:01 | Büyük Emu Savaşı | YouTube (Windsor) | ~50,5 sa | 2408 | 5 | 0 | 0,21 | — |
+| 2026-12-11 16:02 | Büyük Emu Savaşı (3. GÜN ANA KAYIT) | YouTube (Windsor) | ~74,5 sa | 2690 (Data API) · Analytics: 1754 görüntülenme, 809 engaged | 5 | 0 | 0,19 (beğeni/görüntülenme) | ort. izlenme 24,5 sn / %61,6; izlenen dk 331; paylaşım 0; abone +0/−0; trafik: Shorts akışı 1714, YT arama 27, diğer sayfa 13; tutma: en sert düşüş %14–%21 aralığı (~4,7–7,0 sn), sonda %39,6 izliyor; Buffer çapraz: 2652 |
+| 2026-12-11 16:02 | Büyük Emu Savaşı (3. GÜN ANA KAYIT) | Instagram (Windsor + Metricool + Buffer, aynı) | ~74,5 sa | 301 (erişim 233) | 5 | 0 | 2,15 (Buffer) | kaydetme 0, paylaşım 0, ort. izlenme 13,37 sn / 33,4 sn (~%40); Metricool 3 sn geçme 61,2 / atlama 38,8 |
+| 2026-12-11 16:02 | Kentaki Et Yağmuru | YouTube (Windsor) | ~47 sa | 11341 | 28 | 0 | 0,25 | ara ölçüm; 3. gün kaydı 12 Aralık |
+| 2026-12-11 16:02 | Makasçı Babun | YouTube (Windsor) / Instagram (Windsor) | ~26 sa | YT 3005 · IG 841 (erişim 563) | YT 23 · IG 7 | 0 | YT 0,77 | ara ölçüm; IG kaydetme 1, ort. izlenme 20,1 sn / 41,2 sn (~%49), 3 sn geçme 70,1 |

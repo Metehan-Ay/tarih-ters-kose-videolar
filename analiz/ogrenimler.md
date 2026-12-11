@@ -9,7 +9,11 @@ Kural: tek yorum veya tek video formülü değiştirmez. ~500 görüntülenmenin
 - (2026-12-10, zayıf — 2 video) Et Yağmuru YouTube'da ~23 saatte 5.202 görüntülenme, 19 beğeni (binde 3,7); Emu ~25 saatte 1.714 (binde 2,9), ~48 saatte 2.364 (binde 2,1). Olası nedenler: konu/merak, kapak, küçük resim, 17:00 saati, algoritma dalgalanması; ayrıştırılamıyor.
 - (2026-12-10, zayıf — <500 görüntülenme) Instagram: Et Yağmuru 3 sn'yi geçme oranı %77 (Emu %61,5), ort. izlenme 16,0 sn/%46 (Emu 13,4 sn/%40), ama beğeni 2 (Emu 5). Kanca daha iyi tutmuş olabilir. Erişim iki videoda da ~200–230'da takılı.
 
+- (2026-12-11, zayıf — tek video, 3. gün) Emu YouTube: ort. izlenme 24,5 sn (%61,6), engaged/görüntülenme ~%46, trafiğin %98'i Shorts akışı. Tutmada en sert düşüş ~5.–7. saniye (kanca bitip ilk anlatı sahnesine geçilen yer); sondaki izleyici %40, göreli tutma sonda yüksek (0,86) ama ilk üçte birde düşük (0,26–0,35). Olası neden: kancadan sonraki ilk sahnede tempo düşüyor. Denenecek: ilk 7 saniyede ikinci bir görsel sürpriz.
+- (2026-12-11, zayıf — <500 IG görüntülenme) Instagram'da Makasçı Babun ilk ~26 saatte 841 görüntülenme / 563 erişim ile ilk iki videoyu (~300) geçti; ort. izlenme %49, 3 sn geçme %70. Tek videoya bakıp formül değiştirilmedi.
+
 ## Denenecekler
+- Kancadan sonraki 5.–7. saniyede ikinci bir görsel sürpriz/şaka koymak (Emu tutma eğrisi; kanıt zayıf).
 - YouTube Analytics (tutma eğrisi, engaged views) Windsor'a düşünce en çok düşülen saniyeye bak; Emu ve Et Yağmuru'nu karşılaştır.
 - Instagram'da paylaşım/kaydetme 0: sonda "etiketle" gibi bir çağrı denenebilir (henüz kanıt yok).
 
