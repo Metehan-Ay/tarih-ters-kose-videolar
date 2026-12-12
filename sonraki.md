@@ -1,6 +1,6 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ONAYLANDI
+Durum: ÜRETİLDİ (2026-12-12, videolar/2026-12-12-postaci-kediler.mp4)
 Tarih: 2026-12-12
 Onay: Kullanıcı 2026-12-11 ~16:45'te 1. fikri seçti ("yarın 1. yi yap").
 
