@@ -11,6 +11,8 @@ Kural: tek yorum veya tek video formülü değiştirmez. ~500 görüntülenmenin
 
 - (2026-12-11, zayıf — tek video, 3. gün) Emu YouTube: ort. izlenme 24,5 sn (%61,6), engaged/görüntülenme ~%46, trafiğin %98'i Shorts akışı. Tutmada en sert düşüş ~5.–7. saniye (kanca bitip ilk anlatı sahnesine geçilen yer); sondaki izleyici %40, göreli tutma sonda yüksek (0,86) ama ilk üçte birde düşük (0,26–0,35). Olası neden: kancadan sonraki ilk sahnede tempo düşüyor. Denenecek: ilk 7 saniyede ikinci bir görsel sürpriz.
 - (2026-12-11, zayıf — <500 IG görüntülenme) Instagram'da Makasçı Babun ilk ~26 saatte 841 görüntülenme / 563 erişim ile ilk iki videoyu (~300) geçti; ort. izlenme %49, 3 sn geçme %70. Tek videoya bakıp formül değiştirilmedi.
+- (2026-12-12, zayıf — 2 video, 3'ten az) Et Yağmuru 3. gün YouTube: ort. izlenme 27,6 sn (%69,5), engaged/görüntülenme ~%53 (Emu %46, %61,6). Tutma eğrisinde en sert düşüş yine ~5–7. saniyede (Emu ile aynı yer); sonda izleyicinin %52'si kalıyor. İki videoda aynı desen: kanca bitip anlatı başladığında düşüş. Henüz 2 video; 3. video (Babun, 13 Aralık) aynı deseni gösterirse "orta" yapılacak. Postacı Kediler'de 7. saniyede "37 KEDİ!" sürprizi denendi.
+- (2026-12-12, zayıf) Instagram'da Et Yağmuru (296) ve Emu (303) ~300'de kaldı; Babun (845) ve Develer (888) yaklaşık 3 katı. Olası nedenler: hayvan kahramanlı konular, kanal hesabının ısınması, algoritma dalgalanması; ayrıştırılamıyor. Yorum yok, sinyal yok.
 
 ## Denenecekler
 - Kancadan sonraki 5.–7. saniyede ikinci bir görsel sürpriz/şaka koymak (Emu tutma eğrisi; kanıt zayıf).

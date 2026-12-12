@@ -22,3 +22,8 @@
 | 2026-12-11 | Bir Gecede Şerit Değiştiren Ülke (Dagen H, İsveç, 1967) | seçilmedi |
 | 2026-12-11 | Kimsenin Fark Etmediği İşgal (İsviçre–Lihtenştayn, 2007) | seçilmedi |
 | 2026-12-11 | Patates Kralı ve Nöbetçiler (Prusya, 1700'ler, rivayet) | seçilmedi |
+| 2026-12-12 | Kimsenin Saymadığı On Dördüncü Keçi (Ankara keçisi, Güney Afrika, 1838) | bekliyor |
+| 2026-12-12 | Köpek Yasak, Ayı Serbest (Lord Byron, Cambridge, 1807) | bekliyor |
+| 2026-12-12 | Ressam Eşek Lolo (Boronali, Paris, 1910) | bekliyor |
+| 2026-12-12 | Duvar Temizleyicisinden Oyun Hamuruna (Play-Doh, ABD) | bekliyor |
+| 2026-12-12 | Otomobilin Önünde Yürüyen Adam (Kırmızı Bayrak Yasası, İngiltere, 1865) | bekliyor |
