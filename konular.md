@@ -9,7 +9,7 @@ Her video buraya eklenir; aynı konu tekrar seçilmez.
 | 2026-12-09 | Kentaki Et Yağmuru (1876, gökten et yağdı, iki adam tadına baktı; en güçlü açıklama akbaba kusmuğu) | videolar/2026-12-09-kentaki-et-yagmuru.mp4 (PAYLAŞILDI 2026-12-09 17:00 — YouTube Metricool 460813022 (küçük resim = kapak JPG), Instagram Buffer 6b19526379afa38de309074b) |
 | 2026-12-10 | Makasçı Babun Jack (Uitenhage, Güney Afrika, 1880'ler; makasçının babunu demiryoluna resmen işe alındı) | videolar/2026-12-10-makasci-babun.mp4 (ZAMANLANDI 2026-12-10 17:00 — YouTube Metricool 462440950 (küçük resim = kapak JPG), Instagram Buffer 6b1aae2359c3064330a5bbcb) |
 | 2026-12-11 | Amerikan Ordusunun İzmirli Develeri (ABD, 1856; at ve katırlar develerden ürktü, develer açık artırmayla satıldı; Hacı Ali'nin Quartzsite'taki piramit mezarının tepesinde bakır deve) | videolar/2026-12-11-izmirli-develer.mp4 (ZAMANLANDI 2026-12-11 17:00 — YouTube Metricool 463946614 (küçük resim = kapak JPG), Instagram Buffer 6b1bfe5ebb52d4a6e6667046) |
-| 2026-12-12 | Postacı Kediler (Liyej, Belçika, 1876; dernek 37 kediyi şehir dışında saldı, ilk kedi 18:48'de evde, kalanı bir günde; proje unutuldu) | videolar/2026-12-12-postaci-kediler.mp4 (ÜRETİLDİ, paylaşım onayı bekliyor) |
+| 2026-12-12 | Postacı Kediler (Liyej, Belçika, 1876; dernek 37 kediyi şehir dışında saldı, ilk kedi 18:48'de evde, kalanı bir günde; proje unutuldu) | videolar/2026-12-12-postaci-kediler.mp4 (ZAMANLANDI 2026-12-12 17:00 — YouTube Metricool 465148458 (küçük resim = kapak JPG), Instagram Buffer 6b1d42eaf30f22d706c732e2) |
 
 ## Yedek video kuralı
 - `yedek/` klasöründe her zaman kontrol edilmiş, paylaşılmamış 1 video bulunur.

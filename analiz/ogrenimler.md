@@ -35,3 +35,9 @@ Plan (PLAN.md) aşamasında ve Tur 1 + Tur 2'de her çekim için sor:
 ## Ölçüm zamanı (KULLANICI KURALI, 2026-12-10)
 Her videonun YouTube + Instagram verisi paylaşımından 3 gün sonra alınır ve raporlanır (kullanıcı: 2. günde 48 saat dolmuyor). 11 Aralık: Emu, 12 Aralık: Et Yağmuru, 13 Aralık: Makasçı Babun, 14 Aralık: İzmirli Develer. Karşılaştırmalar 3. gün ölçümleri arasında yapılır.
 Not: Emu'nun YouTube Analytics alanları ~50. saatte Windsor'da hâlâ boştu; 3. günde boşsa ertesi gün eksikleri yeniden dene.
+
+## Üretim kuralı (KULLANICI KURALI, 2026-12-12 — HER VİDEODA ZORUNLU)
+Kullanıcı: "birdahaki videoları yapmadan önce önceki videoların analizlerini incele ve onları kullanarak kullanıcıyı videoda tutma ve beğenme gibi verileri geliştir. olabildiğince az token kullan... 1 prototip yap, tüm hatalarını düzelt ve gelişmiş halini hazırla, 3 değil 2 video yap yani max".
+1. Senaryo/plan öncesi: metrikler.md + bu dosyadaki çıkarımları oku; tutma eğrisinin düştüğü saniyeye göre plan yap (şu an: 5–7. sn'de ikinci görsel sürpriz, kısa zemin cümlesi, 1,5–3 sn kesmeler, ≤32 sn). Ne uyguladığını PLAN.md'ye ve kullanıcı özetine 1–2 satırla yaz.
+2. Token tasarrufu: önceki story.js'i şablon olarak kopyalayıp yalnız gerekli kısımları değiştir; büyük dosyaları baştan okuma; kare kontrolünü tek seferde küçük kontakt sayfalarıyla yap; gereksiz ara önizleme yapma (render öncesi en fazla 1 kare önizleme turu).
+3. EN FAZLA 2 TAM RENDER: (a) PROTOTİP tam render → Tur 1 kontrolü (her çekim baş/orta/son + Mantık kontrolü) → bulunan TÜM hataları tek seferde düzelt; (b) FİNAL: etkilenen kareleri yeniden render et → Tur 2 (sık örnekleme) ile doğrula. Üçüncü bir tam/geniş yeniden render yapma; Tur 2'de çıkan küçük hata yalnız o karelerde düzeltilir.

@@ -1,35 +1,36 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ÜRETİLDİ (2026-12-12, videolar/2026-12-12-postaci-kediler.mp4)
-Tarih: 2026-12-12
-Onay: Kullanıcı 2026-12-11 ~16:45'te 1. fikri seçti ("yarın 1. yi yap").
+Durum: ONAYLANDI
+Tarih: 2026-12-13
+Onay: Kullanıcı 2026-12-12 ~15:45'te 2. fikri seçti ("2. olsun").
 
-## KULLANICI KURALI (2026-12-10, bütün videolar için geçerli)
-Mantık hataları olmasın (bkz. analiz/ogrenimler.md → "Mantık kontrolü"). Plan yazılırken VE iki görsel turda her çekim için uygulanır; hareketli çekimlerde art arda kareler incelenir.
+## KULLANICI KURALLARI
+- (2026-12-10) Mantık hataları olmasın (analiz/ogrenimler.md → "Mantık kontrolü").
+- (2026-12-12) Üretimden ÖNCE geçmiş videoların analizini (analiz/metrikler.md + ogrenimler.md) incele ve izleyiciyi tutma/beğeni için uygula. Olabildiğince az token kullan. EN FAZLA 2 TAM RENDER: 1 prototip → tüm hataları bul/düzelt → 1 gelişmiş final (bkz. ogrenimler.md → "Üretim kuralı").
 
 ## Konu
-Postacı Kediler (Liyej, Belçika, 1876): Belçika'da kedileri sevdirmeyi amaçlayan bir dernek, 37 kediyi şehir dışına götürüp saat 14:00'te saldı; ilk kedi 18:48'de evine döndü, diğerleri bir gün içinde geldi. Dernek sonucu gazeteye bildirdi; plan hayata geçmedi.
+Köpek Yasak, Ayı Serbest (Lord Byron, Cambridge Trinity Koleji, 1807): kolej köpek beslemeyi yasaklamıştı; Byron evcil bir ayı getirdi (muhtemelen Stourbridge panayırından), 26 Ekim 1807'de Elizabeth Pigot'a mektupla övündü; ayıyla ne yapılacağı sorulunca "fellowship sınavına girsin" dedi.
 
 ## Senaryo (seslendirilecek TAM metin, değiştirme)
-Belçika'da bir dernek, postacılık için kedileri işe almaya kalktı. Bin sekiz yüz yetmiş altı, Liyej. Otuz yedi kedi şehir dışına götürülüyor. Plan şu: kedi salınsın, evini bulsun, boynundaki mektup da yerine ulaşsın. Saat ikide kapaklar açılıyor. İlk kedi akşam yediye doğru evde. Dernek o kadar seviniyor ki gazeteye haber veriyor. Peki diğerleri? Kimi saatler sonra, kimi ertesi gün geliyor. Proje sessizce unutuluyor. Çünkü kedi mektubu getirdi. Ama ne zaman isterse.
+Üniversite köpeği yasakladı. Öğrenci de ayı getirdi. Bin sekiz yüz yedi, Kembriç. Triniti Koleji'nin kuralı net: Öğrenciler köpek besleyemez. Genç şair Lord Bayron buna pek takılmıyor. Köpek yasak. Peki ayı? Ayıdan söz eden yok. Rivayete göre bir panayırdan uysal bir ayı alıyor. Onu kolejde yanında tutuyor. Arkadaşına mektup yazıp övünüyor: Yeni bir dostum var, dünyanın en iyisi, evcil bir ayı. Yöneticiler soruyor: Bu ayıyla ne yapacağız? Bayron'ın cevabı hazır. Çünkü ona göre ayı da kolejin bir üyesi olabilirdi. Bırakın, hocalık sınavına girsin.
+(Tutma düzenlemesi: "İngiltere" çıkarıldı; zemin cümlesi kısaldı, çünkü Emu ve Et Yağmuru'nda en sert düşüş 5–7. sn'deki zemin cümlesinde.)
 
 ## Kapak başlığı
-POSTACI / KEDİLER!  (vurgu: 1. satır sarı)
-Kapak karakteri: KEDİ (hikâyenin kahramanı) yakın planda, postacı şapkası + boynunda küçük su geçirmez mektup çantası, gözleri net (kafa yüzeyinde), arkada Liyej sokağı; yıldız/ünlem; day ışığı.
+KÖPEK YASAK, / AYI SERBEST!  (vurgu: 2. satır sarı)
+Kapak karakteri: AYI (kahraman) yakın planda, öğrenci kepi/atkı, gözler net; arkada taş kolej avlusu ve üstü çizili köpek tabelası; day.
 
-## Görsel plan (öneri)
-- Kedi modeli (3B, basit şekiller): yuvarlak kafa, üçgen kulaklar, bıyık, kuyruk; HEP AYNI renk/desen; 37 kedi gösterilecekse sayılamayacak kadar çok değil, sepetler/kafesler + "37 KEDİ" tabelası.
-- Mekânlar (önceki videolardan farklı: yeşil/yağmurlu Avrupa): Liyej meydanı (tuğla evler, nehir), dernek odası, kır yolu, kafes kapakları açılıyor (14:00 saati gösteren cep saati), ev kapısında kedi + duvar saati 6:48, gazete "KEDİ POSTASI BAŞARILI!", ertesi sabah tembel kediler, raftaki tozlu "KEDİ POSTASI" dosyası.
-- Kanca: postacı kılığında kedi mektup çantasıyla; postacı adam şaşkın.
-- Mantık: kapaklar ancak görevli açınca açılır; kediler salındığı yerden EVE doğru (tek yön) gider; saat ilerlemesi tutarlı (14:00 → 18:48 → ertesi gün sabah ışığı).
-- 5.–7. saniyede ikinci görsel sürpriz (Emu tutma eğrisi çıkarımı, kanıt zayıf): ör. "37 KEDİ" sayacı/kafes yığını pat diye belirir.
-- Siyaset yok, kan yok, hayvana eziyet yok (kafesler rahat sepetler).
+## Görsel plan
+- Kanca (0–3 sn): "KÖPEK YASAK" tabelası, kapıdan kocaman ayı girer (ilk karede hareket).
+- 4–7 sn (tutma düşüş noktası): ikinci görsel sürpriz — "1807 · KEMBRİÇ" rozeti patlarken ayı tabelanın yanında poz verir / tabeladaki köpek ikonuna bakar.
+- Avlu, panayır çadırı, kolej odası (mektup yazan Byron temsilî karakter, isim kartı), yöneticiler toplantısı, final: sınav salonunda kep giymiş ayı sıra başında.
+- Kesmeler 1,5–3 sn; her 3–4 sn'de bir görsel olay. Toplam ≤ 32 sn.
+- Byron temsilî karakter; alay yok. Ayıya eziyet yok (zincir yok).
 
 ## Doğrulama notları
-- Futility Closet (2024-07-28) NYT 1876 haberini aktarıyor: "In 1876 the Belgian Society for the Elevation of the Domestic Cat transported 37 cats from Liège"; "Released at 2 p.m."; ilk kedi "had found its way home by 6:48"; "the rest followed within a day"; "Somehow the plan wasn't carried through". NYT PDF dosya adı 18760304.
-- Mental Floss: 37 kedi, Liyej, mektuplar boyunlarına su geçirmez çantalarla bağlanacaktı; ilk kedi 5 saatten kısa sürede döndü.
-- Ayrıntılar tek gazete haberine dayanıyor; metin bundan fazlasını iddia etmiyor.
+- Cambridge Üniversitesi: mektup 26 Ekim 1807, Elizabeth Pigot'a: "I have got a new friend, the finest in the world, a tame bear"; ayı köpek yasağına rağmen tutuldu, muhtemelen Stourbridge Fair'den. https://www.cam.ac.uk/research/news/lord-byron-and-the-bears-beneath-cambridge
+- "He should sit for a fellowship" cevabı: https://wordsworth.org.uk/blog/2015/04/21/bears-badgers-and-boatswain-lord-byron-and-his-animals/
+- Panayır ayrıntısı "rivayete göre" ile verildi.
 
 ## Paylaşım metinleri (taslak)
-- YouTube başlığı: Belçika postayı kedilere emanet etti… 🐈 #shorts
-- Konuya özel etiketler: #kedi #belçika
+- YouTube başlığı: Köpek yasaktı… o da ayı getirdi 🐻 #shorts
+- Konuya özel etiketler: #ayı #byron
