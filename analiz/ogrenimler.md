@@ -79,3 +79,15 @@ Kaçınılacak: tek kişilik dram, kan/ölüm, çok bilinen ve Türkçede çok i
 - Süre hedefi 25–35 sn. Seslendirme 80+ kelimede ~39 sn'ye çıkıyor, senaryoyu 70–75 kelimede tut. (Shorts'ta kısa video döngüye girer. vidIQ'nun alıntıladığı çalışmaya göre 13 ve 60 sn öne çıkıyor. Zayıf kanıt.)
 - Son cümle "birine gönderilecek" kadar kısa ve alıntılanabilir olsun (IG gönderim sinyali). Instagram açıklamasında "Bunu kime gönderirdin?" gibi sohbet çağrısı denenebilir (DENEME, 3 video sonra ölç).
 - Özgünlük: görsel ve kurgu her videoda farklı (IG %70 benzerlik cezası).
+
+## Etkileşim taktikleri (KULLANICI ONAYI, 2026-12-14 — 15 Aralık videosundan itibaren DENEME; 3 video sonra ölç)
+Kullanıcı: "olabilir modern taktikleri dene hatta video sonuna sözlü olmasa da bilişsel bir mesaj için beğeni ve abone (instada takip et) koyabiliriz."
+1. **Video sonu görsel çağrı (sessiz, seslendirme yok):** Son ~1,5 sn'de, ters köşe cümlesi biterken mevcut son çekimin ÜSTÜNE küçük animasyonlu kart. Video uzatılmaz, ölü süre eklenmez; tutma ve döngü bozulmasın. Kart ekranın alt-ortasında (y≈1450–1650), altyazıyla çakışmaz. Kapakta ya da ilk saniyelerde ASLA yok.
+   - YouTube sürümü: 👍 simgesi + "BEĞEN" ve kırmızı "ABONE OL" butonu (+ zil). Dosya: videolar/<ad>.mp4
+   - Instagram sürümü: ❤️ + "BEĞEN" ve "TAKİP ET" butonu. Dosya: videolar/<ad>-ig.mp4
+   - Uygulama: story.js'te `cta` bayrağı (meta veya ortam değişkeni) ile yalnız son ~45 kare iki kez render edilir; ya da finish sonrası ffmpeg ile PNG kart bindirilir (tercih: ikinci yöntem, ekstra render yok). Instagram gönderisi -ig dosyasıyla yapılır.
+2. **Instagram açıklaması:** kanca + emoji + kısa soru ("Bunu kime gönderirdin?" veya konuya özel soru) + 5 hashtag. DM gönderimi en güçlü sinyal.
+3. **YouTube:** açıklamanın ilk satırında konuya özel bir soru ("Sence bu kural neden yoktu?"). İlk yorum (firstCommentText) Metricool'da YouTube için çalışıyorsa sabitlenmeye uygun bir soru yorumu. Çalışmıyorsa atla.
+4. **Döngü (loop):** Son kare/son cümle ilk kareye bağlanabiliyorsa bağla. Shorts'ta tekrar izleme görüntülenme sayılıyor.
+5. **Ekranda anahtar kelime:** İlk 1 sn'de konuyu anlatan 2–3 kelimelik büyük yazı (kapak başlığının devamı). IG keşif ve arama için açıklamada anahtar kelime ("tarih", konu adı) kullan.
+Ölçüm: 15–17 Aralık videolarında erişim başına gönderim/paylaşım, yorum, beğeni oranı, abone/takipçi artışı ve son 2 sn tutma oranı, önceki 5 videoyla karşılaştırılacak. Tutma sonda belirgin düşerse kart kısaltılır.

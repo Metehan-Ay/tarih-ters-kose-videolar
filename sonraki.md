@@ -34,6 +34,11 @@ Kapak karakteri: MEY (küçük kız, build:"kid") yakın planda, ceketinde kocam
 - İnsan gönderme yasağı 1914'te geldi (Yahoo fact check: "Postmaster general barred sending people through the mail in 1914").
 - Vagonda yanında akrabası olan bir posta memuru vardı.
 
+## Etkileşim denemesi (kullanıcı onayı 2026-12-14; ayrıntı: analiz/ogrenimler.md → "Etkileşim taktikleri")
+- Son ~1,5 sn (ters köşe cümlesi biterken) sessiz görsel kart: YouTube sürümünde "👍 BEĞEN + ABONE OL", Instagram sürümünde (-ig.mp4) "❤️ BEĞEN + TAKİP ET". Video uzamaz, altyazıyla çakışmaz.
+- Instagram açıklaması: Çocuğu pul yapıştırıp postayla yolladılar 📮 Bunu kime gönderirdin? #tarih #komik #ilginçbilgiler #tarihterskose #posta
+- YouTube açıklaması 1. satır sonuna soru: "Sence neden kimse bu kuralı düşünmemişti?"
+
 ## Paylaşım metinleri (taslak)
 - YouTube başlığı: Çocuğu pul yapıştırıp postayla yolladılar 📮 #shorts
 - Konuya özel etiketler: #posta #absürt
