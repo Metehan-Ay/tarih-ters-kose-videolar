@@ -48,3 +48,34 @@ Kullanıcı: "birdahaki videoları yapmadan önce önceki videoların analizleri
 
 ## Kullanıcı tercihi (KULLANICI, 2026-12-14)
 "İnsanlar absürt ve değişik şeyleri seviyor." → 5 fikrin çoğu belirgin şekilde ABSÜRT/garip olsun (kural boşlukları, saçma resmî kararlar, beklenmedik nesne/hayvan kullanımı); görsel anlatımda absürt detayı büyüt. (Veri tarafı: Et Yağmuru en çok görüntülenen video — uyumlu, kanıt zayıf.)
+
+## Video türü analizi (KULLANICI İSTEĞİ, 2026-12-14 — fikir seçiminde kullan)
+Kullanıcı: "bunun gibi insanların ve algoritmanın sevdiği video türlerini de analiz et."
+
+### Algoritma ne ölçüyor (kaynaklı, güçlü)
+- YouTube Shorts: "İzlendi / Kaydırıldı" oranı (ilk 1–3 sn), ortalama izlenme süresi ve izlenme yüzdesi, memnuniyet (beğeni/anket), izleyicinin konu ilgisi. Önce küçük bir test kitlesine gösterilir, tutarsa genişler. Hashtag etkisi %1'in altında, paylaşım sıklığı ve abone sayısı sıralama sinyali değil. YouTube'a göre algoritmanın "video türü hakkında bir fikri yok". Belirleyici olan izleyici tepkisi. (vidIQ, Metricool)
+- Instagram Reels (Mosseri): izlenme süresi/tamamlama, erişim başına beğeni, erişim başına DM ile gönderim. Gönderim beğeniden daha ağır sayılıyor. İzlenmelerin ~%55'i takipçi olmayanlardan geliyor. %70+ görsel/işitsel benzerlik "özgün değil" cezası alıyor. (SocialPilot)
+- Bizim zayıf noktamız: tüm videolarda paylaşım/gönderim 0, yorum 0. Tutma iyi (%65–78), beğeni ve paylaşım düşük.
+
+### Bizim videolarımız türe göre (3. gün YouTube; kanıt: zayıf–orta, 5 video)
+| Tür | Örnek | Görüntülenme | Beğeni ‰ | Ort. izlenme % | IG görüntülenme |
+|---|---|---|---|---|---|
+| İmkânsız doğa olayı + iğrenç-komik ("gökten et") | Et Yağmuru | 13.226 | 2,4 | 69,5 (şimdi 78) | ~296 |
+| Hayvan resmî işe alındı / kurum ciddiye aldı | Babun, Develer, (Postacı Kediler) | 4,8 bin / 3,2 bin / ~1,4 bin (47. sa) | 5,1 / 5,1 / ~5 | ~71–72 | ~850–890 |
+| Ordu/devlet hayvana yenildi | Emu | 2.690 | 1,9 | 61,6 | ~300 |
+Okuma: GÖRÜNTÜLENME en çok "bu imkânsız" dedirten absürt olaydan geldi. BEĞENİ ve Instagram erişimi ise sevimli hayvan kahramanı ile "resmî kurum saçma kararı ciddiye alıyor" ikilisinde daha yüksek. Kedi ikinci kez kullanılınca (Postacı Kediler) düşük kaldı. Aynı hayvan/tema art arda gelince etkisi azalıyor olabilir (zayıf).
+
+### Öncelikli türler (puan: algoritma sinyali + bizim verimiz + kullanıcı tercihi "absürt")
+1. **"Bu nasıl mümkün?!" absürt olay**: gökten yağan şey, kaybolan günler, imkânsız kaza. Kanca ilk karede görsel. En yüksek izlenme potansiyeli.
+2. **Kural boşluğu / bürokrasi saçmalığı**: "Kural X'i yasaklıyor ama Y'yi değil" (Byron'ın ayısı, postayla çocuk). Ters köşe son cümlede. Paylaşmalık ("arkadaşına gönder") açı taşır.
+3. **Hayvan resmî görevde**: işe alınan, rütbe verilen, belediye başkanı yapılan hayvan. En yüksek beğeni ve IG erişimi. Aynı hayvanı art arda kullanma.
+4. **Dev planın gülünç çöküşü**: ordu, devlet veya şirket küçük bir sebeple rezil olur (Emu, develer ve katırlar). İzlenme orta, ama son ters köşe güçlüyse iyi.
+5. **"Hâlâ bugün etkisi var" ters köşesi**: tarihi saçmalığın bugüne kalan izi (İngiltere'de vergi yılı 6 Nisan). Kaydetme ve paylaşım tetikleyebilir.
+Kaçınılacak: tek kişilik dram, kan/ölüm, çok bilinen ve Türkçede çok işlenmiş konular (Napolyon'un tavşanları, başsız tavuk Mike).
+
+### Uygulama kuralları (fikir ve senaryo)
+- Her gün 5 fikrin en az 2'si tür 1 veya 2, en az 1'i tür 3 olsun. Aynı hayvan türü 7 gün içinde tekrar etmesin.
+- Kanca ilk 1–2 sn'de GÖRSEL absürtlük (sadece cümle değil). 5–8. sn'de ikinci sürpriz (orta kanıt).
+- Süre hedefi 25–35 sn. Seslendirme 80+ kelimede ~39 sn'ye çıkıyor, senaryoyu 70–75 kelimede tut. (Shorts'ta kısa video döngüye girer. vidIQ'nun alıntıladığı çalışmaya göre 13 ve 60 sn öne çıkıyor. Zayıf kanıt.)
+- Son cümle "birine gönderilecek" kadar kısa ve alıntılanabilir olsun (IG gönderim sinyali). Instagram açıklamasında "Bunu kime gönderirdin?" gibi sohbet çağrısı denenebilir (DENEME, 3 video sonra ölç).
+- Özgünlük: görsel ve kurgu her videoda farklı (IG %70 benzerlik cezası).
