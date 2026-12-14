@@ -14,6 +14,10 @@ Kural: tek yorum veya tek video formülü değiştirmez. ~500 görüntülenmenin
 - (2026-12-12, zayıf — 2 video, 3'ten az) Et Yağmuru 3. gün YouTube: ort. izlenme 27,6 sn (%69,5), engaged/görüntülenme ~%53 (Emu %46, %61,6). Tutma eğrisinde en sert düşüş yine ~5–7. saniyede (Emu ile aynı yer); sonda izleyicinin %52'si kalıyor. İki videoda aynı desen: kanca bitip anlatı başladığında düşüş. Henüz 2 video; 3. video (Babun, 13 Aralık) aynı deseni gösterirse "orta" yapılacak. Postacı Kediler'de 7. saniyede "37 KEDİ!" sürprizi denendi.
 - (2026-12-12, zayıf) Instagram'da Et Yağmuru (296) ve Emu (303) ~300'de kaldı; Babun (845) ve Develer (888) yaklaşık 3 katı. Olası nedenler: hayvan kahramanlı konular, kanal hesabının ısınması, algoritma dalgalanması; ayrıştırılamıyor. Yorum yok, sinyal yok.
 
+- (2026-12-14, ORTA — 3 video aynı desen: Emu, Et Yağmuru, Develer) YouTube tutma eğrisinde en sert düşüş her videoda ~5–8. saniyede (kanca bitip zemin anlatısı başlarken). Develer'de en dik kısım 6,7–7,5 sn; sonda %51,5 kalıyor. → Kanca sonrası 5–8. sn'de görsel sürpriz + kısa zemin cümlesi kuralı korunur (Postacı Kediler ve Byron'da uygulandı; etkisi 15 ve 17 Aralık'ta ölçülecek).
+- (2026-12-14, zayıf) Beğeni oranı: Develer ve Babun binde ~5,1, Et Yağmuru binde 2,4, Emu binde 1,9. Hayvan kahramanlı, "kurum hayvanı işe aldı/kullandı" konuları daha çok beğeni alıyor olabilir; görüntülenme ise Et Yağmuru'nda en yüksek (merak/iğrenç-komik kanca). Örneklem küçük.
+- (2026-12-14) Instagram verisi Windsor'dan alınamadı: hesap Instagram'da "checkpoint" (güvenlik doğrulaması) istiyor; Metricool reels de boş döndü. Kullanıcı instagram.com'a girip doğrulamayı tamamlamalı.
+
 ## Denenecekler
 - Kancadan sonraki 5.–7. saniyede ikinci bir görsel sürpriz/şaka koymak (Emu tutma eğrisi; kanıt zayıf).
 - YouTube Analytics (tutma eğrisi, engaged views) Windsor'a düşünce en çok düşülen saniyeye bak; Emu ve Et Yağmuru'nu karşılaştır.

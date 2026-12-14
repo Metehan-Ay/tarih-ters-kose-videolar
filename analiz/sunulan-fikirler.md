@@ -27,3 +27,8 @@
 | 2026-12-12 | Ressam Eşek Lolo (Boronali, Paris, 1910) | seçilmedi |
 | 2026-12-12 | Duvar Temizleyicisinden Oyun Hamuruna (Play-Doh, ABD) | seçilmedi |
 | 2026-12-12 | Otomobilin Önünde Yürüyen Adam (Kırmızı Bayrak Yasası, İngiltere, 1865) | seçilmedi |
+| 2026-12-14 | Postayla Yollanan Çocuk (May Pierstorff, Idaho, ABD, 1914) | sunuldu (karar bekleniyor) |
+| 2026-12-14 | İstasyon Şefi Kedi Tama (Kişi istasyonu, Japonya, 2007) | sunuldu (karar bekleniyor) |
+| 2026-12-14 | Gübre Olan Kedi Mumyaları (Beni Hasan → Liverpool, 1888–1890) | sunuldu (karar bekleniyor) |
+| 2026-12-14 | On Bir Günü Kaybolan Ülke (İngiltere, 1752; vergi yılı hâlâ 6 Nisan) | sunuldu (karar bekleniyor) |
+| 2026-12-14 | Kediyi Belediye Başkanı Yapan Kasaba (Stubbs, Talkeetna, Alaska, 1997–2017) | sunuldu (karar bekleniyor) |
