@@ -45,3 +45,6 @@ Kullanıcı: "birdahaki videoları yapmadan önce önceki videoların analizleri
 1. Senaryo/plan öncesi: metrikler.md + bu dosyadaki çıkarımları oku; tutma eğrisinin düştüğü saniyeye göre plan yap (şu an: 5–7. sn'de ikinci görsel sürpriz, kısa zemin cümlesi, 1,5–3 sn kesmeler, ≤32 sn). Ne uyguladığını PLAN.md'ye ve kullanıcı özetine 1–2 satırla yaz.
 2. Token tasarrufu: önceki story.js'i şablon olarak kopyalayıp yalnız gerekli kısımları değiştir; büyük dosyaları baştan okuma; kare kontrolünü tek seferde küçük kontakt sayfalarıyla yap; gereksiz ara önizleme yapma (render öncesi en fazla 1 kare önizleme turu).
 3. EN FAZLA 2 TAM RENDER: (a) PROTOTİP tam render → Tur 1 kontrolü (her çekim baş/orta/son + Mantık kontrolü) → bulunan TÜM hataları tek seferde düzelt; (b) FİNAL: etkilenen kareleri yeniden render et → Tur 2 (sık örnekleme) ile doğrula. Üçüncü bir tam/geniş yeniden render yapma; Tur 2'de çıkan küçük hata yalnız o karelerde düzeltilir.
+
+## Kullanıcı tercihi (KULLANICI, 2026-12-14)
+"İnsanlar absürt ve değişik şeyleri seviyor." → 5 fikrin çoğu belirgin şekilde ABSÜRT/garip olsun (kural boşlukları, saçma resmî kararlar, beklenmedik nesne/hayvan kullanımı); görsel anlatımda absürt detayı büyüt. (Veri tarafı: Et Yağmuru en çok görüntülenen video — uyumlu, kanıt zayıf.)

@@ -23,12 +23,12 @@
 | 2026-12-11 | Kimsenin Fark Etmediği İşgal (İsviçre–Lihtenştayn, 2007) | seçilmedi |
 | 2026-12-11 | Patates Kralı ve Nöbetçiler (Prusya, 1700'ler, rivayet) | seçilmedi |
 | 2026-12-12 | Kimsenin Saymadığı On Dördüncü Keçi (Ankara keçisi, Güney Afrika, 1838) | seçilmedi |
-| 2026-12-12 | Köpek Yasak, Ayı Serbest (Lord Byron, Cambridge, 1807) | SEÇİLDİ (2026-12-13 videosu) |
+| 2026-12-12 | Köpek Yasak, Ayı Serbest (Lord Byron, Cambridge, 1807) | SEÇİLDİ (2026-12-14'te üretilip paylaşıldı) |
 | 2026-12-12 | Ressam Eşek Lolo (Boronali, Paris, 1910) | seçilmedi |
 | 2026-12-12 | Duvar Temizleyicisinden Oyun Hamuruna (Play-Doh, ABD) | seçilmedi |
 | 2026-12-12 | Otomobilin Önünde Yürüyen Adam (Kırmızı Bayrak Yasası, İngiltere, 1865) | seçilmedi |
-| 2026-12-14 | Postayla Yollanan Çocuk (May Pierstorff, Idaho, ABD, 1914) | sunuldu (karar bekleniyor) |
-| 2026-12-14 | İstasyon Şefi Kedi Tama (Kişi istasyonu, Japonya, 2007) | sunuldu (karar bekleniyor) |
-| 2026-12-14 | Gübre Olan Kedi Mumyaları (Beni Hasan → Liverpool, 1888–1890) | sunuldu (karar bekleniyor) |
-| 2026-12-14 | On Bir Günü Kaybolan Ülke (İngiltere, 1752; vergi yılı hâlâ 6 Nisan) | sunuldu (karar bekleniyor) |
-| 2026-12-14 | Kediyi Belediye Başkanı Yapan Kasaba (Stubbs, Talkeetna, Alaska, 1997–2017) | sunuldu (karar bekleniyor) |
+| 2026-12-14 | Postayla Yollanan Çocuk (May Pierstorff, Idaho, ABD, 1914) | SEÇİLDİ (2026-12-15 videosu) |
+| 2026-12-14 | İstasyon Şefi Kedi Tama (Kişi istasyonu, Japonya, 2007) | seçilmedi |
+| 2026-12-14 | Gübre Olan Kedi Mumyaları (Beni Hasan → Liverpool, 1888–1890) | seçilmedi |
+| 2026-12-14 | On Bir Günü Kaybolan Ülke (İngiltere, 1752; vergi yılı hâlâ 6 Nisan) | seçilmedi |
+| 2026-12-14 | Kediyi Belediye Başkanı Yapan Kasaba (Stubbs, Talkeetna, Alaska, 1997–2017) | seçilmedi |
