@@ -8,13 +8,14 @@ Onay: Kullanıcı 2026-12-14 ~16:05'te "diğer video 1. olsun" dedi.
 - (2026-12-10) Mantık hataları olmasın (analiz/ogrenimler.md → "Mantık kontrolü").
 - (2026-12-12) Üretimden ÖNCE geçmiş videoların analizini (analiz/metrikler.md + ogrenimler.md) incele ve izleyiciyi tutma/beğeni için uygula. Olabildiğince az token kullan. EN FAZLA 2 TAM RENDER: 1 prototip → tüm hataları bul/düzelt → 1 gelişmiş final (bkz. ogrenimler.md → "Üretim kuralı").
 - (2026-12-14) "İnsanlar absürt ve değişik şeyleri seviyor." → Fikir seçerken ve görsel anlatımda absürtlüğü öne çıkar (bkz. ogrenimler.md → "Kullanıcı tercihi").
-- Süre: Byron senaryosu (82 kelime) 38,8 sn seslendirildi; bu senaryo ~85 kelime → ~39–40 sn bekleniyor.
+- (2026-12-14) Senaryoda ana kelimeler korunur, yardımcı kelimelerle kısaltılır; hedef ≤ 35 sn (Kaan ≈ 0,47 sn/kelime → ≤ 72 kelime).
 
 ## Konu
 Postayla Yollanan Çocuk (ABD, 1914): Ocak 1913'te başlayan koli postası (Parcel Post) ağırlık sınırı altındaki paketleri kabul ediyordu. 19 Şubat 1914'te 4 yaşındaki May Pierstorff, ceketine yapıştırılan 53 sentlik pulla Grangeville'den Lewiston'a (Idaho, ~117 km) posta vagonunda gönderildi ve büyükannesine teslim edildi. Ardından posta idaresi insan gönderilmesini yasakladı.
 
 ## Senaryo (seslendirilecek TAM metin, değiştirme)
-Anne babası çocuğu postaya verdi. Hem de pul yapıştırıp. Bin dokuz yüz on dört, Amerika. Posta idaresi yeni bir hizmet başlatmış: Koli postası. Belli bir ağırlığın altındaki her şey gönderilebiliyor. Bir aile hesap yapıyor. Tren bileti pahalı, pul ucuz. Dört yaşındaki Mey'in ceketine elli üç sentlik pul yapıştırıyorlar. Mey posta vagonunda yüz kilometreden fazla yol gidiyor ve büyükannesine teslim ediliyor. Gazeteler çılgına dönüyor. Sonunda idare yeni bir kural çıkarıyor: İnsan gönderilmez. Çünkü o güne kadar kimse bunu yazmayı düşünmemişti.
+Anne babası çocuğu postaya verdi. Pul yapıştırıp. Bin dokuz yüz on dört, Amerika. Postanın yeni hizmeti: Koli postası. Belli ağırlığın altındaki her şey gönderilebilir. Bir aile hesaplıyor: Tren bileti pahalı, pul ucuz. Dört yaşındaki Mey'in ceketine elli üç sentlik pul yapıştırılıyor. Mey posta vagonunda yüz kilometreden fazla gidip büyükannesine teslim ediliyor. Gazeteler çılgına dönüyor. İdare yeni kural çıkarıyor: İnsan gönderilmez. Çünkü o güne kadar kimse bunu yazmayı düşünmemişti.
+(Kullanıcı 2026-12-14: ana kelimeler korundu, yalnız yardımcı kelimeler atıldı. 85 → 68 kelime, Kaan hızıyla ~32–33 sn.)
 
 ## Kapak başlığı
 ÇOCUĞU / POSTAYLA YOLLADILAR!  (vurgu: 2. satır sarı)
