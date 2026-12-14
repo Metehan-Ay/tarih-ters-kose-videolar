@@ -1,6 +1,6 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ONAYLANDI
+Durum: ÜRETİLDİ (2026-12-14; 13-12 çalışmasında üretilmemişti)
 Tarih: 2026-12-13
 Onay: Kullanıcı 2026-12-12 ~15:45'te 2. fikri seçti ("2. olsun").
 
