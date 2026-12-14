@@ -89,5 +89,5 @@ Kullanıcı: "olabilir modern taktikleri dene hatta video sonuna sözlü olmasa 
 2. **Instagram açıklaması:** kanca + emoji + kısa soru ("Bunu kime gönderirdin?" veya konuya özel soru) + 5 hashtag. DM gönderimi en güçlü sinyal.
 3. **YouTube:** açıklamanın ilk satırında konuya özel bir soru ("Sence bu kural neden yoktu?"). İlk yorum (firstCommentText) Metricool'da YouTube için çalışıyorsa sabitlenmeye uygun bir soru yorumu. Çalışmıyorsa atla.
 4. **Döngü (loop):** Son kare/son cümle ilk kareye bağlanabiliyorsa bağla. Shorts'ta tekrar izleme görüntülenme sayılıyor.
-5. **Ekranda anahtar kelime:** İlk 1 sn'de konuyu anlatan 2–3 kelimelik büyük yazı (kapak başlığının devamı). IG keşif ve arama için açıklamada anahtar kelime ("tarih", konu adı) kullan.
+5. ~~Ekranda anahtar kelime (ilk 1 sn büyük yazı)~~ — İPTAL (kullanıcı 2026-12-14: "çok yapay görünür"). Uygulama. 2026-12-21'de veriye bakıp yeniden değerlendir veya kullanıcı görüşünü bekle. IG açıklamasında anahtar kelime kullanımı sürer.
 Ölçüm: 15–17 Aralık videolarında erişim başına gönderim/paylaşım, yorum, beğeni oranı, abone/takipçi artışı ve son 2 sn tutma oranı, önceki 5 videoyla karşılaştırılacak. Tutma sonda belirgin düşerse kart kısaltılır.

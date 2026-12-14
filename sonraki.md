@@ -10,6 +10,9 @@ Onay: Kullanıcı 2026-12-14 ~16:05'te "diğer video 1. olsun" dedi.
 - (2026-12-14) "İnsanlar absürt ve değişik şeyleri seviyor." → Fikir seçerken ve görsel anlatımda absürtlüğü öne çıkar (bkz. ogrenimler.md → "Kullanıcı tercihi").
 - (2026-12-14) Senaryoda ana kelimeler korunur, yardımcı kelimelerle kısaltılır; hedef ≤ 35 sn (Kaan ≈ 0,47 sn/kelime → ≤ 72 kelime).
 
+- (2026-12-14) Kullanıcıya cevaplar KISA olsun (token tasarrufu); üretim ve kontrol kalitesi düşmesin.
+- (2026-12-14) Açılışta büyük konu yazısı KULLANMA (yapay görünür); 2026-12-21'de veriyle yeniden bak.
+
 ## Konu
 Postayla Yollanan Çocuk (ABD, 1914): Ocak 1913'te başlayan koli postası (Parcel Post) ağırlık sınırı altındaki paketleri kabul ediyordu. 19 Şubat 1914'te 4 yaşındaki May Pierstorff, ceketine yapıştırılan 53 sentlik pulla Grangeville'den Lewiston'a (Idaho, ~117 km) posta vagonunda gönderildi ve büyükannesine teslim edildi. Ardından posta idaresi insan gönderilmesini yasakladı.
 
