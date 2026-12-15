@@ -1,8 +1,8 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ÜRETİLDİ (2026-12-15 sabah; videolar/2026-12-15-postayla-yollanan-cocuk.mp4, Instagram: -ig.mp4)
-Tarih: 2026-12-15
-Onay: Kullanıcı 2026-12-14 ~16:05'te "diğer video 1. olsun" dedi.
+Durum: ONAYLANDI
+Tarih: 2026-12-16
+Onay: Kullanıcı 2026-12-15 ~16:05'te "3. senaryo olsun" dedi.
 
 ## KULLANICI KURALLARI
 - (2026-12-10) Mantık hataları olmasın (analiz/ogrenimler.md → "Mantık kontrolü").
@@ -14,34 +14,30 @@ Onay: Kullanıcı 2026-12-14 ~16:05'te "diğer video 1. olsun" dedi.
 - (2026-12-14) Açılışta büyük konu yazısı KULLANMA (yapay görünür); 2026-12-21'de veriyle yeniden bak.
 
 ## Konu
-Postayla Yollanan Çocuk (ABD, 1914): Ocak 1913'te başlayan koli postası (Parcel Post) ağırlık sınırı altındaki paketleri kabul ediyordu. 19 Şubat 1914'te 4 yaşındaki May Pierstorff, ceketine yapıştırılan 53 sentlik pulla Grangeville'den Lewiston'a (Idaho, ~117 km) posta vagonunda gönderildi ve büyükannesine teslim edildi. Ardından posta idaresi insan gönderilmesini yasakladı.
+Rütbesi İndirilen Keçi Onbaşı (Kıbrıs, 2006): İngiliz ordusunun 1. Royal Welsh taburunun maskotu keçi William "Billy" Windsor, lance corporal (onbaşı) rütbesindeydi. 16 Haziran 2006'da Episkopi üssünde (Limasol yakını) Kraliçe II. Elizabeth'in 80. yaş günü geçit töreninde adım tutmadı, davulcuya kafa atmaya çalıştı; "uygunsuz davranış, disiplinsizlik, emre itaatsizlik" ile suçlanıp fusilier (er) rütbesine indirildi. 20 Eylül 2006 Alma Günü töreninde rütbesini geri aldı ve onbaşılar yemekhanesindeki yerine döndü.
 
 ## Senaryo (seslendirilecek TAM metin, değiştirme)
-Anne babası çocuğu postaya verdi. Pul yapıştırıp. Bin dokuz yüz on dört, Amerika. Postanın yeni hizmeti: Koli postası. Belli ağırlığın altındaki her şey gönderilebilir. Bir aile hesaplıyor: Tren bileti pahalı, pul ucuz. Dört yaşındaki Mey'in ceketine elli üç sentlik pul yapıştırılıyor. Mey posta vagonunda yüz kilometreden fazla gidip büyükannesine teslim ediliyor. Gazeteler çılgına dönüyor. İdare yeni kural çıkarıyor: İnsan gönderilmez. Çünkü o güne kadar kimse bunu yazmayı düşünmemişti.
-(Kullanıcı 2026-12-14: ana kelimeler korundu, yalnız yardımcı kelimeler atıldı. 85 → 68 kelime, Kaan hızıyla ~32–33 sn.)
+İngiliz ordusu bir onbaşının rütbesini söktü. Onbaşı bir keçiydi. İki bin altı, Kıbrıs. Kraliçe'nin seksen yaşı için büyük geçit töreni. Alayın maskotu Billy, rütbeli bir onbaşı. Tören başlıyor. Billy adım tutmuyor, sıradan çıkıyor, davulcuya kafa atmaya çalışıyor. Disiplin kurulu toplanıyor. Suçlama: Uygunsuz davranış ve emre itaatsizlik. Karar: Billy artık er. Üç ay sonra yeni bir törende rütbesini geri alıyor. Onbaşılar masasındaki yeri de geri veriliyor.
 
 ## Kapak başlığı
-ÇOCUĞU / POSTAYLA YOLLADILAR!  (vurgu: 2. satır sarı)
-Kapak karakteri: MEY (küçük kız, build:"kid") yakın planda, ceketinde kocaman pullar, kargo etiketi, şaşkın-mutlu yüz; arkada posta vagonu; day.
+ONBAŞI KEÇİNİN / RÜTBESİ SÖKÜLDÜ!  (vurgu: 2. satır sarı)
+Kapak karakteri: BILLY (beyaz keçi, kırmızı-yeşil tören örtüsü, kolunda onbaşı şeridi) yakın planda, kendinden emin/şaşkın yüz, gözler net; arkada tören alanı; day.
 
 ## Görsel plan
-- Kanca (0–2 sn): anne-baba kızın ceketine dev pul yapıştırır (ilk karede hareket, "DAMGA!").
-- 4–7 sn (tutma düşüş noktası): ikinci absürt sürpriz — kız postane terazisine konur, ibre oynar; "1914 · ABD" rozeti.
-- Posta ofisi tabelası "KOLİ POSTASI", fiyat etiketleri (tren bileti vs pul), posta vagonunda paketlerin arasında oturan kız (yanında posta memuru akrabası), büyükanneye teslim (imza kâğıdı), gazete manşeti, final: memur "İNSAN GÖNDERİLMEZ" tabelasını asar → kural kitabında boş sayfa.
-- Kesmeler 1,5–3 sn; her 3–4 sn'de bir görsel olay. Absürt detayları büyüt (pul, terazi, kargo etiketi).
-- Çocuğa kötü muamele yok: vagonda güvende, memur yanında.
+- Kanca (0–2 sn): subay keçinin örtüsündeki onbaşı şeridini söker (ilk karede hareket, "SÖKÜLDÜ!"); 2. cümlede kamera geri çekilir → onbaşı bir keçi.
+- 5–8 sn (tutma düşüşü): "2006 · KIBRIS" + tören alanı, sıra sıra askerler, bando; Billy en önde yürüyor (ikinci görsel sürpriz: keçi tören başında).
+- Tören: Billy adım tutmaz (askerler sol-sağ, keçi zıplar), sıradan çıkar, davulcuya kafa atmaya ÇALIŞIR (temas yok/kıl payı; davulcu geri sıçrar). Şiddet yok.
+- Disiplin kurulu: masa, üç subay, Billy sanık sandalyesinde; suçlama kâğıdı; karar damgası "ER".
+- 3 ay sonra (takvim yaprakları), Alma Günü töreni: şerit geri takılır, Billy onbaşılar masasında yemek yiyor (kendi tabağı).
+- Kraliçe'yi karakter olarak gösterme; yalnız "KRALİÇE'NİN 80. YAŞ GÜNÜ" pankartı.
+- Mantık: şeridi sökme/takma elle temasla; sayılar (3 subay), şerit sürekliliği (sökülmeden önce var, sonra yok, en sonda geri).
 
 ## Doğrulama notları
-- History.com: https://www.history.com/articles/mailing-children-post-office (Parcel Post 1913; May Pierstorff 1914, 53 sent pul, Grangeville→Lewiston)
-- USPS "Tots in transit": https://news.usps.com/2016/06/22/tots-in-transit
-- İnsan gönderme yasağı 1914'te geldi (Yahoo fact check: "Postmaster general barred sending people through the mail in 1914").
-- Vagonda yanında akrabası olan bir posta memuru vardı.
-
-## Etkileşim denemesi (kullanıcı onayı 2026-12-14; ayrıntı: analiz/ogrenimler.md → "Etkileşim taktikleri")
-- Son ~1,5 sn (ters köşe cümlesi biterken) sessiz görsel kart: YouTube sürümünde "👍 BEĞEN + ABONE OL", Instagram sürümünde (-ig.mp4) "❤️ BEĞEN + TAKİP ET". Video uzamaz, altyazıyla çakışmaz.
-- Instagram açıklaması: Çocuğu pul yapıştırıp postayla yolladılar 📮 Bunu kime gönderirdin? #tarih #komik #ilginçbilgiler #tarihterskose #posta
-- YouTube açıklaması 1. satır sonuna soru: "Sence neden kimse bu kuralı düşünmemişti?"
+- Wikipedia: https://en.wikipedia.org/wiki/William_Windsor_(goat) (16 Haziran 2006, Episkopi, Kıbrıs; adım tutmadı, davulcuya kafa atmaya çalıştı; fusilier'e indirildi; 20 Eylül 2006 rütbesini geri aldı; 2009'da emekli)
+- NBC/AP 2006: https://www.nbcnews.com/id/wbna13528687 ("British demote goat after it marches out of line")
+- Kraliçe gerçek kişi: alay yok, karakter yok.
 
 ## Paylaşım metinleri (taslak)
-- YouTube başlığı: Çocuğu pul yapıştırıp postayla yolladılar 📮 #shorts
-- Konuya özel etiketler: #posta #absürt
+- YouTube başlığı: Ordu onbaşının rütbesini söktü… onbaşı bir keçiydi 🐐 #shorts
+- Konuya özel etiketler: #keçi #ordu
+- Instagram: Onbaşının rütbesi söküldü… onbaşı bir keçiydi 🐐 Bunu kime gönderirdin? #tarih #komik #ilginçbilgiler #tarihterskose #keçi

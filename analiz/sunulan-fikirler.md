@@ -34,6 +34,6 @@
 | 2026-12-14 | Kediyi Belediye Başkanı Yapan Kasaba (Stubbs, Talkeetna, Alaska, 1997–2017) | seçilmedi |
 | 2026-12-15 | Zebra Gemiler (dazzle kamuflaj, İngiltere, 1917) | sunuldu |
 | 2026-12-15 | Adını Yarışma Programına Veren Kasaba (Hot Springs → Truth or Consequences, ABD, 1950) | sunuldu |
-| 2026-12-15 | Rütbesi İndirilen Keçi Onbaşı (Billy Windsor, Kıbrıs, 2006) | sunuldu |
+| 2026-12-15 | Rütbesi İndirilen Keçi Onbaşı (Billy Windsor, Kıbrıs, 2006) | SEÇİLDİ (2026-12-16 videosu) |
 | 2026-12-15 | Haftayı On Gün Yapan Ülke (Fransız Cumhuriyet Takvimi, 1793–1806) | sunuldu |
 | 2026-12-15 | Ay'da Yarasa İnsanlar (Büyük Ay Aldatmacası, New York Sun, 1835) | sunuldu |
