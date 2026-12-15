@@ -19,6 +19,7 @@ Onay: Kullanıcı 2026-12-15 ~16:05'te "3. senaryo olsun" dedi.
   * 17 Ara 16:00: 5 fikir YERİNE "Eyfel Kulesi'ni Satan Adam" (Victor Lustig, Paris, 1925) senaryosunu onaya sun (Türkçede çok işlenmiş → belgelenmiş az bilinen detay/farklı ters köşe bul, web'de doğrula).
   * 18 Ara: Eyfel üretilir, 17:00 YouTube + Instagram. 18 Ara 16:00: 5 fikir sun.
   * 19 Ara: YEDEK "Farelere Dava" 17:00 paylaşılır (YouTube Metricool + kapaklar/farelere-dava.jpg; Instagram Buffer taslağı 6b17191102be411e0778aaba → yayına al; Buffer YouTube taslağı yayına ALINMAZ). Dosya videolar/ altına taşınır. 19 Ara sabahı: 18'de seçilen fikir üretilir → yeni yedek (yedek/), yeni taslaklar. 19 Ara 16:00: Fareler onayı + 5 fikir (seçilen 20 Ara).
+- (2026-12-16) TAKVİM DOSYASI: takvim.md'yi oku. Dolu günler için 16:00'da 5 fikir sunma; o günün senaryosunu onaya sun.
 
 ## Konu
 Rütbesi İndirilen Keçi Onbaşı (Kıbrıs, 2006): İngiliz ordusunun 1. Royal Welsh taburunun maskotu keçi William "Billy" Windsor, lance corporal (onbaşı) rütbesindeydi. 16 Haziran 2006'da Episkopi üssünde (Limasol yakını) Kraliçe II. Elizabeth'in 80. yaş günü geçit töreninde adım tutmadı, davulcuya kafa atmaya çalıştı; "uygunsuz davranış, disiplinsizlik, emre itaatsizlik" ile suçlanıp fusilier (er) rütbesine indirildi. 20 Eylül 2006 Alma Günü töreninde rütbesini geri aldı ve onbaşılar yemekhanesindeki yerine döndü.
