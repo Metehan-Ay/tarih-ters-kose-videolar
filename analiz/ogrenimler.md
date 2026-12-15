@@ -94,3 +94,8 @@ Kullanıcı: "olabilir modern taktikleri dene hatta video sonuna sözlü olmasa 
 4. **Döngü (loop):** Son kare/son cümle ilk kareye bağlanabiliyorsa bağla. Shorts'ta tekrar izleme görüntülenme sayılıyor.
 5. ~~Ekranda anahtar kelime (ilk 1 sn büyük yazı)~~ — İPTAL (kullanıcı 2026-12-14: "çok yapay görünür"). Uygulama. 2026-12-21'de veriye bakıp yeniden değerlendir veya kullanıcı görüşünü bekle. IG açıklamasında anahtar kelime kullanımı sürer.
 Ölçüm: 15–17 Aralık videolarında erişim başına gönderim/paylaşım, yorum, beğeni oranı, abone/takipçi artışı ve son 2 sn tutma oranı, önceki 5 videoyla karşılaştırılacak. Tutma sonda belirgin düşerse kart kısaltılır.
+
+## Başlık, mesaj ve senkron paylaşım (KULLANICI KURALI, 2026-12-15)
+- Başlıklarda her kelime büyük harfle başlar (Title Case); #shorts küçük.
+- Kullanıcıya mesajlar kısa, madde madde (telefon).
+- Senkron plan: 15 Aralık Instagram'ı kaçırılan 2 video ile yakalıyor → Postayla Yollanan Çocuk IG 15 Aralık 19:30, Köpek Yasak Ayı Serbest IG 16 Aralık 12:30. 16 Aralık'tan itibaren her video YouTube + Instagram aynı anda 17:00. (Metricool YouTube en iyi saat verisi: hafta içi 16–17 en yüksek; Instagram için Metricool'da veri yok.)

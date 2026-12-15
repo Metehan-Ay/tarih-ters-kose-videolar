@@ -12,6 +12,9 @@ Onay: Kullanıcı 2026-12-15 ~16:05'te "3. senaryo olsun" dedi.
 
 - (2026-12-14) Kullanıcıya cevaplar KISA olsun (token tasarrufu); üretim ve kontrol kalitesi düşmesin.
 - (2026-12-14) Açılışta büyük konu yazısı KULLANMA (yapay görünür); 2026-12-21'de veriyle yeniden bak.
+- (2026-12-15) BAŞLIKLAR: YouTube başlığında (ve kapak dışındaki tüm başlıklarda) HER KELİME BÜYÜK HARFLE başlar (Title Case). Ör: "Ordu Onbaşının Rütbesini Söktü… Onbaşı Bir Keçiydi 🐐 #shorts". #shorts küçük kalır.
+- (2026-12-15) MESAJLAR: Kullanıcı telefondan okuyor → günlük mesajlar çok KISA, madde madde, kısa satırlar; uzun paragraf ve birleşik metin YOK. Senaryolar ayrı blokta kalabilir, açıklamalar 1 satır.
+- (2026-12-15) SENKRON PAYLAŞIM: Her video YouTube (Metricool) + Instagram (Buffer) AYNI GÜN AYNI SAAT 17:00 (+03:00). 16:00 onay → 17:00 iki platform. Paylaşımdan sonra 17:06'da iki gönderiyi kontrol et; Instagram hata verirse hemen kullanıcıya bildir.
 
 ## Konu
 Rütbesi İndirilen Keçi Onbaşı (Kıbrıs, 2006): İngiliz ordusunun 1. Royal Welsh taburunun maskotu keçi William "Billy" Windsor, lance corporal (onbaşı) rütbesindeydi. 16 Haziran 2006'da Episkopi üssünde (Limasol yakını) Kraliçe II. Elizabeth'in 80. yaş günü geçit töreninde adım tutmadı, davulcuya kafa atmaya çalıştı; "uygunsuz davranış, disiplinsizlik, emre itaatsizlik" ile suçlanıp fusilier (er) rütbesine indirildi. 20 Eylül 2006 Alma Günü töreninde rütbesini geri aldı ve onbaşılar yemekhanesindeki yerine döndü.
@@ -38,6 +41,6 @@ Kapak karakteri: BILLY (beyaz keçi, kırmızı-yeşil tören örtüsü, kolunda
 - Kraliçe gerçek kişi: alay yok, karakter yok.
 
 ## Paylaşım metinleri (taslak)
-- YouTube başlığı: Ordu onbaşının rütbesini söktü… onbaşı bir keçiydi 🐐 #shorts
+- YouTube başlığı: Ordu Onbaşının Rütbesini Söktü… Onbaşı Bir Keçiydi 🐐 #shorts
 - Konuya özel etiketler: #keçi #ordu
 - Instagram: Onbaşının rütbesi söküldü… onbaşı bir keçiydi 🐐 Bunu kime gönderirdin? #tarih #komik #ilginçbilgiler #tarihterskose #keçi
