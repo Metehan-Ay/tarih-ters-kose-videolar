@@ -1,6 +1,6 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ONAYLANDI
+Durum: ÜRETİLDİ (2026-12-15 sabah; videolar/2026-12-15-postayla-yollanan-cocuk.mp4, Instagram: -ig.mp4)
 Tarih: 2026-12-15
 Onay: Kullanıcı 2026-12-14 ~16:05'te "diğer video 1. olsun" dedi.
 
