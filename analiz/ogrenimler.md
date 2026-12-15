@@ -18,6 +18,9 @@ Kural: tek yorum veya tek video formülü değiştirmez. ~500 görüntülenmenin
 - (2026-12-14, zayıf) Beğeni oranı: Develer ve Babun binde ~5,1, Et Yağmuru binde 2,4, Emu binde 1,9. Hayvan kahramanlı, "kurum hayvanı işe aldı/kullandı" konuları daha çok beğeni alıyor olabilir; görüntülenme ise Et Yağmuru'nda en yüksek (merak/iğrenç-komik kanca). Örneklem küçük.
 - (2026-12-14) Instagram verisi Windsor'dan alınamadı: hesap Instagram'da "checkpoint" (güvenlik doğrulaması) istiyor; Metricool reels de boş döndü. Kullanıcı instagram.com'a girip doğrulamayı tamamlamalı.
 
+- (2026-12-15, ORTA — 4 video aynı desen) Postacı Kediler'de de en sert düşüş 5,7–7,8 sn'de; 7. sn'deki "37 KEDİ!" sürprizi düşüşü engellemedi (tek video, zayıf). Ort. izlenme %51,5 ve engaged/görüntülenme %33 ile kanalın en zayıf videosu; görüntülenme de en düşük (1,4 bin). Olası nedenler: kedi temasının art arda kullanımı (Babun→Develer→Kediler hepsi 'kurum hayvanı kullandı'), kancanın görsel değil sözel olması, algoritma dalgalanması. Çıkarım: aynı tür (tür 3) art arda gelmesin; kanca ilk karede görsel absürtlük olsun.
+- (2026-12-15) Instagram: Byron gönderisi Buffer'da yetki kaybıyla HATA verdi (paylaşılmadı). Windsor'da Instagram hesabı seçili değil. Kullanıcı Buffer'da Instagram kanalını yenilemeli.
+
 ## Denenecekler
 - Kancadan sonraki 5.–7. saniyede ikinci bir görsel sürpriz/şaka koymak (Emu tutma eğrisi; kanıt zayıf).
 - YouTube Analytics (tutma eğrisi, engaged views) Windsor'a düşünce en çok düşülen saniyeye bak; Emu ve Et Yağmuru'nu karşılaştır.
