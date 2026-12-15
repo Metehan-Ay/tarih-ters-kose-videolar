@@ -114,3 +114,7 @@ Ne yapacağız:
 4. Eski videolara ikinci şans: YouTube Studio'da her yeni Short'a "ilgili video" olarak en güçlü eski videomuzu (Et Yağmuru) bağlamak; seri/oynatma listesi ("Tarih Ters Köşe") kurmak. Bunlar Studio'dan elle yapılır (araçlarımız desteklemiyor) → kullanıcıya önerildi.
 5. Aynı tür art arda gelmesin (Postacı Kediler düşüşü, zayıf).
 Kaynaklar: tubefilter.com/2025/12/05/youtube-shorts-algorithm-change-new-uploads · searchenginejournal.com/youtube-shorts-algorithm-may-now-favor-fresh-over-evergreen/562661 · vidiq.com/blog/post/youtube-shorts-algorithm · techcrunch.com/2023/08/25/youtube-demystifies-the-shorts-algorithm-views-and-answers-other-creator-questions · outlierkit.com/resources/youtube-shorts-algorithm
+
+## YouTube başlık düzeltmesi (2026-12-16)
+Kullanıcının "başlıklarda her kelime büyük harf" kuralı eski videolara Windsor update_video_details ile uygulandı: Pv2zWi-bq84, o24ujW_KoV8, Qk8w9CiEY78, gWFvL0kv7GM, I7dCBrrxRRo, IWM9nKsi1ac. teg8vgWadr0 (Byron) otomatik modda engellendi → kullanıcı onayı bekliyor.
+Not: YouTube'da yorum SABİTLEME hiçbir API'de yok (Windsor, Metricool, Buffer). Buffer firstComment yalnız Instagram/Facebook/LinkedIn'de; YouTube ilk yorumu Metricool firstCommentText ile denenir.
