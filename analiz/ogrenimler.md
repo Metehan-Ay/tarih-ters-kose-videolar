@@ -99,3 +99,18 @@ Kullanıcı: "olabilir modern taktikleri dene hatta video sonuna sözlü olmasa 
 - Başlıklarda her kelime büyük harfle başlar (Title Case); #shorts küçük.
 - Kullanıcıya mesajlar kısa, madde madde (telefon).
 - Senkron plan: 15 Aralık Instagram'ı kaçırılan 2 video ile yakalıyor → Postayla Yollanan Çocuk IG 15 Aralık 19:30, Köpek Yasak Ayı Serbest IG 16 Aralık 12:30. 16 Aralık'tan itibaren her video YouTube + Instagram aynı anda 17:00. (Metricool YouTube en iyi saat verisi: hafta içi 16–17 en yüksek; Instagram için Metricool'da veri yok.)
+
+## YouTube keşfet / Shorts dağıtımı (ARAŞTIRMA, 2026-12-16 — kullanıcı: "izlenme neden sadece yeni videolarda artıyor")
+Bizim verimiz: her video izlenmelerinin neredeyse tamamını ilk 2–3 günde alıyor, sonra düzleşiyor (Et Yağmuru 3. gün 13,2 bin → 6. gün 13,6 bin; Emu 2,69 bin → 2,72 bin). Trafiğin %96–98'i Shorts akışı, arama %1–3.
+Kaynaklara göre neden (kanıt düzeyiyle):
+- (güçlü, YouTube'un kendi açıklaması) Her Short önce küçük bir "tohum kitleye" gösterilir; izlenme/kaydırma oranı ve izlenme süresi iyiyse daha geniş kitleye açılır, değilse durur. "Kitle algoritmadır." Tohum kitle tükenince izlenme düşer. (TechCrunch 2023, OutlierKit 2026)
+- (orta, analist verisi; YouTube DOĞRULAMADI) Eylül 2025'ten beri Shorts akışı yeni yüklemeleri öne alıyor; ~30 günden eski Shorts'un izlenmeleri büyük kanallarda sert düştü ("flattening"). (Tubefilter, SEJ, Aralık 2025)
+- (güçlü, YouTube Yardım) 1 Ekim 2026'dan beri özgün içerik daha üst sırada, başkasından yeniden yüklenen içeriğin erişimi azaltılıyor. → Kendi animasyonumuz avantaj; özgünlük kuralı doğru.
+- (güçlü) Görüntülenme ilk oynatmadan sayılır (Mart 2025); para kazanmada "engaged views" esas. Silip yeniden yüklemek spam sayılabilir — YAPMA.
+Ne yapacağız:
+1. Düzenli günlük paylaşım sürer (her yeni video yeni bir tohum testi = yeni şans). Kararları 3. gün verisine göre ver; eski videonun "ölmesi" normal, hata değil.
+2. İlk 1–3 sn'de görsel absürt kanca ve 5–8 sn'de ikinci sürpriz (bizim 4 videoda orta kanıt) → "izlemeyi seçenler" oranını yükseltir.
+3. Başlık + açıklamada aranabilir anahtar kelime (ör. "Eyfel Kulesi", "Emu Savaşı") → arama trafiği uzun vadede eski videolara akar.
+4. Eski videolara ikinci şans: YouTube Studio'da her yeni Short'a "ilgili video" olarak en güçlü eski videomuzu (Et Yağmuru) bağlamak; seri/oynatma listesi ("Tarih Ters Köşe") kurmak. Bunlar Studio'dan elle yapılır (araçlarımız desteklemiyor) → kullanıcıya önerildi.
+5. Aynı tür art arda gelmesin (Postacı Kediler düşüşü, zayıf).
+Kaynaklar: tubefilter.com/2025/12/05/youtube-shorts-algorithm-change-new-uploads · searchenginejournal.com/youtube-shorts-algorithm-may-now-favor-fresh-over-evergreen/562661 · vidiq.com/blog/post/youtube-shorts-algorithm · techcrunch.com/2023/08/25/youtube-demystifies-the-shorts-algorithm-views-and-answers-other-creator-questions · outlierkit.com/resources/youtube-shorts-algorithm
