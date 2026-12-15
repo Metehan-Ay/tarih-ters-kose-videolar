@@ -37,3 +37,23 @@
 | 2026-12-15 | Rütbesi İndirilen Keçi Onbaşı (Billy Windsor, Kıbrıs, 2006) | SEÇİLDİ (2026-12-16 videosu) |
 | 2026-12-15 | Haftayı On Gün Yapan Ülke (Fransız Cumhuriyet Takvimi, 1793–1806) | sunuldu |
 | 2026-12-15 | Ay'da Yarasa İnsanlar (Büyük Ay Aldatmacası, New York Sun, 1835) | sunuldu |
+| 2026-12-16 | 80 Asker Gitti 81 Asker Döndü (Lihtenştayn, 1866) | sunuldu (20'lik liste) |
+| 2026-12-16 | Trene Yarışta Yenilmeyen At (Tom Thumb, ABD, 1830) | sunuldu (20'lik liste) |
+| 2026-12-16 | Bir Ay Dayanan İlk Trafik Işığı (Londra, 1868–69) | sunuldu (20'lik liste) |
+| 2026-12-16 | Füzeyi Güvercin Yönetecekti (Project Pigeon, ABD, 1940'lar) | sunuldu (20'lik liste) |
+| 2026-12-16 | Yarasa Bombası Kendi Üssünü Yaktı (ABD, 1943) | sunuldu (20'lik liste) |
+| 2026-12-16 | Buzdan Uçak Gemisi (Habakkuk, İngiltere, 1943) | sunuldu (20'lik liste) |
+| 2026-12-16 | Arabayla Bitirilen Olimpiyat Maratonu (St. Louis, 1904) | sunuldu (20'lik liste) |
+| 2026-12-16 | Ketçap Hap Olarak Satıldı (ABD, 1830'lar) | sunuldu (20'lik liste) |
+| 2026-12-16 | Bir Ülkeyi Saran Kahkaha Salgını (Tanganika, 1962) | sunuldu (20'lik liste) |
+| 2026-12-16 | Mahkeme Evi Resmen Perili İlan Etti (Stambovsky v. Ackley, New York, 1991) | sunuldu (20'lik liste) |
+| 2026-12-16 | Ölmenin Yasaklandığı Kasaba (Le Lavandou, Fransa, 2000) | sunuldu (20'lik liste) |
+| 2026-12-16 | Kuğular Hâlâ Tek Tek Sayılıyor (Swan Upping, Thames) | sunuldu (20'lik liste) |
+| 2026-12-16 | Kahve mi Çay mı: İkiz Deneyi (III. Gustav, İsveç, rivayet) | sunuldu (20'lik liste) |
+| 2026-12-16 | Soğan Sanılıp Yenen Lale (Hollanda, 1637, rivayet) | sunuldu (20'lik liste) |
+| 2026-12-16 | Mikrodalgayı Eriyen Çikolata Buldu (Percy Spencer, ABD, 1945) | sunuldu (20'lik liste) |
+| 2026-12-16 | Mars'ta Kanal Gören Astronom (Percival Lowell, 1890'lar) | sunuldu (20'lik liste) |
+| 2026-12-16 | At Gübresi Krizi Şehirleri Boğacaktı (1890'lar, kısmen rivayet) | sunuldu (20'lik liste) |
+| 2026-12-16 | Bir Domuz Yüzünden Savaş (Domuz Savaşı, San Juan, 1859) | sunuldu (20'lik liste) |
+| 2026-12-16 | Dünyayı Gezen Posta Köpeği (Owney, ABD, 1888–1897) | sunuldu (20'lik liste) |
+| 2026-12-16 | Rütbeli Gemi Kedisi Simon (HMS Amethyst, 1949) | sunuldu (20'lik liste) |
