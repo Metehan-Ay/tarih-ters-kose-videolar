@@ -118,3 +118,8 @@ Kaynaklar: tubefilter.com/2025/12/05/youtube-shorts-algorithm-change-new-uploads
 ## YouTube başlık düzeltmesi (2026-12-16)
 Kullanıcının "başlıklarda her kelime büyük harf" kuralı eski videolara Windsor update_video_details ile uygulandı: Pv2zWi-bq84, o24ujW_KoV8, Qk8w9CiEY78, gWFvL0kv7GM, I7dCBrrxRRo, IWM9nKsi1ac. teg8vgWadr0 (Byron) otomatik modda engellendi → kullanıcı onayı bekliyor.
 Not: YouTube'da yorum SABİTLEME hiçbir API'de yok (Windsor, Metricool, Buffer). Buffer firstComment yalnız Instagram/Facebook/LinkedIn'de; YouTube ilk yorumu Metricool firstCommentText ile denenir.
+
+## CTA kartı (BEĞEN/ABONE OL) abone etkisi — ölçüm planı (kullanıcı isteği 2026-12-16)
+Kart ilk kez 15 Aralık videosunda (Pv2zWi-bq84). 16 Aralık itibarıyla Windsor günlük veri 13 Aralık'a kadar; CTA videosunun verisi henüz yok.
+Kartsız taban (5 video, ~26,6 bin görüntülenme): abone +7 / −1 → binde ~0,26 abone; beğeni binde ~3,4. Video başı abone: Emu 1, Et Yağmuru 4, Babun 1, Develer 1, Postacı Kediler 0.
+18 Aralık (CTA videosunun 3. günü) ve 20 Aralık'ta: Pv2zWi-bq84 ve sonraki kartlı videolar için binde abone, binde beğeni ve son 2 sn tutma oranını tabanla karşılaştır; IG'de takipçi artışı (Windsor instagram). 3 kartlı video (15, 16, 17 Ara) olmadan karar verme.
