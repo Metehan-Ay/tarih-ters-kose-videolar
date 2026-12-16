@@ -1,8 +1,9 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ÜRETİLDİ (2026-12-16 → videolar/2026-12-16-keci-onbasi.mp4)
-Tarih: 2026-12-16
-Onay: Kullanıcı 2026-12-15 ~16:05'te "3. senaryo olsun" dedi.
+Durum: ONAYLANDI
+Tarih: 2026-12-17
+Onay: Kullanıcı 2026-12-16'da Lihtenştayn senaryosu için "uygun" dedi (takvim.md).
+(Önceki: Keçi Onbaşı 2026-12-16 ÜRETİLDİ → videolar/2026-12-16-keci-onbasi.mp4)
 
 ## KULLANICI KURALLARI
 - (2026-12-10) Mantık hataları olmasın (analiz/ogrenimler.md → "Mantık kontrolü").
@@ -24,30 +25,27 @@ Onay: Kullanıcı 2026-12-15 ~16:05'te "3. senaryo olsun" dedi.
 - (2026-12-16) KULLANICI İSTEMEDİ: YouTube Studio "ilgili video"/oynatma listesi önerisi ve TikTok paylaşımı (para kazandırmıyor). Tekrar önerme.
 
 ## Konu
-Rütbesi İndirilen Keçi Onbaşı (Kıbrıs, 2006): İngiliz ordusunun 1. Royal Welsh taburunun maskotu keçi William "Billy" Windsor, lance corporal (onbaşı) rütbesindeydi. 16 Haziran 2006'da Episkopi üssünde (Limasol yakını) Kraliçe II. Elizabeth'in 80. yaş günü geçit töreninde adım tutmadı, davulcuya kafa atmaya çalıştı; "uygunsuz davranış, disiplinsizlik, emre itaatsizlik" ile suçlanıp fusilier (er) rütbesine indirildi. 20 Eylül 2006 Alma Günü töreninde rütbesini geri aldı ve onbaşılar yemekhanesindeki yerine döndü.
+80 Asker Gitti 81 Asker Döndü (Lihtenştayn, 1866): Avusturya–Prusya Savaşı'nda Lihtenştayn 80 asker gönderdi; görev Stilfser Joch (Stelvio) geçidini Garibaldi'nin İtalyanlarına karşı beklemekti. Çatışma olmadı. Popüler efsaneye göre ordu 81 kişi döndü (Avusturyalı irtibat subayı ya da İtalyan bir çiftçi). Ordu 12 Şubat 1868'de kaldırıldı; ülkenin hâlâ ordusu yok.
 
 ## Senaryo (seslendirilecek TAM metin, değiştirme)
-İngiliz ordusu bir onbaşının rütbesini söktü. Onbaşı bir keçiydi. İki bin altı, Kıbrıs. Kraliçe'nin seksen yaşı için büyük geçit töreni. Alayın maskotu Billy, rütbeli bir onbaşı. Tören başlıyor. Billy adım tutmuyor, sıradan çıkıyor, davulcuya kafa atmaya çalışıyor. Disiplin kurulu toplanıyor. Suçlama: Uygunsuz davranış ve emre itaatsizlik. Karar: Billy artık er. Üç ay sonra yeni bir törende rütbesini geri alıyor. Onbaşılar masasındaki yeri de geri veriliyor.
+Bir ordu savaşa seksen askerle gitti. Seksen bir askerle döndü. Bin sekiz yüz altmış altı, Avrupa'da büyük savaş. Minicik Lihtenştayn da seksen asker gönderiyor. Görev: Alplerde bir dağ geçidini beklemek. Düşman gelmiyor. Çatışma yok, kayıp yok. Anlatılana göre günler şarap ve pipoyla geçiyor. Savaş bitiyor, ordu evine yürüyor. Sayıyorlar: Seksen bir. Rivayete göre yolda bir arkadaş daha katılmış. İki yıl sonra ülke ordusunu tamamen kaldırıyor. Hâlâ ordusu yok.
 
 ## Kapak başlığı
-ONBAŞI KEÇİNİN / RÜTBESİ SÖKÜLDÜ!  (vurgu: 2. satır sarı)
-Kapak karakteri: BILLY (beyaz keçi, kırmızı-yeşil tören örtüsü, kolunda onbaşı şeridi) yakın planda, kendinden emin/şaşkın yüz, gözler net; arkada tören alanı; day.
+80 GİTTİ / 81 DÖNDÜ!  (vurgu: 2. satır sarı)
+Kapak karakteri: Lihtenştaynlı asker yakın planda, şaşkın, parmakla sayıyor; day.
 
 ## Görsel plan
-- Kanca (0–2 sn): subay keçinin örtüsündeki onbaşı şeridini söker (ilk karede hareket, "SÖKÜLDÜ!"); 2. cümlede kamera geri çekilir → onbaşı bir keçi.
-- 5–8 sn (tutma düşüşü): "2006 · KIBRIS" + tören alanı, sıra sıra askerler, bando; Billy en önde yürüyor (ikinci görsel sürpriz: keçi tören başında).
-- Tören: Billy adım tutmaz (askerler sol-sağ, keçi zıplar), sıradan çıkar, davulcuya kafa atmaya ÇALIŞIR (temas yok/kıl payı; davulcu geri sıçrar). Şiddet yok.
-- Disiplin kurulu: masa, üç subay, Billy sanık sandalyesinde; suçlama kâğıdı; karar damgası "ER".
-- 3 ay sonra (takvim yaprakları), Alma Günü töreni: şerit geri takılır, Billy onbaşılar masasında yemek yiyor (kendi tabağı).
-- Kraliçe'yi karakter olarak gösterme; yalnız "KRALİÇE'NİN 80. YAŞ GÜNÜ" pankartı.
-- Mantık: şeridi sökme/takma elle temasla; sayılar (3 subay), şerit sürekliliği (sökülmeden önce var, sonra yok, en sonda geri).
+- Kanca ilk karede asker sayımı (80 → 81 rakam sayacı).
+- 5–8 sn: minicik ülke haritası + dev Avrupa ordularının yanında 80 kişilik sıra (absürt ölçek).
+- Dağ geçidi, sıkılan askerler (şarap/pipo "anlatılana göre"), dönüş yürüyüşü, sayım, 81. kişi (kimliği belirsiz silüet / ? işareti), son: "ORDU YOK" tabelası.
+- Mantık: sayım sahnesinde ekrandaki kişi sayısı sayaçla tutarlı; 81. kişi sayımdan önce görünmesin.
 
 ## Doğrulama notları
-- Wikipedia: https://en.wikipedia.org/wiki/William_Windsor_(goat) (16 Haziran 2006, Episkopi, Kıbrıs; adım tutmadı, davulcuya kafa atmaya çalıştı; fusilier'e indirildi; 20 Eylül 2006 rütbesini geri aldı; 2009'da emekli)
-- NBC/AP 2006: https://www.nbcnews.com/id/wbna13528687 ("British demote goat after it marches out of line")
-- Kraliçe gerçek kişi: alay yok, karakter yok.
+- Wikipedia "Military of Liechtenstein": 80 asker, Stilfser Joch/Stelvio, Tirol sınırı, Garibaldi; 22 Temmuz'da savaş bitti; 81. adam "popüler efsane" (Avusturyalı irtibat subayı ya da İtalyan çiftçi); ordu 12 Şubat 1868'de kaldırıldı, sürekli tarafsızlık.
+- Şarap/pipo: WATM'nin War History Online alıntısı → "anlatılana göre".
 
 ## Paylaşım metinleri (taslak)
-- YouTube başlığı: Ordu Onbaşının Rütbesini Söktü… Onbaşı Bir Keçiydi 🐐 #shorts
-- Konuya özel etiketler: #keçi #ordu
-- Instagram: Onbaşının rütbesi söküldü… onbaşı bir keçiydi 🐐 Bunu kime gönderirdin? #tarih #komik #ilginçbilgiler #tarihterskose #keçi
+- YouTube başlığı: 80 Asker Savaşa Gitti… 81 Asker Döndü 🪖 #shorts
+- Konuya özel etiketler: #lihtenştayn #ordu
+- Instagram: 80 asker savaşa gitti… 81 asker döndü 🪖 Sence 81. kimdi? #tarih #komik #ilginçbilgiler #tarihterskose #lihtenştayn
+- İlk yorum denemesi (Metricool firstCommentText): "Sence 81. asker kimdi? 🤔"
