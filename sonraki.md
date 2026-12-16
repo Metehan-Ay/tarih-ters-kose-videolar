@@ -1,6 +1,6 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ONAYLANDI
+Durum: ÜRETİLDİ (2026-12-16 → videolar/2026-12-16-keci-onbasi.mp4)
 Tarih: 2026-12-16
 Onay: Kullanıcı 2026-12-15 ~16:05'te "3. senaryo olsun" dedi.
 
