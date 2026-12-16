@@ -6,6 +6,7 @@ Onay: Kullanıcı 2026-12-16'da Lihtenştayn senaryosu için "uygun" dedi (takvi
 (Önceki: Keçi Onbaşı 2026-12-16 ÜRETİLDİ → videolar/2026-12-16-keci-onbasi.mp4)
 
 ## KULLANICI KURALLARI
+- (2026-12-16 16:02) OTOMATİK MOD 16–20 ARALIK: "bu hafta daha bana sorma bu haftalık herşeyi otomatikleştir". 20 Aralık 23:59'a kadar paylaşım ve senaryo/fikir onayı SORULMAZ: temiz video 17:00'de otomatik paylaşılır; takvimdeki senaryolar (Eyfel, Kahkaha Salgını yedeği, Maraton, Le Lavandou) otomatik yazılıp onaylı sayılır; 16:00 mesajı yalnız kısa bilgi. 21 Aralık'tan itibaren normal onaylı akış.
 - (2026-12-10) Mantık hataları olmasın (analiz/ogrenimler.md → "Mantık kontrolü").
 - (2026-12-12) Üretimden ÖNCE geçmiş videoların analizini (analiz/metrikler.md + ogrenimler.md) incele ve izleyiciyi tutma/beğeni için uygula. Olabildiğince az token kullan. EN FAZLA 2 TAM RENDER: 1 prototip → tüm hataları bul/düzelt → 1 gelişmiş final (bkz. ogrenimler.md → "Üretim kuralı").
 - (2026-12-14) "İnsanlar absürt ve değişik şeyleri seviyor." → Fikir seçerken ve görsel anlatımda absürtlüğü öne çıkar (bkz. ogrenimler.md → "Kullanıcı tercihi").

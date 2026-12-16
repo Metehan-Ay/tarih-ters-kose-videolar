@@ -2,6 +2,8 @@
 
 Her sabah sonraki.md'deki ONAYLI video üretilir. sonraki.md üretilince, buradaki bir sonraki satırın senaryosu (kullanıcı onaylıysa) sonraki.md'ye taşınır. Bu takvimde dolu olan günler için 16:00'da 5 fikir SUNULMAZ; onun yerine o günün senaryosu onaya sunulur.
 
+**OTOMATİK MOD (kullanıcı 2026-12-16): 16–20 Aralık arası hiçbir şey sorulmaz; senaryolar otomatik yazılıp onaylı sayılır, videolar 17:00'de otomatik paylaşılır. 21 Aralık'tan itibaren normal akış.**
+
 | Tarih | Video | Durum |
 |---|---|---|
 | 2026-12-16 | Rütbesi İndirilen Keçi Onbaşı | ÜRETİLDİ (videolar/2026-12-16-keci-onbasi.mp4) |
