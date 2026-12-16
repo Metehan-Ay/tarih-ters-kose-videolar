@@ -20,3 +20,14 @@ Bir ordu savaşa seksen askerle gitti. Seksen bir askerle döndü. Bin sekiz yü
 - YouTube başlığı: 80 Asker Savaşa Gitti… 81 Asker Döndü 🪖 #shorts
 - Doğrulama: Wikipedia "Military of Liechtenstein" (80 asker, Stilfser Joch/Stelvio, Garibaldi'ye karşı Tirol sınırı; 22 Temmuz'da savaş bitti; 81. adam "popüler efsane": Avusturyalı irtibat subayı ya da İtalyan çiftçi; ordu 12 Şubat 1868'de kaldırıldı, sürekli tarafsızlık). Şarap/pipo: WATM'nin War History Online alıntısı → "anlatılana göre".
 - Görsel: kanca ilk karede asker sayımı (80 → 81 rakam sayacı), 5–8 sn'de minicik ülke haritası + dev Avrupa ordularının yanında 80 kişilik sıra (absürt ölçek), dağ geçidi, sıkılan askerler, dönüş yürüyüşü, sayım, 81. kişi (kimliği belirsiz silüet / ? işareti), son: "ORDU YOK" tabelası.
+
+## 2026-12-18 — Eyfel Kulesi'ni Satan Adam (senaryo taslağı, onay bekliyor)
+Bir adam Eyfel Kulesi'ni sattı. Sonra bir kez daha satmaya kalktı. Bin dokuz yüz yirmi beş, Paris. Gazeteler yazıyor: Kulenin bakımı çok pahalı. Bir dolandırıcı sahte bakanlık kâğıtları bastırıyor. Hurdacıları lüks bir otele çağırıyor: Devlet kuleyi hurdaya satacak, ama bu bir sır. Bir hurdacı parayı ödüyor. Dolandırıcı ortadan kayboluyor. Hurdacı polise gidiyor mu? Hayır. Çok utanıyor. Dolandırıcı da birkaç ay sonra geri dönüyor ve kuleyi yeniden satışa çıkarıyor.
+- Kapak: EYFEL KULESİ'Nİ / SATTI! — YouTube: Eyfel Kulesi'ni Sattı… Sonra Bir Daha Satmaya Kalktı 🗼 #shorts
+- Doğrulama: Wikipedia Victor Lustig (1925; Posta ve Telgraf Bakanlığı müdür yardımcısı kılığı; sahte antetli kâğıt; pahalı otelde gizli toplantı; alıcı André Poisson; Poisson utandığı için polise gitmedi; aynı yıl döndü, ikinci alıcı polise gitti, Lustig ABD'ye kaçtı).
+- Türkçede çok işlenmiş → farklı açı: utanan kurban + ikinci satış denemesi (ters köşe).
+
+## 2026-12-20 — Arabayla Bitirilen Olimpiyat Maratonu (senaryo taslağı, onay bekliyor)
+Olimpiyat maratonunu biri arabayla bitirdi. Neredeyse altın madalya alıyordu. Bin dokuz yüz dört, Amerika. Otuz iki derece sıcak, toz bulutu. Koşuculardan biri yorulunca arabaya biniyor. Araba bozulunca inip stada koşuyor. Seyirciler alkışlıyor, başına çelenk takılıyor. Sonra gerçek anlaşılıyor. Bu arada bir koşucu yolda çürük elma yiyip uyuyor, yine de dördüncü oluyor. Bir başkasını köpek kovalıyor. Otuz iki kişiden sadece on dördü bitiriyor. Kazanan da çizgiyi taşınarak geçiyor.
+- Kapak: MARATONU / ARABAYLA BİTİRDİ! — YouTube: Olimpiyat Maratonunu Arabayla Bitirdi 🚗 #shorts
+- Doğrulama: Wikipedia 1904 Olimpiyat erkekler maratonu (30 Ağustos 1904, St. Louis, ~32 °C; 32 başladı, 14 bitirdi; Fred Lorz 9 mil sonra arabaya bindi, araba 19. milde bozuldu, ilk geldi, Alice Roosevelt çelenk taktı, itiraf etti; Carvajal çürük elma yedi, uyudu, 4.; Len Tau'yu köpek ~1 mil kovaladı; Hicks çizgiyi taşınarak geçti).

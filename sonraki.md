@@ -24,6 +24,8 @@ Onay: Kullanıcı 2026-12-16'da Lihtenştayn senaryosu için "uygun" dedi (takvi
 - (2026-12-16) TAKVİM DOSYASI: takvim.md'yi oku. Dolu günler için 16:00'da 5 fikir sunma; o günün senaryosunu onaya sun.
 - (2026-12-16) İLK YORUM DENEMESİ (3 video, 17 Ara'dan itibaren): Metricool YouTube gönderisinde firstCommentText = konuya özel kısa soru (ör. "Sence 81. asker kimdi? 🤔"). Çalışmazsa atla ve kullanıcıya 1 satır yaz. Sabitleme API ile yapılamıyor. Sonra yorum sayısını önceki videolarla karşılaştır.
 - (2026-12-16) KULLANICI İSTEMEDİ: YouTube Studio "ilgili video"/oynatma listesi önerisi ve TikTok paylaşımı (para kazandırmıyor). Tekrar önerme.
+- (2026-12-17) TEK DENEME: Her video için SADECE 1 tam render. Render öncesi kare önizlemeleriyle (stills) hataları yakala; tam render sonrası yeniden render yok (kritik hata olursa önce kullanıcıya sor). İki turlu kontrol render öncesi önizlemede yapılır.
+- (2026-12-17) HAFTALIK ÜRETİM: Kullanıcı videoları haftalık seçecek; seçilen videoların hepsi tek günde üretilir ve zamanlanmış paylaşımla (17:00, YouTube Metricool + Instagram Buffer) yayınlanır. İlk toplu üretim 18 Ara: Eyfel (18) + Maraton (20); Fareler (19) hazır yedekten.
 
 ## Konu
 80 Asker Gitti 81 Asker Döndü (Lihtenştayn, 1866): Avusturya–Prusya Savaşı'nda Lihtenştayn 80 asker gönderdi; görev Stilfser Joch (Stelvio) geçidini Garibaldi'nin İtalyanlarına karşı beklemekti. Çatışma olmadı. Popüler efsaneye göre ordu 81 kişi döndü (Avusturyalı irtibat subayı ya da İtalyan bir çiftçi). Ordu 12 Şubat 1868'de kaldırıldı; ülkenin hâlâ ordusu yok.
