@@ -1,6 +1,6 @@
 # Sonraki video (kullanıcının onayladığı)
 
-Durum: ONAYLANDI
+Durum: ÜRETİLDİ (videolar/2026-12-17-lihtenstayn-ordusu.mp4 + -ig.mp4)
 Tarih: 2026-12-17
 Onay: Kullanıcı 2026-12-16'da Lihtenştayn senaryosu için "uygun" dedi (takvim.md).
 (Önceki: Keçi Onbaşı 2026-12-16 ÜRETİLDİ → videolar/2026-12-16-keci-onbasi.mp4)

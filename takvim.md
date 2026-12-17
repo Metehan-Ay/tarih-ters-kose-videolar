@@ -7,7 +7,7 @@ Her sabah sonraki.md'deki ONAYLI video üretilir. sonraki.md üretilince, burada
 | Tarih | Video | Durum |
 |---|---|---|
 | 2026-12-16 | Rütbesi İndirilen Keçi Onbaşı | ÜRETİLDİ (videolar/2026-12-16-keci-onbasi.mp4) |
-| 2026-12-17 | 80 Asker Gitti 81 Asker Döndü (Lihtenştayn, 1866) | SENARYO ONAYLANDI (kullanıcı 2026-12-16: "uygun"); sonraki.md'ye taşındı (ONAYLANDI, 2026-12-17) |
+| 2026-12-17 | 80 Asker Gitti 81 Asker Döndü (Lihtenştayn, 1866) | ÜRETİLDİ (videolar/2026-12-17-lihtenstayn-ordusu.mp4) |
 | 2026-12-18 | Eyfel Kulesi'ni Satan Adam (Victor Lustig, 1925) | kanal açıklaması için; senaryo 17 Ara 16:00'da onaya |
 | 2026-12-19 | Farelere Dava (hazır YEDEK paylaşılır) | sabah: Kahkaha Salgını yeni yedek olarak üretilir |
 | 2026-12-20 (Pazar) | Arabayla Bitirilen Olimpiyat Maratonu (St. Louis, 1904) | fikir seçildi; senaryo 19 Ara 16:00'da onaya |
