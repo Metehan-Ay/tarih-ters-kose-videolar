@@ -1,9 +1,8 @@
-# Sonraki video (kullanıcının onayladığı)
+# Sonraki video(lar) (kullanıcının onayladığı)
 
-Durum: ÜRETİLDİ (videolar/2026-12-17-lihtenstayn-ordusu.mp4 + -ig.mp4)
-Tarih: 2026-12-17
-Onay: Kullanıcı 2026-12-16'da Lihtenştayn senaryosu için "uygun" dedi (takvim.md).
-(Önceki: Keçi Onbaşı 2026-12-16 ÜRETİLDİ → videolar/2026-12-16-keci-onbasi.mp4)
+Durum: ONAYLANDI (otomatik mod, kullanıcı 2026-12-16)
+Tarih: 2026-12-18 (TOPLU ÜRETİM: 18 Ara sabahı İKİ video üretilir — A) Eyfel → 18 Ara 17:00, B) Maraton → 20 Ara 17:00; Fareler yedeği 19 Ara 17:00 zamanlanır)
+(Önceki: Lihtenştayn 2026-12-17 ÜRETİLDİ → videolar/2026-12-17-lihtenstayn-ordusu.mp4, 17:00 zamanlandı)
 
 ## KULLANICI KURALLARI
 - (2026-12-16 16:02) OTOMATİK MOD 16–20 ARALIK: "bu hafta daha bana sorma bu haftalık herşeyi otomatikleştir". 20 Aralık 23:59'a kadar paylaşım ve senaryo/fikir onayı SORULMAZ: temiz video 17:00'de otomatik paylaşılır; takvimdeki senaryolar (Eyfel, Kahkaha Salgını yedeği, Maraton, Le Lavandou) otomatik yazılıp onaylı sayılır; 16:00 mesajı yalnız kısa bilgi. 21 Aralık'tan itibaren normal onaylı akış.
@@ -29,28 +28,38 @@ Onay: Kullanıcı 2026-12-16'da Lihtenştayn senaryosu için "uygun" dedi (takvi
 - (2026-12-17) 18 ARALIK TOPLU ÜRETİM (kullanıcı: "yarın pazar dahil pazara kadar olan videoların hepsini yap ve paylaşma zamanlarını ayarla"): 18 Ara sabahı takvim.md'deki Eyfel (18 Ara) VE Maraton (20 Ara) senaryolarıyla ikisini de üret (otomatik mod: onaylı sayılır; ses → her biri tek render). Eyfel 18 Ara 17:00, Maraton 20 Ara 17:00 (YouTube Metricool + Instagram Buffer). Fareler (19 Ara) hazır yedekten zamanla: YouTube Metricool 19 Ara 17:00 (kapaklar/farelere-dava.jpg), Instagram Buffer taslağı 6b17191102be411e0778aaba → saveToDraft:false, customScheduled 19 Ara 17:00; Buffer YouTube taslağı 6b17191102be411e0778aa8a yayına ALINMAZ. Yeni yedek (Kahkaha Salgını) kredi yeterse (kalan ≥ 1500 bırakacak şekilde) üretilir, yoksa atlanır ve kullanıcıya 1 satır yazılır.
 - (2026-12-17) HAFTALIK AKIŞ (21 Ara'dan itibaren): Pazar 16:00 → gelecek haftanın (Pzt–Paz) videoları için fikir listesi (≈14, kısa madde) sun; kullanıcı seçer; seçilenlerin senaryoları aynı mesajda/sonra onaya. Onaydan sonraki ilk sabah HEPSİ üretilir (her biri tek render) ve her gün 17:00'ye zamanlanır. Diğer günler: üretim yok; 16:00'da yalnız kısa 3. gün analizi + paylaşım kontrolü (17:06). ElevenLabs kredisi haftalık ihtiyacı (video × ~500) karşılamıyorsa seçim mesajında açıkça söyle.
 
-## Konu
-80 Asker Gitti 81 Asker Döndü (Lihtenştayn, 1866): Avusturya–Prusya Savaşı'nda Lihtenştayn 80 asker gönderdi; görev Stilfser Joch (Stelvio) geçidini Garibaldi'nin İtalyanlarına karşı beklemekti. Çatışma olmadı. Popüler efsaneye göre ordu 81 kişi döndü (Avusturyalı irtibat subayı ya da İtalyan bir çiftçi). Ordu 12 Şubat 1868'de kaldırıldı; ülkenin hâlâ ordusu yok.
+## A) 2026-12-18 — Eyfel Kulesi'ni Satan Adam (Victor Lustig, Paris, 1925)
+### Senaryo (seslendirilecek TAM metin, 68 kelime, değiştirme)
+Bir adam Eyfel Kulesi'ni sattı. Sonra bir kez daha satmaya kalktı. Bin dokuz yüz yirmi beş, Paris. Gazeteler yazıyor: Kulenin bakımı çok pahalı. Bir dolandırıcı sahte bakanlık kâğıtları bastırıyor. Hurdacıları lüks bir otele çağırıyor: Devlet kuleyi hurdaya satacak, ama bu bir sır. Bir hurdacı parayı ödüyor. Dolandırıcı ortadan kayboluyor. Hurdacı polise gidiyor mu? Hayır. Çok utanıyor. Dolandırıcı da birkaç ay sonra geri dönüyor ve kuleyi yeniden satışa çıkarıyor.
+### Kapak
+EYFEL KULESİ'Nİ / SATTI!  (2. satır sarı) — kapak karakteri: dolandırıcı (silindir şapka, bıyık, sinsi gülüş) yakın planda, elinde "SATILIK" kâğıdı, arkada kule; day.
+### Görsel plan
+- Kanca: kuleye "SATILDI" damgası; 5–8 sn sürpriz: kulenin bakım faturası dev kâğıt (gazete manşeti).
+- Lüks otel salonu, hurdacılar masada, "ÇOK GİZLİ" dosya; para çantası el değiştirir (temas: tek el tek nesne); dolandırıcı kapıdan çıkar.
+- Hurdacı polis kapısının önünde durur, kızarır, geri döner (utanma = blush). Son: dolandırıcı aynı sahnede yeniden "SATILIK" tabelası asar.
+- Mantık: para önce ödenir, sonra kaybolur; kule hiç yerinden oynamaz.
+### Paylaşım
+- YouTube: Eyfel Kulesi'ni Sattı… Sonra Bir Daha Satmaya Kalktı 🗼 #shorts — etiketler: #eyfelkulesi #dolandırıcı
+- Instagram: Eyfel Kulesi'ni sattı… sonra bir daha satmaya kalktı 🗼 Bunu kime gönderirdin? #tarih #komik #ilginçbilgiler #tarihterskose #eyfelkulesi
+- İlk yorum: "Sence hurdacı neden polise gitmedi? 🤔"
+### Doğrulama
+- Wikipedia "Victor Lustig" (16 Ara oturumunda okundu): 1925; bakanlık görevlisi kılığı, sahte antetli kâğıt, otelde gizli toplantı, alıcı André Poisson utandığı için polise gitmedi; Lustig döndü, ikinci deneme polise ihbarla bitti. 17 Ara: Smithsonian "The Man Who Sold the Eiffel Tower Twice" aramada aynı anlatımla doğrulandı (wikipedia yeniden okunamadı: erişim izni).
+- Türkçede çok işlenmiş (webtekno vb.) → farklı açı: utanan kurban + ikinci satış denemesi.
 
-## Senaryo (seslendirilecek TAM metin, değiştirme)
-Bir ordu savaşa seksen askerle gitti. Seksen bir askerle döndü. Bin sekiz yüz altmış altı, Avrupa'da büyük savaş. Minicik Lihtenştayn da seksen asker gönderiyor. Görev: Alplerde bir dağ geçidini beklemek. Düşman gelmiyor. Çatışma yok, kayıp yok. Anlatılana göre günler şarap ve pipoyla geçiyor. Savaş bitiyor, ordu evine yürüyor. Sayıyorlar: Seksen bir. Rivayete göre yolda bir arkadaş daha katılmış. İki yıl sonra ülke ordusunu tamamen kaldırıyor. Hâlâ ordusu yok.
-
-## Kapak başlığı
-80 GİTTİ / 81 DÖNDÜ!  (vurgu: 2. satır sarı)
-Kapak karakteri: Lihtenştaynlı asker yakın planda, şaşkın, parmakla sayıyor; day.
-
-## Görsel plan
-- Kanca ilk karede asker sayımı (80 → 81 rakam sayacı).
-- 5–8 sn: minicik ülke haritası + dev Avrupa ordularının yanında 80 kişilik sıra (absürt ölçek).
-- Dağ geçidi, sıkılan askerler (şarap/pipo "anlatılana göre"), dönüş yürüyüşü, sayım, 81. kişi (kimliği belirsiz silüet / ? işareti), son: "ORDU YOK" tabelası.
-- Mantık: sayım sahnesinde ekrandaki kişi sayısı sayaçla tutarlı; 81. kişi sayımdan önce görünmesin.
-
-## Doğrulama notları
-- Wikipedia "Military of Liechtenstein": 80 asker, Stilfser Joch/Stelvio, Tirol sınırı, Garibaldi; 22 Temmuz'da savaş bitti; 81. adam "popüler efsane" (Avusturyalı irtibat subayı ya da İtalyan çiftçi); ordu 12 Şubat 1868'de kaldırıldı, sürekli tarafsızlık.
-- Şarap/pipo: WATM'nin War History Online alıntısı → "anlatılana göre".
-
-## Paylaşım metinleri (taslak)
-- YouTube başlığı: 80 Asker Savaşa Gitti… 81 Asker Döndü 🪖 #shorts
-- Konuya özel etiketler: #lihtenştayn #ordu
-- Instagram: 80 asker savaşa gitti… 81 asker döndü 🪖 Sence 81. kimdi? #tarih #komik #ilginçbilgiler #tarihterskose #lihtenştayn
-- İlk yorum denemesi (Metricool firstCommentText): "Sence 81. asker kimdi? 🤔"
+## B) 2026-12-20 (Pazar) — Arabayla Bitirilen Olimpiyat Maratonu (St. Louis, 1904)
+### Senaryo (seslendirilecek TAM metin, 67 kelime, değiştirme)
+Olimpiyat maratonunu biri arabayla bitirdi. Neredeyse altın madalya alıyordu. Bin dokuz yüz dört, Amerika. Otuz iki derece sıcak, toz bulutu. Koşuculardan biri yorulunca arabaya biniyor. Araba bozulunca inip stada koşuyor. Seyirciler alkışlıyor, başına çelenk takılıyor. Sonra gerçek anlaşılıyor. Bu arada bir koşucu yolda çürük elma yiyip uyuyor, yine de dördüncü oluyor. Bir başkasını köpek kovalıyor. Otuz iki kişiden sadece on dördü bitiriyor. Kazanan da çizgiyi taşınarak geçiyor.
+### Kapak
+MARATONU / ARABAYLA BİTİRDİ!  (2. satır sarı) — kapak karakteri: koşucu (numaralı forma) üstü açık eski arabanın arka koltuğunda el sallıyor, toz bulutu; day.
+### Görsel plan
+- Kanca: araba bitiş çizgisine doğru; 5–8 sn sürpriz: termometre 32 °C + toz bulutu içinde öksüren koşucular.
+- Araba bozulur (duman) → koşucu iner, stada koşar; çelenk; sonra itiraf (ter, kızarma).
+- Ağaç altında elma yiyip uyuyan koşucu (zzz), köpekten kaçan koşucu (köpek modeli), "32 başladı / 14 bitirdi" tabelası; son: iki yardımcı tarafından taşınan kazanan çizgiyi geçer.
+- Mantık: araba tekerleği gidiş yönünde döner; taşınan kazananın ayakları yerden kesik.
+### Paylaşım
+- YouTube: Olimpiyat Maratonunu Arabayla Bitirdi 🚗 #shorts — etiketler: #olimpiyat #maraton
+- Instagram: Olimpiyat maratonunu arabayla bitirdi 🚗 Bunu kime gönderirdin? #tarih #komik #ilginçbilgiler #tarihterskose #olimpiyat
+- İlk yorum: "Sence en garip olan hangisiydi: araba, elma, köpek? 🤔"
+### Doğrulama
+- Wikipedia "Athletics at the 1904 Summer Olympics – Men's marathon" (16 Ara oturumunda okundu): 30 Ağustos 1904, ~32 °C; 32 başladı, 14 bitirdi; Lorz 9 mil arabayla, araba 19. milde bozuldu, ilk geldi, Alice Roosevelt çelenk taktı, itiraf etti; Carvajal çürük elma yedi, uyudu, 4.; Len Tau'yu köpekler kovaladı; Hicks çizgiyi yardımcılarınca taşınarak geçti. 17 Ara: olympics.com "The strange case of the St Louis 1904 marathon" ve Smithsonian aramada aynı.
+- Türkçede rekabet: az işlenmiş (Türkçe aramada belirgin Shorts/Reels yok).

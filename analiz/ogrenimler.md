@@ -21,6 +21,9 @@ Kural: tek yorum veya tek video formülü değiştirmez. ~500 görüntülenmenin
 - (2026-12-15, ORTA — 4 video aynı desen) Postacı Kediler'de de en sert düşüş 5,7–7,8 sn'de; 7. sn'deki "37 KEDİ!" sürprizi düşüşü engellemedi (tek video, zayıf). Ort. izlenme %51,5 ve engaged/görüntülenme %33 ile kanalın en zayıf videosu; görüntülenme de en düşük (1,4 bin). Olası nedenler: kedi temasının art arda kullanımı (Babun→Develer→Kediler hepsi 'kurum hayvanı kullandı'), kancanın görsel değil sözel olması, algoritma dalgalanması. Çıkarım: aynı tür (tür 3) art arda gelmesin; kanca ilk karede görsel absürtlük olsun.
 - (2026-12-15) Instagram: Byron gönderisi Buffer'da yetki kaybıyla HATA verdi (paylaşılmadı). Windsor'da Instagram hesabı seçili değil. Kullanıcı Buffer'da Instagram kanalını yenilemeli.
 
+- (2026-12-17, ORTA→GÜÇLÜYE YAKIN — 5 video aynı desen) Byron (Köpek Yasak Ayı Serbest) 3. gün: 3,2 bin görüntülenme, beğeni binde 3,4, ort. izlenme %69,5, engaged/görüntülenme %51. En sert düşüş ~9–10. sn (diğer videolarda 5–8. sn); video ~46 sn ile kanalın en uzunlarından → düşüş anı biraz kaydı ama yine "kanca → zemin anlatısı" geçişinde. Uzun video ort. izlenmeyi yüksek tutsa da (32 sn) yüzde orta. Süre hedefi ≤ 35 sn korunur.
+- (2026-12-17, zayıf — 48 sa, tek video) CTA kartlı ilk video (Postayla Çocuk) ~48 saatte beğeni binde 8,8 (taban ~3,4). Kart etkisi olabilir; 3. gün (18 Ara) ve Keçi/Lihtenştayn ile doğrulanmadan karar yok. Yorum hâlâ 0 (8 video) → yorum sinyali yok.
+
 ## Denenecekler
 - Kancadan sonraki 5.–7. saniyede ikinci bir görsel sürpriz/şaka koymak (Emu tutma eğrisi; kanıt zayıf).
 - YouTube Analytics (tutma eğrisi, engaged views) Windsor'a düşünce en çok düşülen saniyeye bak; Emu ve Et Yağmuru'nu karşılaştır.
