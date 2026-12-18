@@ -46,7 +46,7 @@ EYFEL KULESİ'Nİ / SATTI!  (2. satır sarı) — kapak karakteri: dolandırıc�
 - Wikipedia "Victor Lustig" (16 Ara oturumunda okundu): 1925; bakanlık görevlisi kılığı, sahte antetli kâğıt, otelde gizli toplantı, alıcı André Poisson utandığı için polise gitmedi; Lustig döndü, ikinci deneme polise ihbarla bitti. 17 Ara: Smithsonian "The Man Who Sold the Eiffel Tower Twice" aramada aynı anlatımla doğrulandı (wikipedia yeniden okunamadı: erişim izni).
 - Türkçede çok işlenmiş (webtekno vb.) → farklı açı: utanan kurban + ikinci satış denemesi.
 
-## B) 2026-12-20 (Pazar) — Arabayla Bitirilen Olimpiyat Maratonu (St. Louis, 1904)
+## B) 2026-12-20 (Pazar) — Arabayla Bitirilen Olimpiyat Maratonu (St. Louis, 1904) — Durum: ÜRETİLDİ 2026-12-18 (videolar/2026-12-20-arabayla-bitirilen-maraton.mp4), 20 Ara 17:00 zamanlandı
 ### Senaryo (seslendirilecek TAM metin, 67 kelime, değiştirme)
 Olimpiyat maratonunu biri arabayla bitirdi. Neredeyse altın madalya alıyordu. Bin dokuz yüz dört, Amerika. Otuz iki derece sıcak, toz bulutu. Koşuculardan biri yorulunca arabaya biniyor. Araba bozulunca inip stada koşuyor. Seyirciler alkışlıyor, başına çelenk takılıyor. Sonra gerçek anlaşılıyor. Bu arada bir koşucu yolda çürük elma yiyip uyuyor, yine de dördüncü oluyor. Bir başkasını köpek kovalıyor. Otuz iki kişiden sadece on dördü bitiriyor. Kazanan da çizgiyi taşınarak geçiyor.
 ### Kapak
