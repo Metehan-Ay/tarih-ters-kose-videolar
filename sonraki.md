@@ -21,7 +21,7 @@ Tarih: 2026-12-18 (TOPLU ÜRETİM: 18 Ara sabahı İKİ video üretilir — A) E
   * 18 Ara: Eyfel üretilir, 17:00 YouTube + Instagram. 18 Ara 16:00: 5 fikir sun.
   * 19 Ara: YEDEK "Farelere Dava" 17:00 paylaşılır (YouTube Metricool + kapaklar/farelere-dava.jpg; Instagram Buffer taslağı 6b17191102be411e0778aaba → yayına al; Buffer YouTube taslağı yayına ALINMAZ). Dosya videolar/ altına taşınır. 19 Ara sabahı: 18'de seçilen fikir üretilir → yeni yedek (yedek/), yeni taslaklar. 19 Ara 16:00: Fareler onayı + 5 fikir (seçilen 20 Ara).
 - (2026-12-16) TAKVİM DOSYASI: takvim.md'yi oku. Dolu günler için 16:00'da 5 fikir sunma; o günün senaryosunu onaya sun.
-- (2026-12-16) İLK YORUM DENEMESİ (3 video, 17 Ara'dan itibaren): Metricool YouTube gönderisinde firstCommentText = konuya özel kısa soru (ör. "Sence 81. asker kimdi? 🤔"). Çalışmazsa atla ve kullanıcıya 1 satır yaz. Sabitleme API ile yapılamıyor. Sonra yorum sayısını önceki videolarla karşılaştır.
+- (2026-12-19) İLK YORUM YOK (kullanıcı: "daha yorum atma eski yorumlarıda kaldır" — Eyfel'de videonun cevapladığı soruyu sormuştuk). Metricool firstCommentText HER ZAMAN "" olsun; kanal adına yorum atma. (Eski: 16 Ara ilk yorum denemesi — İPTAL.)
 - (2026-12-16) KULLANICI İSTEMEDİ: YouTube Studio "ilgili video"/oynatma listesi önerisi ve TikTok paylaşımı (para kazandırmıyor). Tekrar önerme.
 - (2026-12-17) TEK DENEME: Her video için SADECE 1 tam render. Render öncesi kare önizlemeleriyle (stills) hataları yakala; tam render sonrası yeniden render yok (kritik hata olursa önce kullanıcıya sor). İki turlu kontrol render öncesi önizlemede yapılır.
 - (2026-12-17) HAFTALIK ÜRETİM: Kullanıcı videoları haftalık seçecek; seçilen videoların hepsi tek günde üretilir ve zamanlanmış paylaşımla (17:00, YouTube Metricool + Instagram Buffer) yayınlanır. İlk toplu üretim 18 Ara: Eyfel (18) + Maraton (20); Fareler (19) hazır yedekten.
@@ -41,7 +41,6 @@ EYFEL KULESİ'Nİ / SATTI!  (2. satır sarı) — kapak karakteri: dolandırıc�
 ### Paylaşım
 - YouTube: Eyfel Kulesi'ni Sattı… Sonra Bir Daha Satmaya Kalktı 🗼 #shorts — etiketler: #eyfelkulesi #dolandırıcı
 - Instagram: Eyfel Kulesi'ni sattı… sonra bir daha satmaya kalktı 🗼 Bunu kime gönderirdin? #tarih #komik #ilginçbilgiler #tarihterskose #eyfelkulesi
-- İlk yorum: "Sence hurdacı neden polise gitmedi? 🤔"
 ### Doğrulama
 - Wikipedia "Victor Lustig" (16 Ara oturumunda okundu): 1925; bakanlık görevlisi kılığı, sahte antetli kâğıt, otelde gizli toplantı, alıcı André Poisson utandığı için polise gitmedi; Lustig döndü, ikinci deneme polise ihbarla bitti. 17 Ara: Smithsonian "The Man Who Sold the Eiffel Tower Twice" aramada aynı anlatımla doğrulandı (wikipedia yeniden okunamadı: erişim izni).
 - Türkçede çok işlenmiş (webtekno vb.) → farklı açı: utanan kurban + ikinci satış denemesi.
@@ -59,7 +58,6 @@ MARATONU / ARABAYLA BİTİRDİ!  (2. satır sarı) — kapak karakteri: koşucu 
 ### Paylaşım
 - YouTube: Olimpiyat Maratonunu Arabayla Bitirdi 🚗 #shorts — etiketler: #olimpiyat #maraton
 - Instagram: Olimpiyat maratonunu arabayla bitirdi 🚗 Bunu kime gönderirdin? #tarih #komik #ilginçbilgiler #tarihterskose #olimpiyat
-- İlk yorum: "Sence en garip olan hangisiydi: araba, elma, köpek? 🤔"
 ### Doğrulama
 - Wikipedia "Athletics at the 1904 Summer Olympics – Men's marathon" (16 Ara oturumunda okundu): 30 Ağustos 1904, ~32 °C; 32 başladı, 14 bitirdi; Lorz 9 mil arabayla, araba 19. milde bozuldu, ilk geldi, Alice Roosevelt çelenk taktı, itiraf etti; Carvajal çürük elma yedi, uyudu, 4.; Len Tau'yu köpekler kovaladı; Hicks çizgiyi yardımcılarınca taşınarak geçti. 17 Ara: olympics.com "The strange case of the St Louis 1904 marathon" ve Smithsonian aramada aynı.
 - Türkçede rekabet: az işlenmiş (Türkçe aramada belirgin Shorts/Reels yok).

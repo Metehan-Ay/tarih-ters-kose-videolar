@@ -132,3 +132,6 @@ Kartsız taban (5 video, ~26,6 bin görüntülenme): abone +7 / −1 → binde ~
 - (orta, 6 video) İlk büyük düşüş yine 5–8. saniye (%13–20). Süre 40,7 sn → ort. izlenme %54 (kanal ort. ~%65). Uzun videolarda yüzde düşüyor; ≤33 sn hedefi doğru (Eyfel/Maraton 33 sn).
 - (zayıf) Instagram'da ort. izlenme %27 (diğerleri %40–50). IG paylaşımı 2,5 sa gecikmeli (19:32) yapılmıştı; tek veri, karar yok.
 - (zayıf) Lihtenştayn'da ilk kez yorum (2) → ilk yorum sorusu denemesi umut verici; 3 video sonra (20 Ara) ölç.
+
+## İlk yorum İPTAL (KULLANICI KURALI, 2026-12-19)
+Kullanıcı: "eyfel kulesinde yorumlara 'sence neden polise gitmedi?' yazmışsın ama bunun cevabını videoda veriyosun. daha yorum atma eski yorumlarıda kaldır". Kanal adına ilk yorum/yorum atılmaz (Metricool firstCommentText ""). Açıklamada soru kullanılacaksa cevabı videoda OLMAYAN, görüş soran bir soru olsun.
