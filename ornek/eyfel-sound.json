@@ -1,0 +1,183 @@
+{
+ "voice": "work/voice.mp3",
+ "music": {
+  "style": "mischief",
+  "bpm": 108,
+  "start": 0,
+  "stop": 30.6,
+  "sting": true,
+  "level_db": -18
+ },
+ "sfx": [
+  {
+   "t": 0.1,
+   "kind": "whoosh",
+   "gain_db": -9.5
+  },
+  {
+   "t": 1.6,
+   "kind": "stamp",
+   "gain_db": -11.5
+  },
+  {
+   "t": 1.62,
+   "kind": "cash",
+   "gain_db": -9.5
+  },
+  {
+   "t": 3.33,
+   "kind": "boing",
+   "gain_db": -12.5
+  },
+  {
+   "t": 4.0,
+   "kind": "pop",
+   "gain_db": -9.5
+  },
+  {
+   "t": 4.8,
+   "kind": "whoosh",
+   "gain_db": -9.5
+  },
+  {
+   "t": 4.9,
+   "kind": "ding",
+   "gain_db": -9.5
+  },
+  {
+   "t": 7.13,
+   "kind": "paper",
+   "gain_db": -8.5
+  },
+  {
+   "t": 9.5,
+   "kind": "zip",
+   "gain_db": -9.5
+  },
+  {
+   "t": 9.55,
+   "kind": "impact",
+   "gain_db": -12.5
+  },
+  {
+   "t": 10.2,
+   "kind": "swish",
+   "gain_db": -9.5
+  },
+  {
+   "t": 11.33,
+   "kind": "stamp",
+   "gain_db": -11.5
+  },
+  {
+   "t": 12.63,
+   "kind": "magic",
+   "gain_db": -10.5
+  },
+  {
+   "t": 13.4,
+   "kind": "whoosh",
+   "gain_db": -9.5
+  },
+  {
+   "t": 14.7,
+   "kind": "glass",
+   "gain_db": -10.5
+  },
+  {
+   "t": 16.73,
+   "kind": "stamp",
+   "gain_db": -11.5
+  },
+  {
+   "t": 16.75,
+   "kind": "coin",
+   "gain_db": -9.5
+  },
+  {
+   "t": 18.3,
+   "kind": "pop",
+   "gain_db": -9.5
+  },
+  {
+   "t": 20.33,
+   "kind": "cash",
+   "gain_db": -9.5
+  },
+  {
+   "t": 21.1,
+   "kind": "footsteps",
+   "gain_db": -11.5
+  },
+  {
+   "t": 22.25,
+   "kind": "zip",
+   "gain_db": -9.5
+  },
+  {
+   "t": 22.3,
+   "kind": "pop",
+   "gain_db": -9.5
+  },
+  {
+   "t": 23.1,
+   "kind": "whoosh",
+   "gain_db": -9.5
+  },
+  {
+   "t": 23.3,
+   "kind": "footsteps",
+   "gain_db": -11.5
+  },
+  {
+   "t": 24.4,
+   "kind": "pop",
+   "gain_db": -10.5
+  },
+  {
+   "t": 25.03,
+   "kind": "stamp",
+   "gain_db": -11.5
+  },
+  {
+   "t": 26.03,
+   "kind": "boing",
+   "gain_db": -12.5
+  },
+  {
+   "t": 26.7,
+   "kind": "whoosh",
+   "gain_db": -9.5
+  },
+  {
+   "t": 26.8,
+   "kind": "paper",
+   "gain_db": -8.5
+  },
+  {
+   "t": 27.0,
+   "kind": "footsteps",
+   "gain_db": -11.5
+  },
+  {
+   "t": 30.3,
+   "kind": "stamp",
+   "gain_db": -10.5
+  },
+  {
+   "t": 30.35,
+   "kind": "success",
+   "gain_db": -10.5
+  },
+  {
+   "t": 30.6,
+   "kind": "footsteps",
+   "gain_db": -11.5
+  },
+  {
+   "t": 31.6,
+   "kind": "cash",
+   "gain_db": -9.5
+  }
+ ]
+}
