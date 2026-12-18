@@ -63,3 +63,23 @@ MARATONU / ARABAYLA BİTİRDİ!  (2. satır sarı) — kapak karakteri: koşucu 
 ### Doğrulama
 - Wikipedia "Athletics at the 1904 Summer Olympics – Men's marathon" (16 Ara oturumunda okundu): 30 Ağustos 1904, ~32 °C; 32 başladı, 14 bitirdi; Lorz 9 mil arabayla, araba 19. milde bozuldu, ilk geldi, Alice Roosevelt çelenk taktı, itiraf etti; Carvajal çürük elma yedi, uyudu, 4.; Len Tau'yu köpekler kovaladı; Hicks çizgiyi yardımcılarınca taşınarak geçti. 17 Ara: olympics.com "The strange case of the St Louis 1904 marathon" ve Smithsonian aramada aynı.
 - Türkçede rekabet: az işlenmiş (Türkçe aramada belirgin Shorts/Reels yok).
+
+## C) YEDEK — Bir Ülkeyi Saran Kahkaha Salgını (Tanganika, 1962) — Durum: ONAYLANDI (otomatik mod, kullanıcı 2026-12-16) · Tarih: 2026-12-19 sabahı YEDEK olarak üretilir (yedek/kahkaha-salgini.mp4)
+### Senaryo (seslendirilecek TAM metin, 68 kelime, değiştirme)
+Bir ülkede on dört okul kahkaha yüzünden kapandı. Ama ortada hiç fıkra yoktu. Bin dokuz yüz altmış iki, Tanganika. Bir yatılı okulda üç öğrenci gülmeye başlıyor ve duramıyor. Kısa sürede yüz elli dokuz öğrenciden doksan beşi gülüyor. Öğretmenler gülmüyor. Okul kapanıyor, öğrenciler köylerine dönüyor. Kahkaha da onlarla gidiyor. Yaklaşık bin kişi, on sekiz ay. Sebep neydi? Uzmanlara göre stres. Yani tarihin en uzun kahkahasında gülünecek hiçbir şey yoktu.
+### Ton
+Saygılı: öğrencilerle/hastalıkla alay YOK; espri durumun absürtlüğünde ("fıkra yok", "öğretmenler gülmüyor"). Karakterler genç yetişkin/genel öğrenci gibi stilize; yüzler güler ama acı/ağlama gösterilmez.
+### Kapak
+KAHKAHA / SALGINI! (2. satır sarı) — kapak karakteri: kahkahadan gözleri yaşaran öğrenci (üniforma) yakın planda, sınıf, arkada şaşkın öğretmen; day.
+### Görsel plan
+- Kanca: kapısında "KAPALI" yazan okul + kahkaha ses dalgası efekti; 5–8 sn sürpriz: harita üzerinde göl kıyısında minik okul, gülme "dalgası" yayılıyor.
+- Sınıf: 3 öğrenci güler (laugh), sonra sıra sıra; tahtada "95 / 159" sayaç; öğretmen ciddi/şaşkın (think) — gülmüyor.
+- Okul kapısı kilit + "KAPALI"; öğrenciler köy yoluna yürür, kahkaha simgeleri arkalarından köylere uçar; harita sayaç "≈1000" ve takvim "18 AY".
+- Son: doktor/uzman not defteri "STRES" — ters köşe: "gülünecek hiçbir şey yoktu" → boş fıkra kitabı.
+- Mantık: kapanma okul kapanınca, yayılma öğrenciler dönünce (sıra); öğretmen hiç gülmez (süreklilik).
+### Paylaşım
+- YouTube: 14 Okul Kahkaha Yüzünden Kapandı… Ortada Fıkra Yoktu 😂 #shorts — etiketler: #kahkaha #tanzanya
+- Instagram: 14 okul kahkaha yüzünden kapandı… ortada fıkra yoktu 😂 Bunu kime gönderirdin? #tarih #komik #ilginçbilgiler #tarihterskose #kahkaha
+### Doğrulama
+- Wikipedia "Tanganyika laughter epidemic" (18 Ara okundu): 30 Ocak 1962, Kashasha (Viktorya Gölü batı kıyısı) misyon kız yatılı okulu, 3 öğrenciyle başladı; 159 öğrenciden 95'i (12–18 yaş), öğretmenler etkilenmedi; okul 18 Mart'ta kapandı, 21 Mayıs'ta açılınca 57 öğrenci daha, Haziran sonunda yine kapandı; köylere (Nshamba 217 kişi) ve okullara yayıldı; 14 okul kapandı, ~1000 kişi; 18 ayda söndü; açıklama: kitlesel psikojenik hastalık / stres (Hempelmann; Bartholomew & Wessely).
+- Türkçede rekabet: orta (webtekno 2024 yazısı ve birkaç içerik var) → farklı açı: "fıkra yoktu / öğretmenler gülmedi" ters köşesi.

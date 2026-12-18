@@ -126,3 +126,9 @@ Not: YouTube'da yorum SABİTLEME hiçbir API'de yok (Windsor, Metricool, Buffer)
 Kart ilk kez 15 Aralık videosunda (Pv2zWi-bq84). 16 Aralık itibarıyla Windsor günlük veri 13 Aralık'a kadar; CTA videosunun verisi henüz yok.
 Kartsız taban (5 video, ~26,6 bin görüntülenme): abone +7 / −1 → binde ~0,26 abone; beğeni binde ~3,4. Video başı abone: Emu 1, Et Yağmuru 4, Babun 1, Develer 1, Postacı Kediler 0.
 18 Aralık (CTA videosunun 3. günü) ve 20 Aralık'ta: Pv2zWi-bq84 ve sonraki kartlı videolar için binde abone, binde beğeni ve son 2 sn tutma oranını tabanla karşılaştır; IG'de takipçi artışı (Windsor instagram). 3 kartlı video (15, 16, 17 Ara) olmadan karar verme.
+
+## 2026-12-18 — Postayla Çocuk 3. gün (CTA kartlı ilk video)
+- (zayıf, tek video) YouTube beğeni binde 8,3 (taban ~3,4) ve abone +2 (binde ~1,0; taban ~0,26). Lihtenştayn 1. günde binde 8,7; Keçi 2. günde binde 3,5 → CTA etkisi karışık, 20 Ara'da üç kartlı videoyla karşılaştır.
+- (orta, 6 video) İlk büyük düşüş yine 5–8. saniye (%13–20). Süre 40,7 sn → ort. izlenme %54 (kanal ort. ~%65). Uzun videolarda yüzde düşüyor; ≤33 sn hedefi doğru (Eyfel/Maraton 33 sn).
+- (zayıf) Instagram'da ort. izlenme %27 (diğerleri %40–50). IG paylaşımı 2,5 sa gecikmeli (19:32) yapılmıştı; tek veri, karar yok.
+- (zayıf) Lihtenştayn'da ilk kez yorum (2) → ilk yorum sorusu denemesi umut verici; 3 video sonra (20 Ara) ölç.
