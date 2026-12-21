@@ -1,3 +1,30 @@
+# OTOMATİK HAFTA 22–28 ARALIK 2026 (EN GÜNCEL KURAL — önce bunu oku)
+Kullanıcı 2026-12-21 (canlı mesaj): "tamamen otomatik çalış bu haftada verilere göre herşeyi sana bırakıyorum 7 günü tamamlamak için senaryodan biraz kelime kısabiliyosan kıs yoksa 5 günde olur bitceği günü bana söyle".
+- 28 Aralık 23:59'a kadar aşağıdaki 7 video için onay SORULMAZ; üretim ve 17:00 paylaşımı otomatik.
+- 7 seslendirme 21 Aralık'ta TEK SEFERDE üretildi (kredi bitti sayılır). ElevenLabs'te YENİ ÜRETİM YAPMA (yenilenme 5 Ocak).
+- Üretimi 21 Aralık'ta başlayan oturum yapıyor. Diğer günlük oturumlar: "Durum" sütununda ZAMANLANDI yazan videoya dokunma; yalnız 3. gün analizi + 17:06 kontrolü yap, kısa bilgi ver, soru sorma. ÜRETİLECEK yazan ve tarihi bugün olan video varsa sesler/ klasöründeki sesle üret.
+- 29 Aralık'tan itibaren normal onaylı akış.
+
+| Tarih | Ad | Konu | Durum |
+|---|---|---|---|
+| 2026-12-22 | gergedan | Seçimi Kazanan Gergedan | ÜRETİLECEK |
+| 2026-12-23 | olmayan-sehir | Var Olmayan Şehir (Bielefeld) | ÜRETİLECEK |
+| 2026-12-24 | unutulan-savas | Savaşta Olduğunu Unutan Kasaba (Huéscar) | ÜRETİLECEK |
+| 2026-12-25 | spagetti-agaci | Ağaçta Yetişen Spagetti | ÜRETİLECEK |
+| 2026-12-26 | olmek-yasak | Ölmenin Yasaklandığı Kasaba | ÜRETİLECEK |
+| 2026-12-27 | peynir-bankasi | Kasasında Peynir Saklayan Banka | ÜRETİLECEK |
+| 2026-12-28 | kahkaha-salgini | Kahkaha Salgını | ÜRETİLECEK |
+
+## Seslendirilen tam metinler
+- **gergedan**: Bir gergedan belediye seçimine girdi ve yüz bin oy aldı. Bin dokuz yüz elli dokuz, Brezilya. San Paulo halkı adaylardan bıkmış. Bir gazeteci, gergedan Kakareko'yu öneriyor. Öğrenciler iki yüz bin oy pusulası bastırıyor. Karşısında beş yüzden fazla insan aday var. Sandıklar açılıyor. Birinci: Gergedan! Yetkililer oyları saymıyor. Bir seçmenin savunması hazır: Eşek seçmektense gergedan seçerim.
+- **olmayan-sehir**: Bir şehir, var olmadığını kanıtlayana bir milyon avro vadetti. Bin dokuz yüz doksan dört, Almanya. Bir öğrenci internete şaka yazıyor: Bilefelt diye bir şehir yok! Orada üç yüz bin kişi yaşıyor ama şaka bitmiyor. Başbakan bile takılıyor: Tabii öyle bir şehir varsa. Yirmi beş yıl sonra belediye ödül koyuyor. İki binden fazla başvuru geliyor. Sonuç açıklanıyor: Şehir varmış. Para da belediyede kalıyor.
+- **unutulan-savas**: Bir kasaba Danimarka'yla yüz yetmiş iki yıl savaşta kaldı. Çünkü savaşı unuttu. Bin sekiz yüz dokuz, İspanya. Danimarka İspanyol askerlerini esir alıyor. Ueskar kasabası kızıp koca ülkeye savaş ilan ediyor. Gücü: Sekiz bekçi. Kimse gelmiyor. Tek kurşun atılmıyor. Bin dokuz yüz seksen birde biri eski kâğıtları buluyor: Biz hâlâ savaştayız! Büyükelçi geliyor, barış imzalanıyor. Kutlamada Viking kıyafetleri bile var.
+- **spagetti-agaci**: Bir televizyon kanalı, spagettinin ağaçta yetiştiğini söyledi. Yüzlerce kişi telefona sarıldı. Bin dokuz yüz elli yedi, İngiltere. Ciddi haber programı spagetti hasadını gösteriyor. Kadınlar dallardan makarna topluyor. Sunucu açıklıyor: Spagetti böceği yok oldu! Arayanlara cevap hazır: Bir dal spagettiyi domates sosuna koyun ve umut edin. Tarih: Bir Nisan. Kanalın genel müdürü bile kanıp ansiklopediye bakıyor.
+- **olmek-yasak**: Bir belediye başkanı kasabada ölmeyi yasakladı. Yıl iki bin, Fransa'nın güneyi, Lö Lavandu. Kasabanın mezarlığı dolmuş. Belediye yeni bir mezarlık istiyor. Mahkeme izin vermiyor. Sebep: Manzara bozulur! Başkan da resmî bir karar çıkarıyor: Burada ölmek yasaktır. Karar saçma değil mi? Başkan da kabul ediyor: Saçma. Ama saçma bir duruma karşı. Yani burada denize girmek serbest, güneşlenmek serbest. Ölmek yasak.
+- **peynir-bankasi**: Bir banka, kredi verirken ev değil peynir istiyor. Bin dokuz yüz elli üç, İtalya. Parmesan aylarca bekliyor ama üreticiye para hemen lazım. Banka çözümü buluyor: Peyniri bize bırak, krediyi al. Depolara yüz binlerce teker peynir diziliyor. Her biri otuz altı kilo. Borç ödenmezse banka peyniri satıyor. Hırsızlar da bunu öğreniyor. Beş yüz yetmiş teker peynir çalınıyor. Bu bankada soyguncu altına değil, peynire koşuyor.
+- **kahkaha-salgini**: Bir ülkede on dört okul kahkaha yüzünden kapandı. Ama ortada hiç fıkra yoktu. Bin dokuz yüz altmış iki, Tanganika. Bir yatılı okulda üç öğrenci gülmeye başlıyor ve duramıyor. Kısa sürede doksan beş öğrenci gülüyor. Öğretmenler gülmüyor. Okul kapanıyor, öğrenciler köylerine dönüyor. Kahkaha da onlarla gidiyor. Bin kişi, on sekiz ay. Sebep? Uzmanlara göre stres. Yani ortada gülünecek hiçbir şey yoktu.
+
+---
 # Sonraki video(lar) (kullanıcının onayladığı)
 
 Durum: ONAY BEKLİYOR (2026-12-21: otomatik mod bitti; A ve B üretildi+paylaşıldı, C üretilmedi)
