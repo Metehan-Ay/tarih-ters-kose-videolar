@@ -1,7 +1,7 @@
 # Sonraki video(lar) (kullanıcının onayladığı)
 
-Durum: ONAYLANDI (otomatik mod, kullanıcı 2026-12-16)
-Tarih: 2026-12-18 (TOPLU ÜRETİM: 18 Ara sabahı İKİ video üretilir — A) Eyfel → 18 Ara 17:00, B) Maraton → 20 Ara 17:00; Fareler yedeği 19 Ara 17:00 zamanlanır)
+Durum: ONAY BEKLİYOR (2026-12-21: otomatik mod bitti; A ve B üretildi+paylaşıldı, C üretilmedi)
+Tarih (eski toplu üretim): 2026-12-18 (TOPLU ÜRETİM: 18 Ara sabahı İKİ video üretilir — A) Eyfel → 18 Ara 17:00, B) Maraton → 20 Ara 17:00; Fareler yedeği 19 Ara 17:00 zamanlanır)
 (Önceki: Lihtenştayn 2026-12-17 ÜRETİLDİ → videolar/2026-12-17-lihtenstayn-ordusu.mp4, 17:00 zamanlandı)
 
 ## KULLANICI KURALLARI
@@ -62,7 +62,7 @@ MARATONU / ARABAYLA BİTİRDİ!  (2. satır sarı) — kapak karakteri: koşucu 
 - Wikipedia "Athletics at the 1904 Summer Olympics – Men's marathon" (16 Ara oturumunda okundu): 30 Ağustos 1904, ~32 °C; 32 başladı, 14 bitirdi; Lorz 9 mil arabayla, araba 19. milde bozuldu, ilk geldi, Alice Roosevelt çelenk taktı, itiraf etti; Carvajal çürük elma yedi, uyudu, 4.; Len Tau'yu köpekler kovaladı; Hicks çizgiyi yardımcılarınca taşınarak geçti. 17 Ara: olympics.com "The strange case of the St Louis 1904 marathon" ve Smithsonian aramada aynı.
 - Türkçede rekabet: az işlenmiş (Türkçe aramada belirgin Shorts/Reels yok).
 
-## C) YEDEK — Bir Ülkeyi Saran Kahkaha Salgını (Tanganika, 1962) — Durum: ONAYLANDI (otomatik mod, kullanıcı 2026-12-16) · Tarih: 2026-12-19 sabahı YEDEK olarak üretilir (yedek/kahkaha-salgini.mp4)
+## C) YEDEK — Bir Ülkeyi Saran Kahkaha Salgını (Tanganika, 1962) — Durum: ÜRETİLMEDİ, KULLANICI ONAYI BEKLİYOR (otomatik onay süresi 20 Ara'da doldu) · eski tarih: 2026-12-19 sabahı YEDEK olarak üretilir (yedek/kahkaha-salgini.mp4)
 ### Senaryo (seslendirilecek TAM metin, 68 kelime, değiştirme)
 Bir ülkede on dört okul kahkaha yüzünden kapandı. Ama ortada hiç fıkra yoktu. Bin dokuz yüz altmış iki, Tanganika. Bir yatılı okulda üç öğrenci gülmeye başlıyor ve duramıyor. Kısa sürede yüz elli dokuz öğrenciden doksan beşi gülüyor. Öğretmenler gülmüyor. Okul kapanıyor, öğrenciler köylerine dönüyor. Kahkaha da onlarla gidiyor. Yaklaşık bin kişi, on sekiz ay. Sebep neydi? Uzmanlara göre stres. Yani tarihin en uzun kahkahasında gülünecek hiçbir şey yoktu.
 ### Ton

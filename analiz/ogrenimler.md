@@ -135,3 +135,9 @@ Kartsız taban (5 video, ~26,6 bin görüntülenme): abone +7 / −1 → binde ~
 
 ## İlk yorum İPTAL (KULLANICI KURALI, 2026-12-19)
 Kullanıcı: "eyfel kulesinde yorumlara 'sence neden polise gitmedi?' yazmışsın ama bunun cevabını videoda veriyosun. daha yorum atma eski yorumlarıda kaldır". Kanal adına ilk yorum/yorum atılmaz (Metricool firstCommentText ""). Açıklamada soru kullanılacaksa cevabı videoda OLMAYAN, görüş soran bir soru olsun.
+
+## 2026-12-21 — Eyfel 3. gün + CTA kartı karşılaştırması
+- (orta, 4 kartlı / 6 kartsız video; NEDEN kanıtlanmadı) YouTube beğeni: kartlı (Posta, Keçi, Lihtenştayn, Eyfel) 67/9.590 = binde 7,0; kartsız (Emu, Et, Babun, Develer, Kediler, Byron) 102/30.048 = binde 3,4. Keçi (3,9) istisna. Kart korunur. Yaşlar farklı, konu etkisi ayrılamaz.
+- (orta, 7. video) İlk büyük düşüş yine kancadan sonra: Eyfel'de videonun %18–21'i. Kural sürer.
+- (zayıf) Eyfel IG'de 3 kayıt + 1 paylaşım: kanalın en yükseği; dolandırıcılık/"bunu anlatayım" konusu gönderim getirebilir.
+- Açılışta büyük konu yazısı (21 Ara'da yeniden bakılacaktı): denenmedi, lehine veri yok → KULLANMA sürer.

@@ -9,10 +9,10 @@ Her sabah sonraki.md'deki ONAYLI video üretilir. sonraki.md üretilince, burada
 | 2026-12-16 | Rütbesi İndirilen Keçi Onbaşı | ÜRETİLDİ (videolar/2026-12-16-keci-onbasi.mp4) |
 | 2026-12-17 | 80 Asker Gitti 81 Asker Döndü (Lihtenştayn, 1866) | ÜRETİLDİ (videolar/2026-12-17-lihtenstayn-ordusu.mp4) |
 | 2026-12-18 | Eyfel Kulesi'ni Satan Adam (Victor Lustig, 1925) | ÜRETİLDİ (videolar/2026-12-18-eyfel-kulesini-satan-adam.mp4) |
-| 2026-12-19 | Farelere Dava (hazır YEDEK paylaşılır) | sabah: Kahkaha Salgını yeni yedek olarak üretilir |
+| 2026-12-19 | Farelere Dava (hazır YEDEK paylaşılır) | PAYLAŞILDI; Kahkaha Salgını yedeği üretilmedi |
 | 2026-12-20 (Pazar) | Arabayla Bitirilen Olimpiyat Maratonu (St. Louis, 1904) | ÜRETİLDİ 2026-12-18 (videolar/2026-12-20-arabayla-bitirilen-maraton.mp4), 20 Ara 17:00 zamanlandı |
 | YEDEK | Bir Ülkeyi Saran Kahkaha Salgını (Tanganika, 1962) | senaryo YAZILDI (otomatik mod, 18 Ara) → sonraki.md C; 19 Ara sabahı yedek olarak üretilir; hastalık/çocuklarla alay YOK, saygılı ton |
-| 2026-12-21 | Ölmenin Yasaklandığı Kasaba (Le Lavandou, Fransa, 2000) | fikir seçildi; senaryo 20 Ara 16:00'da onaya |
+| (tarih seçilecek) | Ölmenin Yasaklandığı Kasaba (Le Lavandou, Fransa, 2000) | senaryo 21 Ara'da yazıldı (analiz/fikirler-2026-12-21.md), onay bekliyor |
 
 ## 2026-12-17 — 80 Asker Gitti 81 Asker Döndü (senaryo taslağı, 67 kelime)
 Bir ordu savaşa seksen askerle gitti. Seksen bir askerle döndü. Bin sekiz yüz altmış altı, Avrupa'da büyük savaş. Minicik Lihtenştayn da seksen asker gönderiyor. Görev: Alplerde bir dağ geçidini beklemek. Düşman gelmiyor. Çatışma yok, kayıp yok. Anlatılana göre günler şarap ve pipoyla geçiyor. Savaş bitiyor, ordu evine yürüyor. Sayıyorlar: Seksen bir. Rivayete göre yolda bir arkadaş daha katılmış. İki yıl sonra ülke ordusunu tamamen kaldırıyor. Hâlâ ordusu yok.

@@ -57,3 +57,8 @@
 | 2026-12-16 | Bir Domuz Yüzünden Savaş (Domuz Savaşı, San Juan, 1859) | sunuldu (20'lik liste) |
 | 2026-12-16 | Dünyayı Gezen Posta Köpeği (Owney, ABD, 1888–1897) | sunuldu (20'lik liste) |
 | 2026-12-16 | Rütbeli Gemi Kedisi Simon (HMS Amethyst, 1949) | sunuldu (20'lik liste) |
+| 2026-12-21 | Savaşta Olduğunu Unutan Kasaba (Huéscar–Danimarka, 1809–1981) | sunuldu, seçim bekliyor |
+| 2026-12-21 | Seçimi Kazanan Gergedan (Cacareco, São Paulo, 1959) | sunuldu, seçim bekliyor |
+| 2026-12-21 | Ağaçta Yetişen Spagetti (BBC, 1957) | sunuldu, seçim bekliyor |
+| 2026-12-21 | Var Olmayan Şehir (Bielefeld, Almanya, 1994–2019) | sunuldu, seçim bekliyor |
+| 2026-12-21 | Kasasında Peynir Saklayan Banka (Credito Emiliano, İtalya, 1953–) | sunuldu, seçim bekliyor |

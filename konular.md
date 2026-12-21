@@ -4,7 +4,7 @@ Her video buraya eklenir; aynı konu tekrar seçilmez.
 
 | Tarih | Konu | Dosya |
 |---|---|---|
-| 2026-12-07 | Autun fareleri ve avukatları Chassenée (fareler mahkemeye çağrıldı, kediler yüzünden gelmediler) | yedek/farelere-dava.mp4 (YEDEK — henüz paylaşılmadı) |
+| 2026-12-07 | Autun fareleri ve avukatları Chassenée (fareler mahkemeye çağrıldı, kediler yüzünden gelmediler) | videolar/2026-12-19-farelere-dava.mp4 (PAYLAŞILDI 2026-12-19 17:00 — youtube.com/shorts/nQnoQt5wylk, Instagram Buffer 6b17191102be411e0778aaba) |
 | 2026-12-08 | Büyük Emu Savaşı (Avustralya 1932, ordu makineli tüfekle emulara savaş açtı ve kaybetti) | videolar/2026-12-08-buyuk-emu-savasi.mp4 (PAYLAŞILDI 2026-12-08 16:30 — Buffer YouTube 6b18062f399772a3f0a01c68, Instagram 6b1806304ae38077d695a4b6) |
 | 2026-12-09 | Kentaki Et Yağmuru (1876, gökten et yağdı, iki adam tadına baktı; en güçlü açıklama akbaba kusmuğu) | videolar/2026-12-09-kentaki-et-yagmuru.mp4 (PAYLAŞILDI 2026-12-09 17:00 — YouTube Metricool 460813022 (küçük resim = kapak JPG), Instagram Buffer 6b19526379afa38de309074b) |
 | 2026-12-10 | Makasçı Babun Jack (Uitenhage, Güney Afrika, 1880'ler; makasçının babunu demiryoluna resmen işe alındı) | videolar/2026-12-10-makasci-babun.mp4 (ZAMANLANDI 2026-12-10 17:00 — YouTube Metricool 462440950 (küçük resim = kapak JPG), Instagram Buffer 6b1aae2359c3064330a5bbcb) |
@@ -15,14 +15,18 @@ Her video buraya eklenir; aynı konu tekrar seçilmez.
 | 2026-12-16 | Rütbesi İndirilen Keçi Onbaşı (Billy Windsor, 1. Royal Welsh maskotu, Episkopi/Kıbrıs, 2006; Kraliçe'nin 80. yaş günü töreninde adım tutmadı, davulcuya kafa atmaya çalıştı, er'e indirildi; 3 ay sonra rütbesini geri aldı) | videolar/2026-12-16-keci-onbasi.mp4 (+ -ig.mp4 CTA sürümü) (PAYLAŞILDI 2026-12-16 17:00 — otomatik mod; youtube.com/shorts/LB1r2m0SQ-o, instagram.com/reel/DhAxJKtBjWQ — YouTube Metricool 471113985 (küçük resim = kapak JPG), Instagram Buffer 6b228bd146ff0d12fad7bccf (-ig.mp4)) |
 | 2026-12-17 | 80 Asker Gitti 81 Asker Döndü (Lihtenştayn, 1866; Avusturya–Prusya Savaşı'nda 80 asker Stilfser Joch geçidini bekledi, çatışma olmadı; rivayete göre 81 kişi döndü; ordu 1868'de kaldırıldı) | videolar/2026-12-17-lihtenstayn-ordusu.mp4 (+ -ig.mp4 CTA sürümü) (PAYLAŞILDI 2026-12-17 17:00 — otomatik mod; youtube.com/shorts/uosmsNHmaPg, instagram.com/reel/DhDWHS5RIjK — YouTube Metricool 472516019 (küçük resim = kapak JPG), Instagram Buffer 6b23aca86c1edebcc5957a0a (-ig.mp4)) |
 | 2026-12-18 | Eyfel Kulesi'ni Satan Adam (Victor Lustig, Paris, 1925; sahte bakanlık kâğıtları, lüks otelde hurdacılarla gizli toplantı, alıcı André Poisson utandığı için polise gitmedi; Lustig döndü ve kuleyi yeniden satmaya kalktı) | videolar/2026-12-18-eyfel-kulesini-satan-adam.mp4 (+ -ig.mp4 CTA sürümü) (PAYLAŞILDI 2026-12-18 17:00 — otomatik mod; youtube.com/shorts/Ejf-sszBn0s, instagram.com/reel/DhF63t_Nrxt — YouTube Metricool 474166987 (küçük resim = kapak JPG), Instagram Buffer 6b24fdf5d863b8b41db72bfc (-ig.mp4)) |
-| 2026-12-20 | Arabayla Bitirilen Olimpiyat Maratonu (St. Louis, 1904; ~32 °C, toz; Fred Lorz arabayla gitti, araba bozulunca stada koşup ilk geldi, çelenk takıldı, itiraf etti; Carvajal çürük elma yiyip uyudu yine 4. oldu; Len Tau'yu köpek kovaladı; 32 kişiden 14'ü bitirdi; Hicks çizgiyi taşınarak geçti) | videolar/2026-12-20-arabayla-bitirilen-maraton.mp4 (+ -ig.mp4 CTA sürümü) (ZAMANLANDI 2026-12-20 17:00 — otomatik mod; YouTube Metricool 475253362 (küçük resim = kapak JPG), Instagram Buffer 6b25087fd38ef6b53931ca95 (-ig.mp4)) |
+| 2026-12-20 | Arabayla Bitirilen Olimpiyat Maratonu (St. Louis, 1904; ~32 °C, toz; Fred Lorz arabayla gitti, araba bozulunca stada koşup ilk geldi, çelenk takıldı, itiraf etti; Carvajal çürük elma yiyip uyudu yine 4. oldu; Len Tau'yu köpek kovaladı; 32 kişiden 14'ü bitirdi; Hicks çizgiyi taşınarak geçti) | videolar/2026-12-20-arabayla-bitirilen-maraton.mp4 (+ -ig.mp4 CTA sürümü) (PAYLAŞILDI 2026-12-20 17:00 — otomatik mod; youtube.com/shorts/QqwIxY-G8n4 — YouTube Metricool 475253362 (küçük resim = kapak JPG), Instagram Buffer 6b25087fd38ef6b53931ca95 (-ig.mp4)) |
 
 ## Yedek video kuralı
 - `yedek/` klasöründe her zaman kontrol edilmiş, paylaşılmamış 1 video bulunur.
 - Kullanıcı günün videosunu beğenmezse yedek paylaşılır; yedek kullanılınca dosya `videolar/` altına taşınır.
 - Yeni yedek, kullanıcının 16:00'da seçtiği fikirlerden üretilir (seçilmeden ElevenLabs kullanılmaz).
 
-### Yedek: yedek/farelere-dava.mp4
+### DURUM (2026-12-21): YEDEK YOK
+- Fareler 19 Ara'da paylaşıldı (YT + IG). Yeni yedek (Kahkaha Salgını) 19 Ara'da ÜRETİLMEDİ; otomatik mod bitti, kullanıcı onayı bekleniyor.
+- Buffer YouTube taslağı 6b17191102be411e0778aa8a ESKİ: Fareler zaten yayında, YAYINA ALMA (çift paylaşım olur).
+
+### Arşiv: Farelere Dava paylaşım metinleri
 - 19 Ara 17:00 ZAMANLANDI (takvim): YouTube Metricool 474167612 (küçük resim kapaklar/farelere-dava.jpg), Instagram Buffer 6b17191102be411e0778aaba (taslaktan yayına alındı, 19 Ara 17:00). Buffer YouTube taslağı 6b17191102be411e0778aa8a YAYINA ALINMAZ. Paylaşım sonrası dosya videolar/ altına taşınacak; yeni yedek: Kahkaha Salgını (19 Ara sabahı).
 - Ses: -16 LUFS, tepe -1.4 dBFS (efektler/müzik kısık)
 - İlk kare = kapak: sanık fare yakın planda + "FARELERE / DAVA AÇILDI!"
