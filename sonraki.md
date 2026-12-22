@@ -7,7 +7,7 @@ Kullanıcı 2026-12-21 (canlı mesaj): "tamamen otomatik çalış bu haftada ver
 
 | Tarih | Ad | Konu | Durum |
 |---|---|---|---|
-| 2026-12-22 | gergedan | Seçimi Kazanan Gergedan | ÜRETİLECEK |
+| 2026-12-22 | gergedan | Seçimi Kazanan Gergedan | ÜRETİLDİ (videolar/2026-12-22-gergedan.mp4 + -ig) |
 | 2026-12-23 | olmayan-sehir | Var Olmayan Şehir (Bielefeld) | ÜRETİLECEK |
 | 2026-12-24 | unutulan-savas | Savaşta Olduğunu Unutan Kasaba (Huéscar) | ÜRETİLECEK |
 | 2026-12-25 | spagetti-agaci | Ağaçta Yetişen Spagetti | ÜRETİLECEK |
