@@ -146,3 +146,4 @@ Kullanıcı: "eyfel kulesinde yorumlara 'sence neden polise gitmedi?' yazmışs�
 - (zayıf, tek video) Tutma iyi (%67,6) ama dağıtım zayıf: 1.339 görüntülenme (3. gün kayıtlarının en düşüğü), engaged %44. Sorun içerikten çok ilk saniyedeki seçilme (kanca/kapak/konu) olabilir; algoritma dalgalanması da mümkün.
 - (zayıf) Beğeni binde 3,7: CTA kartı tek başına beğeni getirmiyor (kartlı Keçi de 3,9). Kart korunur, etkisi hâlâ kanıtlanmadı.
 - (zayıf) Instagram'da 0 beğeni/kayıt/paylaşım: çok olaylı (araba + elma + köpek) anlatı yerine tek absürt fikir daha paylaşılabilir olabilir. Denenecek.
+- (orta, tekrarlayan desen) Maraton'da da en sert düşüş ~6–8. sn (kancadan sonraki zemin anlatısı). Kural sürer: 5–8. sn'de ikinci görsel sürpriz.
