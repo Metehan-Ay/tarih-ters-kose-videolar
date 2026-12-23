@@ -4,6 +4,7 @@ Kullanıcı 2026-12-21 (canlı mesaj): "tamamen otomatik çalış bu haftada ver
 - 7 seslendirme 21 Aralık'ta TEK SEFERDE üretildi (kredi bitti sayılır). ElevenLabs'te YENİ ÜRETİM YAPMA (yenilenme 5 Ocak).
 - Üretimi 21 Aralık'ta başlayan oturum yapıyor. Diğer günlük oturumlar: "Durum" sütununda ZAMANLANDI yazan videoya dokunma; yalnız 3. gün analizi + 17:06 kontrolü yap, kısa bilgi ver, soru sorma. ÜRETİLECEK yazan ve tarihi bugün olan video varsa sesler/ klasöründeki sesle üret.
 - 29 Aralık'tan itibaren normal onaylı akış.
+- KULLANICI 2026-12-22 (canlı mesaj, 17:00 paylaşımından sonra): "bu hafta boyunca herşeyi otomatik yap benden cevap bekleme. hafta sonu konuşuruz". → 28 Aralık 23:59'a kadar her günün videosu ÜRETİLİR ve 17:00'de YouTube (Metricool) + Instagram (Buffer) paylaşımı KULLANICI ONAYLI sayılır; paylaşım onayı SORULMAZ, cevap BEKLENMEZ. Sorun çıkarsa yalnız bildirim at. Hafta sonu (27–28 Ara) kullanıcıyla konuşulacak; 29 Aralık'tan itibaren normal onaylı akış.
 
 | Tarih | Ad | Konu | Durum |
 |---|---|---|---|
