@@ -141,3 +141,8 @@ Kullanıcı: "eyfel kulesinde yorumlara 'sence neden polise gitmedi?' yazmışs�
 - (orta, 7. video) İlk büyük düşüş yine kancadan sonra: Eyfel'de videonun %18–21'i. Kural sürer.
 - (zayıf) Eyfel IG'de 3 kayıt + 1 paylaşım: kanalın en yükseği; dolandırıcılık/"bunu anlatayım" konusu gönderim getirebilir.
 - Açılışta büyük konu yazısı (21 Ara'da yeniden bakılacaktı): denenmedi, lehine veri yok → KULLANMA sürer.
+
+## 2026-12-23 — Maraton 3. gün
+- (zayıf, tek video) Tutma iyi (%67,6) ama dağıtım zayıf: 1.339 görüntülenme (3. gün kayıtlarının en düşüğü), engaged %44. Sorun içerikten çok ilk saniyedeki seçilme (kanca/kapak/konu) olabilir; algoritma dalgalanması da mümkün.
+- (zayıf) Beğeni binde 3,7: CTA kartı tek başına beğeni getirmiyor (kartlı Keçi de 3,9). Kart korunur, etkisi hâlâ kanıtlanmadı.
+- (zayıf) Instagram'da 0 beğeni/kayıt/paylaşım: çok olaylı (araba + elma + köpek) anlatı yerine tek absürt fikir daha paylaşılabilir olabilir. Denenecek.
