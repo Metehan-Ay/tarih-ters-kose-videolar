@@ -5,12 +5,13 @@ Kullanıcı 2026-12-21 (canlı mesaj): "tamamen otomatik çalış bu haftada ver
 - Üretimi 21 Aralık'ta başlayan oturum yapıyor. Diğer günlük oturumlar: "Durum" sütununda ZAMANLANDI yazan videoya dokunma; yalnız 3. gün analizi + 17:06 kontrolü yap, kısa bilgi ver, soru sorma. ÜRETİLECEK yazan ve tarihi bugün olan video varsa sesler/ klasöründeki sesle üret.
 - 29 Aralık'tan itibaren normal onaylı akış.
 - KULLANICI 2026-12-22 (canlı mesaj, 17:00 paylaşımından sonra): "bu hafta boyunca herşeyi otomatik yap benden cevap bekleme. hafta sonu konuşuruz". → 28 Aralık 23:59'a kadar her günün videosu ÜRETİLİR ve 17:00'de YouTube (Metricool) + Instagram (Buffer) paylaşımı KULLANICI ONAYLI sayılır; paylaşım onayı SORULMAZ, cevap BEKLENMEZ. Sorun çıkarsa yalnız bildirim at. Hafta sonu (27–28 Ara) kullanıcıyla konuşulacak; 29 Aralık'tan itibaren normal onaylı akış.
+- KULLANICI 2026-12-24 (canlı mesaj): "onay beklemeden yayınlamanı söylemiştim herşeyi kendin hallet". → Zamanlanmış görevin metni de 28 Aralık'a kadar otomatik moda alındı.
 
 | Tarih | Ad | Konu | Durum |
 |---|---|---|---|
 | 2026-12-22 | gergedan | Seçimi Kazanan Gergedan | ÜRETİLDİ (videolar/2026-12-22-gergedan.mp4 + -ig) |
-| 2026-12-23 | olmayan-sehir | Var Olmayan Şehir (Bielefeld) | ÜRETİLDİ (videolar/2026-12-23-olmayan-sehir.mp4 + -ig) — paylaşım onayı bekliyor |
-| 2026-12-24 | unutulan-savas | Savaşta Olduğunu Unutan Kasaba (Huéscar) | ÜRETİLDİ (videolar/2026-12-24-unutulan-savas.mp4 + -ig) — paylaşım onayı bekliyor |
+| 2026-12-23 | olmayan-sehir | Var Olmayan Şehir (Bielefeld) | ÜRETİLDİ (videolar/2026-12-23-olmayan-sehir.mp4 + -ig), ZAMANLANDI 24 Ara 19:30 |
+| 2026-12-24 | unutulan-savas | Savaşta Olduğunu Unutan Kasaba (Huéscar) | ÜRETİLDİ (videolar/2026-12-24-unutulan-savas.mp4 + -ig), ZAMANLANDI 24 Ara 17:00 |
 | 2026-12-25 | spagetti-agaci | Ağaçta Yetişen Spagetti | ÜRETİLECEK |
 | 2026-12-26 | olmek-yasak | Ölmenin Yasaklandığı Kasaba | ÜRETİLECEK |
 | 2026-12-27 | peynir-bankasi | Kasasında Peynir Saklayan Banka | ÜRETİLECEK |
