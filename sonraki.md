@@ -12,7 +12,7 @@ Kullanıcı 2026-12-21 (canlı mesaj): "tamamen otomatik çalış bu haftada ver
 | 2026-12-22 | gergedan | Seçimi Kazanan Gergedan | ÜRETİLDİ (videolar/2026-12-22-gergedan.mp4 + -ig) |
 | 2026-12-23 | olmayan-sehir | Var Olmayan Şehir (Bielefeld) | ÜRETİLDİ (videolar/2026-12-23-olmayan-sehir.mp4 + -ig), PAYLAŞILDI 24 Ara 19:30 |
 | 2026-12-24 | unutulan-savas | Savaşta Olduğunu Unutan Kasaba (Huéscar) | ÜRETİLDİ (videolar/2026-12-24-unutulan-savas.mp4 + -ig), PAYLAŞILDI 24 Ara 17:00 |
-| 2026-12-25 | spagetti-agaci | Ağaçta Yetişen Spagetti | ÜRETİLDİ (videolar/2026-12-25-spagetti-agaci.mp4 + -ig) |
+| 2026-12-25 | spagetti-agaci | Ağaçta Yetişen Spagetti | ÜRETİLDİ (videolar/2026-12-25-spagetti-agaci.mp4 + -ig), ZAMANLANDI 25 Ara 17:00 |
 | 2026-12-26 | olmek-yasak | Ölmenin Yasaklandığı Kasaba | ÜRETİLECEK |
 | 2026-12-27 | peynir-bankasi | Kasasında Peynir Saklayan Banka | ÜRETİLECEK |
 | 2026-12-28 | kahkaha-salgini | Kahkaha Salgını | ÜRETİLECEK |
