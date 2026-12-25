@@ -147,3 +147,9 @@ Kullanıcı: "eyfel kulesinde yorumlara 'sence neden polise gitmedi?' yazmışs�
 - (zayıf) Beğeni binde 3,7: CTA kartı tek başına beğeni getirmiyor (kartlı Keçi de 3,9). Kart korunur, etkisi hâlâ kanıtlanmadı.
 - (zayıf) Instagram'da 0 beğeni/kayıt/paylaşım: çok olaylı (araba + elma + köpek) anlatı yerine tek absürt fikir daha paylaşılabilir olabilir. Denenecek.
 - (orta, tekrarlayan desen) Maraton'da da en sert düşüş ~6–8. sn (kancadan sonraki zemin anlatısı). Kural sürer: 5–8. sn'de ikinci görsel sürpriz.
+
+## 2026-12-25 — Gergedan 3. gün
+- (zayıf, tek video) 1.128 görüntülenme: 3. gün kayıtlarının en düşüğü (Maraton 1.339). İzleyen tutuluyor (%64, engaged %49, sonda %44); sorun dağıtım/ilk seçilme tarafında olabilir. Instagram da düşük (395).
+- (orta, tekrarlayan desen) En sert düşüş yine kancadan sonra: ~4,3–7,1 sn (tutma 1,19→0,74). 5–8. sn'de ikinci görsel sürpriz kuralı sürer.
+- (zayıf) Abone +2/−1 ve 1 paylaşım: görüntülenmeye göre fena değil, örneklem küçük.
+- (zayıf, erken — ~20 sa) Olmayan Şehir 4.875 görüntülenmeyle hızlı başladı (Unutulan Savaş 1.848, ~23 sa). Kancada para ödülü + "imkânsız" iddia işe yarıyor olabilir; 27 Aralık'taki 3. gün ölçümünden önce karar yok.
