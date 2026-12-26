@@ -1,0 +1,7 @@
+{"voice":"work/voice.mp3","music":{"style":"happy","bpm":116,"start":0,"stop":27.9,"sting":true,"level_db":-18},"sfx":[
+{"t":0.1,"kind":"whoosh","gain_db":-9},{"t":1.0,"kind":"swish","gain_db":-9},{"t":2.4,"kind":"boing","gain_db":-12},{"t":2.45,"kind":"stamp","gain_db":-12},{"t":3.25,"kind":"whoosh","gain_db":-9},{"t":5.6,"kind":"pop","gain_db":-9},
+{"t":6.7,"kind":"whoosh","gain_db":-10},{"t":7.6,"kind":"swish","gain_db":-9},{"t":7.95,"kind":"magic","gain_db":-11},{"t":8.75,"kind":"whoosh","gain_db":-10},{"t":9.45,"kind":"ding","gain_db":-10},
+{"t":11.5,"kind":"thud","gain_db":-10},{"t":11.57,"kind":"stamp","gain_db":-13},{"t":12.3,"kind":"paper","gain_db":-9},{"t":13.45,"kind":"pop","gain_db":-9},{"t":13.6,"kind":"pop","gain_db":-9},{"t":13.75,"kind":"pop","gain_db":-9},
+{"t":14.4,"kind":"paper","gain_db":-9},{"t":15.65,"kind":"stamp","gain_db":-11},{"t":16.55,"kind":"whoosh","gain_db":-10},{"t":17.35,"kind":"impact","gain_db":-13},{"t":18.75,"kind":"pop","gain_db":-9},{"t":19.0,"kind":"pop","gain_db":-9},
+{"t":19.75,"kind":"click","gain_db":-9},{"t":21.12,"kind":"boing","gain_db":-13},{"t":22.17,"kind":"thud","gain_db":-11},{"t":23.07,"kind":"thud","gain_db":-11},{"t":23.9,"kind":"whoosh","gain_db":-9},{"t":24.85,"kind":"splash","gain_db":-10},{"t":25.53,"kind":"ding","gain_db":-11},
+{"t":27.03,"kind":"ding","gain_db":-11},{"t":27.95,"kind":"footsteps","gain_db":-10},{"t":28.63,"kind":"buzz","gain_db":-13},{"t":28.87,"kind":"boing","gain_db":-12}]}
