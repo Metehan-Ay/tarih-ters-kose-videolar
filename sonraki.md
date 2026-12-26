@@ -1,3 +1,11 @@
+# ARA: 29 ARALIK 2026 – 4 OCAK 2027 (EN GÜNCEL KURAL — önce bunu oku)
+Kullanıcı 2026-12-26 (canlı mesaj): "5 ocağa kadar ara verelim. diğer ayda token sayısına göre bir plan oluşturmanı bekliyorum".
+- 26, 27 ve 28 Aralık videoları otomatik hafta kuralıyla üretilip paylaşılır (sesleri hazır).
+- 29 Aralık – 4 Ocak: video ÜRETME, paylaşım yapma, yedek önerme, 5 fikir sunma, onay sorma, kredi uyarısı gönderme. ElevenLabs'e dokunma (yenilenme 5 Ocak 01:38 İstanbul).
+- Bu günlerde yalnız 3 gün önce paylaşılan video varsa (27–28 Ara videoları → 30–31 Ara) 3. gün analizini kaydet ve kısa bildir. Yoksa sessizce bitir.
+- Ocak planı: analiz/ocak-2027-plani.md (Durum satırına bak; ONAYLANMADAN uygulama).
+
+---
 # OTOMATİK HAFTA 22–28 ARALIK 2026 (EN GÜNCEL KURAL — önce bunu oku)
 Kullanıcı 2026-12-21 (canlı mesaj): "tamamen otomatik çalış bu haftada verilere göre herşeyi sana bırakıyorum 7 günü tamamlamak için senaryodan biraz kelime kısabiliyosan kıs yoksa 5 günde olur bitceği günü bana söyle".
 - 28 Aralık 23:59'a kadar aşağıdaki 7 video için onay SORULMAZ; üretim ve 17:00 paylaşımı otomatik.
