@@ -153,3 +153,11 @@ Kullanıcı: "eyfel kulesinde yorumlara 'sence neden polise gitmedi?' yazmışs�
 - (orta, tekrarlayan desen) En sert düşüş yine kancadan sonra: ~4,3–7,1 sn (tutma 1,19→0,74). 5–8. sn'de ikinci görsel sürpriz kuralı sürer.
 - (zayıf) Abone +2/−1 ve 1 paylaşım: görüntülenmeye göre fena değil, örneklem küçük.
 - (zayıf, erken — ~20 sa) Olmayan Şehir 4.875 görüntülenmeyle hızlı başladı (Unutulan Savaş 1.848, ~23 sa). Kancada para ödülü + "imkânsız" iddia işe yarıyor olabilir; 27 Aralık'taki 3. gün ölçümünden önce karar yok.
+
+## 2026-12-27 — Olmayan Şehir + Unutulan Savaş 3. gün
+- (orta, tekrarlayan desen) İki videoda da en sert düşüş yine ~5,5–7,5. sn (kancadan sonraki yıl/yer cümlesi). Kural sürer.
+- (zayıf, tek video) Olmayan Şehir 8.512 görüntülenme: 3. gün kayıtlarında Et Yağmuru'ndan (13.226) sonra ikinci; önceki 11 videonun ortancası ~2.690. Ort. izlenme %84 ve sonda %66 kalan ile tutması kanalın en iyisi. Olası nedenler: "imkânsız iddia + para ödülü" kancası, 19:30 paylaşım saati, algoritma dalgalanması; ayrıştırılamıyor.
+- (zayıf) Aynı gün paylaşılan Unutulan Savaş 2.400 görüntülenme (ortancaya yakın), sonda %39 kalıyor. Aynı günde iki video paylaşmanın etkisi bilinmiyor.
+- (zayıf) Beğeni oranı iki videoda da düşük (binde 2,1 ve 2,5), CTA kartı olmasına rağmen. Yüksek görüntülenme beğeni getirmedi.
+- (zayıf, erken — ~26 sa) Ölmek Yasak 9.213 görüntülenme / 47 beğeni (binde 5,1). Olmayan Şehir ile ortak yanı: resmî kurumun saçma/imkânsız kararı (tür 2). 29 Aralık'taki 3. gün ölçümünden önce karar yok.
+- (zayıf) Instagram iki videoda da ~450–500'de kaldı; YouTube'daki başarı Instagram'a yansımadı.
