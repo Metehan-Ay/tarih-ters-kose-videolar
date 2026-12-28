@@ -161,3 +161,9 @@ Kullanıcı: "eyfel kulesinde yorumlara 'sence neden polise gitmedi?' yazmışs�
 - (zayıf) Beğeni oranı iki videoda da düşük (binde 2,1 ve 2,5), CTA kartı olmasına rağmen. Yüksek görüntülenme beğeni getirmedi.
 - (zayıf, erken — ~26 sa) Ölmek Yasak 9.213 görüntülenme / 47 beğeni (binde 5,1). Olmayan Şehir ile ortak yanı: resmî kurumun saçma/imkânsız kararı (tür 2). 29 Aralık'taki 3. gün ölçümünden önce karar yok.
 - (zayıf) Instagram iki videoda da ~450–500'de kaldı; YouTube'daki başarı Instagram'a yansımadı.
+
+## 2026-12-28 — Spagetti Ağacı 3. gün
+- (zayıf, tek video) 3.266 görüntülenme: önceki 12 videonun 3. gün ortancasının (~2.600) biraz üstünde. Beğeni binde 1,8: 3. gün kayıtlarının en düşüğü (Emu 1,9). CTA kartı beğeni getirmedi.
+- (orta, tekrarlayan desen) En sert düşüş yine kancadan sonraki yıl/yer anlatısında, bu kez biraz geç: ~7,5–9,5. sn (0,91→0,68). Kural sürer: 5–10. sn'de ikinci görsel sürpriz.
+- (zayıf, erken — ~50 sa) Ölmek Yasak 10.384 görüntülenmeyle Et Yağmuru'ndan sonra en çok izlenen ikinci video; ilk ~26 saatte 9.213 almıştı, artış yavaşladı. Resmî kurumun saçma kararı (tür 2) YouTube'da iyi gidiyor olabilir; 29 Aralık ölçümünden önce karar yok.
+- (zayıf) Aynı videolar Instagram'da ters sırada: Ölmek Yasak 299, Spagetti 798, Peynir 822. İki platformun sevdiği konu farklı olabilir ya da dalgalanma.
