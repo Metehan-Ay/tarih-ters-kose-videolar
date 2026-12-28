@@ -23,7 +23,7 @@ Kullanıcı 2026-12-21 (canlı mesaj): "tamamen otomatik çalış bu haftada ver
 | 2026-12-25 | spagetti-agaci | Ağaçta Yetişen Spagetti | ÜRETİLDİ (videolar/2026-12-25-spagetti-agaci.mp4 + -ig), PAYLAŞILDI 25 Ara 17:00 |
 | 2026-12-26 | olmek-yasak | Ölmenin Yasaklandığı Kasaba | ÜRETİLDİ (videolar/2026-12-26-olmek-yasak.mp4 + -ig), PAYLAŞILDI 26 Ara 17:00 |
 | 2026-12-27 | peynir-bankasi | Kasasında Peynir Saklayan Banka | ÜRETİLDİ (videolar/2026-12-27-peynir-bankasi.mp4 + -ig), PAYLAŞILDI 27 Ara 17:00 |
-| 2026-12-28 | kahkaha-salgini | Kahkaha Salgını | ÜRETİLECEK |
+| 2026-12-28 | kahkaha-salgini | Kahkaha Salgını | ÜRETİLDİ (videolar/2026-12-28-kahkaha-salgini.mp4 + -ig) |
 
 ## Seslendirilen tam metinler
 - **gergedan**: Bir gergedan belediye seçimine girdi ve yüz bin oy aldı. Bin dokuz yüz elli dokuz, Brezilya. San Paulo halkı adaylardan bıkmış. Bir gazeteci, gergedan Kakareko'yu öneriyor. Öğrenciler iki yüz bin oy pusulası bastırıyor. Karşısında beş yüzden fazla insan aday var. Sandıklar açılıyor. Birinci: Gergedan! Yetkililer oyları saymıyor. Bir seçmenin savunması hazır: Eşek seçmektense gergedan seçerim.
